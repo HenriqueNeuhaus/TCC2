@@ -1,0 +1,18 @@
+[
+  {"id": "N1", "arquivo": "alunos.csv", "pedido": "Quantos alunos trancados existem em cada curso? Mostre em barras.",
+   "tipos_aceitos": ["bar"], "referencia": {"agrupar": "Curso", "operacao": "contagem", "filtro": {"coluna": "Situação", "igual": "Trancado"}}},
+  {"id": "N2", "arquivo": "alunos.csv", "pedido": "Mostre o coeficiente médio para cada situação dos alunos.",
+   "tipos_aceitos": ["bar"], "referencia": {"agrupar": "Situação", "operacao": "media", "coluna": "Coeficiente"}},
+  {"id": "N3", "arquivo": "alunos.csv", "pedido": "Faça um gráfico de pizza com a distribuição dos alunos por cidade.",
+   "tipos_aceitos": ["pie"], "referencia": {"agrupar": "Cidade", "operacao": "contagem"}},
+  {"id": "N4", "arquivo": "alunos.csv", "pedido": "Em um gráfico de linha, mostre quantos alunos de Medicina ingressaram em cada ano.",
+   "tipos_aceitos": ["scatter"], "referencia": {"agrupar": "Ano de Ingresso", "operacao": "contagem", "filtro": {"coluna": "Curso", "igual": "Medicina"}}},
+  {"id": "N5", "arquivo": "servidores.csv", "pedido": "Qual é a média salarial de cada lotação?",
+   "tipos_aceitos": ["bar"], "referencia": {"agrupar": "Lotação", "operacao": "media", "coluna": "Salário"}},
+  {"id": "N6", "arquivo": "servidores.csv", "pedido": "Quantos servidores há em cada cargo?",
+   "tipos_aceitos": ["bar", "pie"], "referencia": {"agrupar": "Cargo", "operacao": "contagem"}},
+  {"id": "N7", "arquivo": "servidores.csv", "pedido": "Mostre a carga horária média por sexo em um gráfico de barras.",
+   "tipos_aceitos": ["bar"], "referencia": {"agrupar": "Sexo", "operacao": "media", "coluna": "Carga Horária"}},
+  {"id": "N8", "arquivo": "servidores.csv", "pedido": "Quantos servidores de cada lotação trabalham 40 horas semanais?",
+   "tipos_aceitos": ["bar", "pie"], "referencia": {"agrupar": "Lotação", "operacao": "contagem", "filtro": {"coluna": "Carga Horária", "igual": 40}}}
+]

@@ -1,0 +1,12 @@
+# Configuração para execução 100% local
+[server]
+address = "localhost"        # só aceita acesso desta máquina
+headless = false
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false     # desliga o envio de estatísticas de uso do Streamlit
+serverAddress = "localhost"
+
+[client]
+toolbarMode = "minimal"
