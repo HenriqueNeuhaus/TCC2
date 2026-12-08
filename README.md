@@ -1,4 +1,8 @@
-# Plataforma de Análise Visual com Proteção de Dados Pessoais
+# Ferramenta de Apoio à Análise de Dados com Agente de IA Local em Conformidade com a LAI e a LGPD
+
+Código-fonte do Trabalho de Conclusão de Curso de **Henrique da Costa Neuhaus**, Bacharelado em
+Ciência da Computação, Instituto de Ciências Exatas e Tecnológicas, Universidade Federal de Jataí (UFJ), 2026.
+Orientador: **Prof. Dr. Marcelo Silva Freitas**.
 
 Protótipo do TCC: o usuário envia uma planilha, a plataforma **detecta e protege os
 dados pessoais**, e um **agente de IA executado localmente** transforma pedidos em
@@ -108,3 +112,14 @@ Para comparar modelos, rode `avaliar_codigo.py` com cada `--modelo`.
   ele possa filtrar e agrupar; colunas protegidas nunca têm valores enviados.
 - A execução restrita reduz riscos, mas não é uma sandbox de nível de sistema operacional.
 - Modelos pequenos erram mais em pedidos complexos; a autocorreção ajuda, mas não resolve tudo.
+
+## Licença
+
+O código deste repositório está sob a [licença MIT](LICENSE).
+
+O modelo de linguagem **não** faz parte do repositório: ele é baixado pelo Ollama durante a instalação.
+O modelo padrão, `qwen2.5-coder:3b`, é distribuído pela equipe Qwen sob a *Qwen Research License*, que
+permite o uso apenas para pesquisa e avaliação. Para uso institucional, selecione na interface um modelo de
+licença permissiva, como `qwen2.5-coder:1.5b` ou `qwen2.5-coder:7b` (Apache 2.0).
+
+Todas as planilhas da pasta `dados/` são fictícias, geradas para testes; nenhum dado corresponde a pessoas reais.
