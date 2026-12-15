@@ -1,0 +1,75 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3248 >>
+stream
+BT /F2 15.0 Tf 56.0 765.8 Td (Questionário de usabilidade \(SUS\)) Tj ET
+BT /F1 10.0 Tf 56.0 748.2 Td (Participante: P7-D463    Data: 07/12/2026 20:51    Modelo: qwen2.5-coder:3b) Tj ET
+BT /F1 9.0 Tf 56.0 736.1 Td (Plataforma de análise visual de dados com proteção de dados pessoais \(TCC\).) Tj ET
+0.6 w 56 732.1 m 539 732.1 l S
+BT /F1 9.0 Tf 56.0 714.0 Td (Escala: 1 = discordo totalmente ... 5 = concordo totalmente) Tj ET
+BT /F2 10.0 Tf 56.0 696.5 Td (1. Eu acho que gostaria de usar esse sistema frequentemente.) Tj ET
+BT /F1 10.0 Tf 70.0 683.0 Td (Resposta: [1]    2     3     4     5    \(Discordo totalmente\)) Tj ET
+BT /F2 10.0 Tf 56.0 666.5 Td (2. Eu achei esse sistema desnecessariamente complexo.) Tj ET
+BT /F1 10.0 Tf 70.0 653.0 Td (Resposta:  1    [2]    3     4     5    \(Discordo\)) Tj ET
+BT /F2 10.0 Tf 56.0 636.5 Td (3. Eu achei esse sistema fácil de usar.) Tj ET
+BT /F1 10.0 Tf 70.0 623.0 Td (Resposta:  1     2    [3]    4     5    \(Neutro\)) Tj ET
+BT /F2 10.0 Tf 56.0 606.5 Td (4. Eu achei que precisaria de ajuda de uma pessoa técnica para ser capaz de usar esse) Tj ET
+BT /F2 10.0 Tf 56.0 593.0 Td (sistema.) Tj ET
+BT /F1 10.0 Tf 70.0 579.5 Td (Resposta: [1]    2     3     4     5    \(Discordo totalmente\)) Tj ET
+BT /F2 10.0 Tf 56.0 563.0 Td (5. Eu achei que as várias funções desse sistema foram bem integradas.) Tj ET
+BT /F1 10.0 Tf 70.0 549.5 Td (Resposta:  1     2     3    [4]    5    \(Concordo\)) Tj ET
+BT /F2 10.0 Tf 56.0 533.0 Td (6. Eu acho que o sistema apresenta muita inconsistência.) Tj ET
+BT /F1 10.0 Tf 70.0 519.5 Td (Resposta: [1]    2     3     4     5    \(Discordo totalmente\)) Tj ET
+BT /F2 10.0 Tf 56.0 503.0 Td (7. Eu imagino que a maioria das pessoas pode aprender a usar esse sistema rapidamente.) Tj ET
+BT /F1 10.0 Tf 70.0 489.5 Td (Resposta:  1    [2]    3     4     5    \(Discordo\)) Tj ET
+BT /F2 10.0 Tf 56.0 473.0 Td (8. Eu achei esse sistema muito pesado para usar.) Tj ET
+BT /F1 10.0 Tf 70.0 459.5 Td (Resposta:  1     2    [3]    4     5    \(Neutro\)) Tj ET
+BT /F2 10.0 Tf 56.0 443.0 Td (9. Eu me senti muito seguro usando o sistema.) Tj ET
+BT /F1 10.0 Tf 70.0 429.5 Td (Resposta:  1     2    [3]    4     5    \(Neutro\)) Tj ET
+BT /F2 10.0 Tf 56.0 413.0 Td (10. Eu precisei aprender muitas coisas antes que pudesse utilizar esse sistema.) Tj ET
+BT /F1 10.0 Tf 70.0 399.5 Td (Resposta: [1]    2     3     4     5    \(Discordo totalmente\)) Tj ET
+0.6 w 56 392.5 m 539 392.5 l S
+BT /F2 12.0 Tf 56.0 370.3 Td (Pontuação SUS: 62.5 de 100) Tj ET
+BT /F1 9.0 Tf 56.0 358.1 Td (Cálculo: itens ímpares \(resposta - 1\) + itens pares \(5 - resposta\), soma x 2,5.) Tj ET
+0.6 w 56 354.1 m 539 354.1 l S
+BT /F2 12.0 Tf 56.0 331.9 Td (Comentários) Tj ET
+BT /F2 10.0 Tf 56.0 318.4 Td (O que foi mais fácil?) Tj ET
+BT /F1 10.0 Tf 70.0 304.9 Td (\(sem resposta\)) Tj ET
+BT /F2 10.0 Tf 56.0 288.4 Td (O que foi mais difícil?) Tj ET
+BT /F1 10.0 Tf 70.0 274.9 Td (\(sem resposta\)) Tj ET
+BT /F2 10.0 Tf 56.0 258.4 Td (Você usaria esta ferramenta no trabalho ou nos estudos? Para quê?) Tj ET
+BT /F1 10.0 Tf 70.0 244.9 Td (\(sem resposta\)) Tj ET
+BT /F1 8.0 Tf 56.0 221.1 Td (Resposta anônima: nenhum nome ou dado pessoal do participante foi registrado.) Tj ET
+BT /F1 8 Tf 499 28 Td (Página 1 de 1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000003620 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3756
+%%EOF

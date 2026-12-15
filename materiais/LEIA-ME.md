@@ -21,3 +21,13 @@ Todos os dados deste repositório são **fictícios**.
 |---|---|
 | `guia_de_uso.pdf` | Guia de uso ilustrado entregue aos participantes (Apêndice F) |
 | `roteiro_e_ficha_de_observacao_em_branco.pdf` | Roteiro da avaliação final de usabilidade e ficha de observação em branco |
+
+## Avaliação final de usabilidade (pasta `avaliacao_usabilidade/`)
+
+| Arquivo | Conteúdo |
+|---|---|
+| `respostas_sus_avaliacao_final.csv` | Respostas dos 8 participantes aos 10 itens do SUS e a pontuação de cada um (média 75,9; IC 95% de 67,7 a 84,1) |
+| `comprovantes_sus/` | Comprovante em PDF gerado pela plataforma para cada resposta, identificado só por código |
+| `ficha_de_observacao_avaliacao_final.xlsx` | Instalação e resultado de cada tarefa (56 de 56 concluídas sem ajuda). O tempo de cada etapa e de cada tarefa não foi registrado |
+
+Para recalcular as estatísticas: `python experimentos/calcular_sus.py materiais/avaliacao_usabilidade/respostas_sus_avaliacao_final.csv`
