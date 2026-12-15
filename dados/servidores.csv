@@ -1,0 +1,1001 @@
+﻿Servidor;CPF do Servidor;SIAPE;Email institucional;Cargo;Lotação;Sexo;Data de Admissão;Salário;Possui Deficiência;Carga Horária;Nº Processo
+Carla Souza Alves;348.571.339-20;3875691;carla.7094@ufj.edu.br;Técnico de Laboratório;SIBI;M;29/11/1998;6527.15;Não;20;23070.221608/2016-29
+Ana Ferreira Barbosa;38130149400;3350838;ana.573@ufj.edu.br;Auxiliar em Administração;ICET;F;11/12/2020;10217.08;Não;30;23070.265447/2018-24
+Tatiane Souza Dias;908.213.356-34;3355470;tatiane.3399@ufj.edu.br;Técnico de Laboratório;ICBS;F;03/05/2014;19739.03;Não;30;23070.156449/2019-99
+Carla Lopes Oliveira;;3748085;carla.3576@ufj.edu.br;Auxiliar em Administração;ICS;F;15/09/2017;18070.49;Não;20;23070.436655/2015-24
+Henrique Neuhaus Alves;034.495.607-51;1321338;henrique.4205@ufj.edu.br;Técnico de Laboratório;SIBI;M;08/08/1997;18701.15;Não;30;23070.887616/2026-29
+Lucas Moreira Rocha;316.316.037-95;3694797;lucas.8264@ufj.edu.br;Professor do Magistério Superior;ICET;M;14/12/2025;17345.82;Sim;20;23070.297093/2024-88
+Mariana Alves Santos;700.599.469-89;2664729;mariana.6517@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;14/10/2004;16110.41;Não;30;23070.213345/2026-97
+Karen Soares Silva;971.408.633-77;1765903;karen.3552@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;22/02/2010;19901.49;Não;30;23070.399173/2026-79
+Júlia Soares Fernandes;23759097200;1596181;julia.8605@ufj.edu.br;Auxiliar em Administração;ICBS;M;09/09/2019;20965.46;Não;30;23070.431732/2016-37
+Vinícius Souza Vieira;034.823.678-68;3352139;vinicius.3388@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;12/10/2012;19682.65;Não;20;23070.252431/2018-78
+Ana Santos Lima;647.584.664-32;3169548;ana.7067@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;F;16/08/2012;7386.88;Não;20;23070.140465/2021-39
+Daniel Almeida Costa;297.760.145-77;3153295;daniel.4956@ufj.edu.br;Auxiliar em Administração;ICS;F;31/01/2007;7808.16;Não;30;23070.286921/2023-24
+Júlia Gomes Moreira;61168611482;2621981;julia.518@ufj.edu.br;Técnico de Laboratório;ICS;F;01/03/2018;14543.86;Não;40;23070.123210/2020-53
+Karen Moreira Rocha;54268368418;1970872;karen.8199@ufj.edu.br;Professor do Magistério Superior;PROGRAD;F;25/11/2003;8511.29;Não;30;23070.762577/2025-50
+Isabela Costa Vieira;660.030.119-80;2735025;isabela.2265@ufj.edu.br;Técnico de Laboratório;ICBS;F;12/06/2018;10151.74;Não;30;23070.820360/2017-98
+Daniel Rocha Neuhaus;736.838.509-06;2362494;daniel.7398@ufj.edu.br;Auxiliar em Administração;Reitoria;M;26/04/1996;17836.96;Não;20;23070.526128/2025-56
+Bruno Fernandes Souza;64034848421;1791966;bruno.7773@ufj.edu.br;Professor do Magistério Superior;ICET;M;30/09/2002;18398.95;Não;30;23070.847139/2025-83
+Karen Moreira Souza; 295.449.669-00 ;2381197;karen.4821@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;M;09/07/2014;5478.18;Não;40;23070.108128/2015-24
+Nicolas Neuhaus Moreira;734.479.459-40;1772274;nicolas.3847@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;19/07/2004;13465.25;Não;30;23070.392026/2026-75
+Vinícius Lopes Moreira;00170781216;3865079;vinicius.4660@ufj.edu.br;Técnico de Laboratório;SIBI;F;27/09/2005;3778.13;Não;40;23070.416392/2023-46
+Carla Moreira Gomes;35528337224;3829070;carla.8773@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;M;14/07/2024;12346.91;Sim;20;23070.791582/2018-16
+Eduarda Carvalho Costa;771.158.821-69;3200692;eduarda.7689@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;F;03/02/1995;12265.18;Não;20;23070.536754/2016-19
+João Martins Lima;11983097500;2272682;joao.2835@ufj.edu.br;Técnico de Laboratório;Reitoria;M;15/04/2003;7582.33;Sim;40;23070.606307/2019-81
+Matheus Neuhaus Lopes;078.812.532-07;2402299;matheus.1563@ufj.edu.br;Professor do Magistério Superior;ICET;F;12/06/2002;10717.40;Não;40;23070.163336/2024-62
+Matheus Martins Carvalho;286.538.395-42;2926755;matheus.1045@ufj.edu.br;Assistente em Administração;SIBI;F;12/11/1999;17602.18;Não;20;23070.298088/2025-70
+Ana Neuhaus Vieira;070.378.088-30;2748667;ana.7131@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;15/05/2017;18210.42;Não;40;23070.136829/2024-75
+Henrique Lima Soares;26748762987;2719018;henrique.5705@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;07/04/2010;10504.38;Não;30;23070.593765/2021-56
+Matheus Lima Oliveira;828.179.477-11;3421769;matheus.5744@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;22/12/2009;17529.57;Não;20;23070.294933/2021-32
+Mariana Barbosa Pereira;26452573306;1042400;mariana.550@ufj.edu.br;Assistente em Administração;ICET;M;09/03/2005;9365.22;Não;30;23070.253760/2025-29
+Isabela Almeida Martins;512.583.799-70;1103696;isabela.1023@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;08/12/2021;20683.37;Não;30;23070.555580/2018-37
+Isabela Rodrigues Rodrigues;562.837.237-48;3827671;isabela.2905@ufj.edu.br;Assistente em Administração;Reitoria;F;02/08/1996;7428.47;Não;30;23070.964605/2026-99
+Júlia Santos Silva;942.340.370-01;2120289;julia.3246@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;12/05/2023;14908.15;Não;40;23070.320769/2023-45
+Lucas Martins Rocha;125.780.473-16;2845024;lucas.1665@ufj.edu.br;Auxiliar em Administração;PROPEG;F;02/06/2016;21040.07;Não;30;23070.666601/2015-93
+Larissa Martins Gomes;544.215.783-04;2944342;larissa.2587@ufj.edu.br;Assistente em Administração;ICET;M;02/04/2004;16552.48;Não;30;23070.307847/2025-87
+Nicolas Soares Soares;342.883.903-03;3530131;nicolas.7494@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;26/05/2025;7013.31;Não;20;23070.349584/2017-22
+Vinícius Soares Ribeiro;655.102.506-40;2828346;vinicius.7127@ufj.edu.br;Técnico de Laboratório;ICET;M;27/12/2023;11697.11;Sim;30;23070.537834/2022-21
+João Vieira Vieira;632.895.910-93;1969349;joao.8656@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;26/01/2016;10241.54;Não;30;23070.469591/2024-61
+Henrique Dias Almeida;96399495903;2212281;henrique.128@ufj.edu.br;Auxiliar em Administração;PROPEG;M;30/10/2007;10880.40;Não;40;23070.784634/2020-35
+Carla Lopes Santos;300.210.273-31;2594546;carla.6171@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;08/07/2012;15479.42;Não;40;23070.838697/2017-31
+Gustavo Alves Gomes;749.391.660-82;1402813;gustavo.9516@ufj.edu.br;Professor do Magistério Superior;ICET;M;13/08/2019;12868.55;Não;40;23070.124018/2026-66
+Gabriela Neuhaus Rodrigues;478.937.859-42;2522814;gabriela.4587@ufj.edu.br;Técnico de Laboratório;SIBI;F;25/08/2022;15747.01;Não;30;23070.201426/2021-47
+Beatriz Moreira Dias;810.457.346-24;2825902;beatriz.9425@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;22/11/2025;21247.63;Não;30;23070.905425/2023-17
+Gustavo Moreira Costa;90566518384;2855988;gustavo.8895@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;23/01/1999;14274.89;Não;40;23070.626864/2018-66
+Isabela Pereira Lima;968.593.806-75;1661620;isabela.5308@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;11/12/2017;19350.90;Não;40;23070.508875/2019-60
+Thiago Barbosa Rocha;34354869535;1741570;thiago.1846@ufj.edu.br;Professor do Magistério Superior;PROPEG;M;11/06/1996;18628.35;Não;20;23070.105357/2023-79
+Bruno Alves Costa;694.660.490-38;1888930;bruno.7824@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;13/08/2015;11175.94;Não;20;23070.788991/2026-20
+Nicolas Oliveira Ferreira;50396558607;3978629;nicolas.8246@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;30/07/2008;5329.84;Não;20;23070.325294/2018-57
+Eduarda Fernandes Carvalho;601.385.500-50;1701917;eduarda.9613@ufj.edu.br;Técnico de Laboratório;Reitoria;F;02/10/1999;21838.84;Não;20;23070.293314/2019-55
+Olívia Souza Fernandes;58061949903;3425978;olivia.1909@ufj.edu.br;Técnico de Laboratório;PROPEG;F;24/12/2010;9384.82;Não;40;23070.952470/2026-85
+Henrique Vieira Carvalho;186.717.080-98;3692786;henrique.5108@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;20/01/2020;20236.27;Sim;30;23070.118111/2022-99
+Daniel Barbosa Carvalho;93321349523;1684482;daniel.2218@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;11/11/2024;3991.08;Sim;20;23070.601219/2025-19
+Pedro Lopes Ribeiro;562.748.066-10;1445505;pedro.1128@ufj.edu.br;Técnico de Laboratório;ICBS;F;22/02/2024;7361.50;Não;30;23070.720661/2020-19
+Nicolas Costa Lopes;211.860.181-60;1509351;nicolas.2168@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;29/08/1997;6460.08;Não;40;23070.632643/2022-84
+Gustavo Rodrigues Santos;231.459.688-90;3940684;gustavo.9927@ufj.edu.br;Professor do Magistério Superior;SIBI;F;07/08/2020;17493.39;Não;20;23070.402207/2020-13
+Lucas Ferreira Oliveira;03608164103;3890029;lucas.9132@ufj.edu.br;Assistente em Administração;PROGRAD;M;27/11/1996;19652.41;Não;40;23070.740873/2022-23
+Isabela Santos Fernandes;469.544.950-18;2694247;isabela.199@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;F;27/07/2013;18726.22;Não;30;23070.375016/2020-60
+Nicolas Barbosa Fernandes;98590742911;2149992;nicolas.1290@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;28/10/2022;9822.65;Não;40;23070.564584/2021-32
+Karen Alves Dias;847.669.195-56;1818942;karen.745@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;27/03/2001;12964.29;Não;20;23070.592215/2019-96
+Júlia Martins Soares; 026.297.611-00 ;2636741;julia.6349@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;10/05/1995;17591.88;Não;40;23070.233666/2019-61
+Samuel Barbosa Rocha;670.165.627-78;3059702;samuel.4849@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;21/04/2017;21085.06;Não;40;23070.254683/2020-28
+Isabela Ferreira Alves;560.085.894-91;3517435;isabela.6407@ufj.edu.br;Técnico de Laboratório;ICBS;F;28/03/2011;21160.01;Não;20;23070.108655/2025-56
+Gustavo Pereira Costa;13184560538;3569512;gustavo.3777@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;14/09/2001;5410.63;Não;20;23070.106950/2024-20
+Eduarda Vieira Lima;314.140.878-53;1933004;eduarda.4355@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;18/07/2021;17479.12;Não;30;23070.147324/2017-22
+Daniel Carvalho Soares;13799818162;3739482;daniel.263@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;09/12/2008;6089.87;Não;30;23070.644544/2024-65
+Thiago Alves Dias;877.452.634-09;3106667;thiago.8573@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;07/02/2023;5832.78;Não;40;23070.294698/2017-91
+Karen Alves Costa;78828050330;2055980;karen.5521@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;15/02/2002;3135.19;Não;30;23070.595782/2021-58
+Mariana Moreira Santos;887.458.712-05;1233268;mariana.7753@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;F;30/06/2012;13553.46;Não;20;23070.489459/2026-27
+Mariana Rodrigues Souza;074.144.301-54;1063859;mariana.6361@ufj.edu.br;Assistente em Administração;PROGRAD;M;21/05/2001;14226.74;Não;30;23070.420750/2020-69
+João Lima Alves;99711533359;2160259;joao.9523@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;11/04/1996;4752.46;Não;40;23070.316029/2025-48
+Henrique Gomes Gomes;758.586.188-55;3124785;henrique.1522@ufj.edu.br;Auxiliar em Administração;SIBI;F;13/11/2000;5196.47;Não;20;23070.623387/2024-42
+Gabriela Almeida Carvalho;382.749.033-23;1492935;gabriela.2634@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;05/11/2006;13578.21;Não;30;23070.114449/2019-67
+Gabriela Dias Souza;836.874.777-54;2073063;gabriela.114@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;08/04/2012;10811.47;Sim;30;23070.521754/2015-10
+Matheus Almeida Martins;228.212.821-41;3437010;matheus.3492@ufj.edu.br;Técnico de Laboratório;ICBS;M;03/12/2019;18012.59;Não;20;23070.547387/2019-37
+Vinícius Alves Alves;459.692.066-44;3768798;vinicius.6515@ufj.edu.br;Assistente em Administração;PROPEG;F;29/03/1999;6452.37;Não;30;23070.315570/2020-76
+Thiago Neuhaus Lima;811.846.512-80;2096341;thiago.2980@ufj.edu.br;Professor do Magistério Superior;SIBI;F;24/12/2015;13589.28;Não;40;23070.119898/2019-81
+Júlia Neuhaus Pereira;481.165.955-47;3317289;julia.6109@ufj.edu.br;Assistente em Administração;ICBS;F;06/12/2022;7688.13;Não;20;23070.209472/2018-62
+Gabriela Moreira Martins;727.676.877-54;3047306;gabriela.6008@ufj.edu.br;Técnico em Assuntos Educacionais;PROPEG;M;24/03/1998;6963.75;Não;20;23070.609111/2019-86
+Carla Vieira Ribeiro;80884267237;1805258;carla.3294@ufj.edu.br;Auxiliar em Administração;ICET;M;19/03/2013;5184.65;Não;20;23070.198541/2016-20
+Henrique Barbosa Souza;804.423.647-33;3594070;henrique.2570@ufj.edu.br;Assistente em Administração;ICET;F;11/02/1995;19416.13;Não;30;23070.201972/2021-42
+Olívia Moreira Barbosa;;3637548;olivia.9886@ufj.edu.br;Professor do Magistério Superior;PROPEG;M;20/01/2005;13076.00;Não;30;23070.576252/2024-83
+Mariana Almeida Dias;72096102359;2921281;mariana.2978@ufj.edu.br;Assistente em Administração;Reitoria;F;25/07/1997;9912.84;Não;40;23070.693393/2022-30
+Isabela Ribeiro Barbosa;155.793.277-81;1029834;isabela.1952@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;M;28/05/2025;14752.95;Não;30;23070.808761/2022-36
+Larissa Ferreira Neuhaus;609.685.688-82;3885093;larissa.8792@ufj.edu.br;Técnico de Laboratório;ICS;F;30/06/2018;9517.43;Não;20;23070.463613/2023-58
+Pedro Vieira Gomes;364.470.263-27;1630742;pedro.8038@ufj.edu.br;Técnico de Laboratório;SIBI;M;01/09/2021;10480.45;Não;30;23070.871072/2020-76
+Olívia Rocha Neuhaus;949.471.553-53;2153753;olivia.7273@ufj.edu.br;Assistente em Administração;ICET;F;11/05/2006;3446.84;Não;30;23070.619207/2017-86
+Larissa Silva Fernandes;896.539.450-33;1994148;larissa.7234@ufj.edu.br;Assistente em Administração;ICET;M;20/07/2018;3138.54;Não;20;23070.308374/2026-78
+Lucas Martins Vieira;91369648081;3921867;lucas.4543@ufj.edu.br;Técnico de Laboratório;Reitoria;M;17/05/2004;4051.89;Não;30;23070.191604/2020-10
+Gustavo Martins Alves;40510265820;1966623;gustavo.8742@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;25/01/2004;19926.20;Não;30;23070.394788/2025-64
+Isabela Moreira Martins;033.273.997-00;2109210;isabela.1836@ufj.edu.br;Auxiliar em Administração;ICBS;F;26/10/2020;8389.87;Não;20;23070.193100/2015-32
+Larissa Lopes Carvalho;81951648463;3482604;larissa.7570@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;02/04/2018;6729.93;Não;20;23070.547863/2016-43
+Isabela Alves Costa;547.893.505-09;3804653;isabela.3015@ufj.edu.br;Professor do Magistério Superior;ICBS;M;20/04/1996;16797.78;Não;30;23070.450350/2021-70
+Bruno Lopes Oliveira;812.923.613-36;3390691;bruno.1808@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;17/05/2006;9914.39;Não;40;23070.412051/2025-23
+Júlia Neuhaus Alves;376.870.580-38;3052184;julia.9492@ufj.edu.br;Professor do Magistério Superior;SIBI;M;05/05/2000;19842.51;Não;30;23070.142812/2022-14
+Olívia Soares Alves;478.483.034-03;3170739;olivia.5765@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;08/08/2024;8410.22;Não;30;23070.375062/2024-26
+Pedro Ferreira Soares;03178836403;2030559;pedro.1365@ufj.edu.br;Técnico de Laboratório;PROPEG;M;17/09/2006;21883.10;Não;40;23070.689266/2025-83
+Karen Neuhaus Vieira;32075605203;2775555;karen.896@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;F;09/04/2004;18834.70;Não;20;23070.736539/2024-94
+Vinícius Martins Martins;09235654009;2026871;vinicius.490@ufj.edu.br;Auxiliar em Administração;ICS;M;06/05/2007;18296.79;Não;20;23070.815776/2022-36
+Felipe Silva Souza;95318500463;1536966;felipe.3294@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;31/03/2012;20732.33;Não;20;23070.415575/2023-25
+Thiago Moreira Santos;054.847.385-47;2860027;thiago.7963@ufj.edu.br;Técnico de Laboratório;Reitoria;F;25/02/2007;18789.53;Não;40;23070.443321/2018-77
+Daniel Ribeiro Oliveira;723.826.429-39;2489128;daniel.1623@ufj.edu.br;Assistente em Administração;ICBS;M;19/05/2011;15283.90;Não;40;23070.921498/2023-94
+Gustavo Oliveira Costa;903.081.969-37;2377177;gustavo.4979@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;20/08/1999;15828.94;Não;40;23070.899231/2019-75
+Samuel Gomes Vieira;508.924.464-20;1172264;samuel.3898@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;M;20/09/2021;20675.34;Não;30;23070.730544/2026-36
+Lucas Costa Soares;082.277.547-67;2895934;lucas.8147@ufj.edu.br;Assistente em Administração;PROPEG;F;06/08/2011;8393.57;Não;20;23070.327357/2023-67
+Eduarda Gomes Neuhaus;379.790.070-85;3980870;eduarda.4679@ufj.edu.br;Assistente em Administração;PROGRAD;M;13/07/2020;16071.79;Não;30;23070.854584/2016-65
+Nicolas Rodrigues Alves;567.125.593-75;2440768;nicolas.499@ufj.edu.br;Técnico de Laboratório;SIBI;M;27/10/2006;14857.24;Não;30;23070.415753/2016-29
+Beatriz Rodrigues Lopes;76531451327;2158907;beatriz.1701@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;16/03/2010;8375.44;Não;40;23070.352349/2019-55
+Lucas Barbosa Costa;562.168.335-88;3759965;lucas.7934@ufj.edu.br;Técnico de Laboratório;ICET;M;08/05/1995;8728.92;Não;40;23070.196110/2015-74
+Nicolas Moreira Santos;17155785202;1392124;nicolas.9497@ufj.edu.br;Auxiliar em Administração;Reitoria;F;15/07/2012;13563.77;Não;40;23070.814761/2018-18
+Matheus Dias Carvalho;98885010547;2559465;matheus.9051@ufj.edu.br;Auxiliar em Administração;ICS;F;05/11/1999;10019.06;Não;20;23070.269621/2021-46
+Bruno Santos Barbosa;339.637.902-02;1010229;bruno.3879@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;17/05/2024;21891.38;Não;40;23070.744809/2018-77
+João Gomes Almeida;676.634.208-02;1975534;joao.4908@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;09/03/2008;6540.61;Não;30;23070.406291/2022-45
+Eduarda Neuhaus Carvalho; 047.832.796-08 ;2704838;eduarda.3935@ufj.edu.br;Auxiliar em Administração;PROPEG;F;22/08/2025;16168.07;Não;30;23070.385869/2024-82
+Felipe Gomes Martins;144.693.995-23;2045729;felipe.1514@ufj.edu.br;Assistente em Administração;SIBI;M;12/12/2008;15418.30;Não;30;23070.110734/2017-90
+Mariana Vieira Silva;964.966.681-83;1510594;mariana.8820@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;30/10/2024;17670.11;Não;40;23070.243028/2019-59
+Samuel Lopes Rodrigues;03733784081;2622382;samuel.1063@ufj.edu.br;Auxiliar em Administração;SIBI;M;29/06/2008;16430.04;Sim;30;23070.619855/2023-41
+Bruno Lima Costa; 657.657.868-71 ;3839549;bruno.44@ufj.edu.br;Assistente em Administração;PROPEG;F;28/11/2000;20414.72;Não;30;23070.783313/2021-43
+Larissa Lima Barbosa;63270561482;2821976;larissa.5828@ufj.edu.br;Assistente em Administração;PROGRAD;F;24/11/1996;4167.58;Não;40;23070.634880/2021-66
+Isabela Almeida Moreira;52035191963;3213255;isabela.5705@ufj.edu.br;Assistente em Administração;SIBI;M;21/02/2023;4924.35;Não;40;23070.435024/2015-79
+Carla Rocha Lima;229.876.632-00;3055076;carla.9693@ufj.edu.br;Assistente em Administração;ICBS;F;03/03/2004;13411.38;Não;20;23070.880124/2023-88
+Carla Neuhaus Lopes;52291845748;3744391;carla.4851@ufj.edu.br;Técnico de Laboratório;PROPEG;F;21/12/2009;19097.65;Não;40;23070.288943/2020-88
+Vinícius Carvalho Souza;435.830.407-91;3009637;vinicius.6011@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;12/06/1998;3205.95;Não;20;23070.214016/2021-80
+Tatiane Almeida Gomes;371.473.204-76;2031082;tatiane.1364@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;02/03/2006;18197.15;Não;30;23070.531209/2020-60
+Bruno Ferreira Pereira;16558062461;2902910;bruno.5348@ufj.edu.br;Assistente em Administração;ICBS;M;30/06/2015;20863.35;Não;40;23070.353707/2021-90
+Pedro Neuhaus Santos;51005687048;2787888;pedro.9497@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;09/03/1998;21457.95;Não;40;23070.195745/2021-68
+Júlia Barbosa Alves;353.933.054-27;3221828;julia.4628@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;F;11/10/2013;9286.09;Não;30;23070.709937/2019-34
+Eduarda Souza Moreira;024.264.685-99;3634358;eduarda.5431@ufj.edu.br;Auxiliar em Administração;ICET;F;19/07/1996;8787.16;Não;40;23070.167940/2020-49
+Samuel Soares Santos;109.334.653-19;1940658;samuel.6836@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;14/08/2016;16464.70;Não;30;23070.302907/2022-99
+Bruno Silva Vieira;416.437.702-09;1402200;bruno.7586@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;04/10/1997;5115.06;Não;40;23070.834077/2024-31
+Samuel Dias Pereira;971.785.681-86;2904269;samuel.6212@ufj.edu.br;Técnico de Laboratório;PROPEG;F;27/11/2010;14481.82;Não;40;23070.348255/2026-82
+Henrique Silva Moreira;05591698336;2037455;henrique.1216@ufj.edu.br;Auxiliar em Administração;Reitoria;M;24/11/2007;15228.08;Não;40;23070.848041/2019-48
+Bruno Martins Ribeiro;452.593.570-78;3784794;bruno.8160@ufj.edu.br;Assistente em Administração;ICET;M;31/07/2012;6418.61;Não;40;23070.779511/2020-64
+Eduarda Rocha Neuhaus;19260261104;3353478;eduarda.7155@ufj.edu.br;Professor do Magistério Superior;ICS;F;14/03/2022;19836.87;Não;30;23070.979165/2015-85
+Larissa Oliveira Vieira;90817003240;3095449;larissa.6665@ufj.edu.br;Auxiliar em Administração;ICET;M;23/12/2024;15672.59;Não;30;23070.963272/2022-73
+Thiago Santos Oliveira;97268211937;2408663;thiago.7002@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;06/04/1996;21318.67;Não;40;23070.433378/2024-56
+Mariana Moreira Vieira;922.051.356-00;2007296;mariana.9331@ufj.edu.br;Assistente em Administração;ICBS;M;05/01/1997;3925.45;Não;30;23070.589659/2026-44
+Thiago Neuhaus Soares;735.818.217-02;3083048;thiago.4304@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;28/03/2015;14537.04;Não;40;23070.753211/2025-96
+Karen Rocha Fernandes; 835.699.971-54 ;1744253;karen.5755@ufj.edu.br;Professor do Magistério Superior;ICS;F;05/10/1997;16243.54;Não;30;23070.771520/2024-25
+Eduarda Martins Lopes;19699335343;3844760;eduarda.625@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;25/11/2019;12089.41;Não;30;23070.772550/2021-77
+Eduarda Soares Neuhaus;753.355.262-89;1223402;eduarda.2234@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;17/05/2006;12121.04;Não;20;23070.685661/2017-61
+Tatiane Dias Vieira;51739222903;1927059;tatiane.1365@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;21/01/2010;20207.64;Não;20;23070.695232/2025-45
+Matheus Neuhaus Almeida;055.777.917-07;2261040;matheus.3349@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;15/07/2008;15174.04;Não;20;23070.627333/2026-19
+Carla Moreira Costa;092.720.948-95;1145288;carla.3091@ufj.edu.br;Auxiliar em Administração;PROPEG;M;15/11/2023;9694.43;Não;40;23070.369045/2018-35
+Tatiane Souza Carvalho;708.855.069-52;2142008;tatiane.3742@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;06/10/1999;4148.42;Não;20;23070.414407/2017-72
+Beatriz Neuhaus Vieira;935.492.101-91;3200212;beatriz.1173@ufj.edu.br;Auxiliar em Administração;SIBI;F;09/08/2004;21228.32;Não;40;23070.714700/2018-57
+Olívia Costa Alves;811.157.034-12;2921224;olivia.6062@ufj.edu.br;Professor do Magistério Superior;ICS;M;04/11/2007;18989.69;Não;20;23070.503018/2017-48
+Karen Costa Gomes;202.135.469-57;3974580;karen.2789@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;M;06/03/1995;12313.64;Não;30;23070.358075/2025-47
+Henrique Lima Martins;095.470.060-02;2047885;henrique.9360@ufj.edu.br;Professor do Magistério Superior;ICET;M;06/12/2020;21909.04;Não;30;23070.299109/2020-27
+Carla Lima Rocha;120.224.175-18;2675037;carla.1113@ufj.edu.br;Auxiliar em Administração;ICET;M;25/07/2014;7808.76;Não;40;23070.867486/2020-44
+Daniel Alves Alves;665.028.591-94;2378832;daniel.7073@ufj.edu.br;Auxiliar em Administração;ICS;M;06/01/2024;14639.86;Não;40;23070.596441/2023-31
+Tatiane Santos Moreira; 492.219.114-38 ;1671224;tatiane.9355@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;07/01/2008;5093.01;Não;20;23070.326910/2023-56
+Júlia Moreira Martins;939.142.652-21;1023998;julia.1987@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;13/03/2015;8737.44;Não;20;23070.749361/2023-92
+João Moreira Gomes;888.665.948-22;1310809;joao.8897@ufj.edu.br;Técnico de Laboratório;ICBS;F;03/02/2006;15579.41;Não;40;23070.442830/2024-23
+Nicolas Gomes Lima;915.321.801-95;1412610;nicolas.3134@ufj.edu.br;Auxiliar em Administração;PROPEG;F;07/10/2004;4944.48;Não;40;23070.904784/2017-40
+João Ferreira Fernandes;02246267102;3641287;joao.3986@ufj.edu.br;Professor do Magistério Superior;ICBS;M;28/01/2006;20808.58;Sim;30;23070.266645/2018-78
+Nicolas Almeida Santos;760.429.398-07;3069860;nicolas.6999@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;08/03/2019;16315.20;Não;30;23070.610441/2017-19
+Bruno Almeida Rocha;400.330.510-89;3885356;bruno.9813@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;03/03/2001;9548.64;Não;30;23070.403394/2016-65
+Gustavo Dias Fernandes;392.763.985-03;3933144;gustavo.3045@ufj.edu.br;Auxiliar em Administração;ICS;F;07/12/2017;13954.61;Não;40;23070.301016/2025-90
+Felipe Almeida Fernandes;807.042.357-90;3728137;felipe.3794@ufj.edu.br;Auxiliar em Administração;PROPEG;F;05/03/1998;18591.75;Não;40;23070.706703/2024-33
+Matheus Oliveira Rocha;34705070747;3011110;matheus.6153@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;17/07/2024;13979.50;Não;30;23070.307429/2020-68
+Mariana Soares Carvalho;621.380.595-88;1306013;mariana.4224@ufj.edu.br;Assistente em Administração;PROPEG;M;07/09/2002;6094.78;Não;30;23070.452999/2016-35
+Gabriela Moreira Santos;915.419.635-39;1460257;gabriela.1640@ufj.edu.br;Auxiliar em Administração;SIBI;M;04/11/2008;9509.87;Não;30;23070.340520/2021-55
+Gustavo Barbosa Silva;504.173.722-30;1995131;gustavo.4283@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;M;09/10/1996;21867.89;Não;40;23070.280867/2018-91
+Samuel Souza Rodrigues;718.993.547-94;3860475;samuel.5255@ufj.edu.br;Professor do Magistério Superior;ICS;F;17/10/2014;17234.89;Sim;30;23070.356029/2022-37
+Carla Oliveira Gomes;331.088.623-91;1225813;carla.7087@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;14/03/1996;7462.65;Não;20;23070.634177/2015-41
+Júlia Carvalho Gomes;510.021.824-09;1317939;julia.4152@ufj.edu.br;Auxiliar em Administração;ICS;M;16/01/1997;5559.60;Não;30;23070.165725/2021-91
+Samuel Lopes Fernandes;321.499.970-29;1879228;samuel.2113@ufj.edu.br;Assistente em Administração;Reitoria;M;18/10/2024;12415.94;Não;20;23070.421689/2019-26
+Daniel Santos Carvalho;004.601.041-60;1835831;daniel.2008@ufj.edu.br;Assistente em Administração;PROPEG;M;03/06/2015;13853.27;Não;40;23070.595303/2017-97
+Matheus Rodrigues Dias;56721761866;3516204;matheus.9173@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;11/01/2017;11046.87;Não;30;23070.166655/2018-74
+Pedro Almeida Dias;39818939727;3697873;pedro.2643@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;28/09/1996;8223.30;Não;30;23070.434585/2020-74
+Nicolas Soares Oliveira;734.188.079-17;3757002;nicolas.6608@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;05/02/2023;15039.95;Não;30;23070.943954/2020-75
+Karen Barbosa Alves;185.362.054-82;2282058;karen.9855@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;22/08/1998;15811.17;Não;20;23070.530522/2018-76
+Karen Carvalho Almeida;;1228768;karen.7681@ufj.edu.br;Assistente em Administração;Reitoria;M;27/01/2020;15477.88;Não;40;23070.463190/2020-97
+Larissa Ribeiro Neuhaus;354.407.896-18;2912739;larissa.7677@ufj.edu.br;Auxiliar em Administração;ICBS;F;01/10/1999;17483.43;Não;20;23070.577659/2017-96
+Matheus Silva Lima;;3594388;matheus.5094@ufj.edu.br;Professor do Magistério Superior;ICS;F;27/03/2008;10648.12;Não;30;23070.801147/2022-78
+Júlia Silva Lima;04866718609;2078406;julia.4489@ufj.edu.br;Técnico de Laboratório;ICBS;M;26/06/2008;18650.79;Sim;20;23070.829498/2019-82
+Samuel Carvalho Lopes;01877033294;2368599;samuel.7599@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;20/01/2005;17930.77;Não;20;23070.241142/2019-58
+Matheus Carvalho Soares;974.903.043-50;3153466;matheus.1666@ufj.edu.br;Técnico de Laboratório;ICBS;M;13/02/2013;18988.14;Não;30;23070.123416/2019-77
+Daniel Souza Dias;18643231401;2498512;daniel.6218@ufj.edu.br;Professor do Magistério Superior;ICS;F;20/10/2015;9976.87;Não;30;23070.159631/2015-41
+Isabela Pereira Almeida;25674053642;1579117;isabela.5174@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;15/07/2000;4387.75;Não;20;23070.767929/2016-24
+Tatiane Silva Rocha;60713693045;1138615;tatiane.5916@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;17/11/2006;6115.05;Não;30;23070.785753/2018-56
+Gabriela Fernandes Lima;561.161.599-66;3563179;gabriela.5106@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;29/10/1998;13144.83;Não;30;23070.429864/2018-66
+Beatriz Costa Fernandes;682.950.814-20;3567085;beatriz.9521@ufj.edu.br;Professor do Magistério Superior;ICBS;F;28/12/2000;6702.22;Não;40;23070.341161/2020-75
+Bruno Moreira Alves;528.805.075-96;1191139;bruno.8154@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;07/03/2011;7925.69;Não;30;23070.237898/2020-33
+Isabela Moreira Moreira;774.449.649-39;2028787;isabela.565@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;10/03/1997;11260.46;Não;40;23070.635858/2017-59
+João Fernandes Carvalho;75537793857;2474869;joao.4765@ufj.edu.br;Professor do Magistério Superior;ICS;F;10/06/2000;3420.65;Não;20;23070.590511/2017-56
+Isabela Ribeiro Neuhaus;60160993253;3651778;isabela.4153@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;24/10/2012;21091.78;Não;20;23070.840988/2022-47
+Gabriela Souza Dias;032.503.943-78;3826904;gabriela.9799@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;07/12/2001;11738.65;Não;20;23070.818986/2018-64
+Carla Lopes Vieira;964.549.595-46;2914359;carla.8317@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;25/11/1999;12367.22;Não;40;23070.863237/2025-28
+Olívia Neuhaus Souza;224.023.936-02;3791982;olivia.2129@ufj.edu.br;Técnico de Laboratório;ICS;M;01/05/2013;20444.32;Não;20;23070.903676/2025-45
+Bruno Lima Neuhaus;551.128.638-97;1333258;bruno.2021@ufj.edu.br;Assistente em Administração;ICET;F;20/11/2000;13106.04;Não;20;23070.599990/2025-47
+Matheus Rocha Costa;282.767.742-37;1865192;matheus.3453@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;F;13/04/2005;18578.47;Sim;30;23070.302927/2026-27
+Júlia Almeida Soares;969.215.100-00;1578618;julia.6225@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;14/01/1998;7891.73;Não;40;23070.363592/2026-76
+Mariana Vieira Dias;537.155.731-80;1110501;mariana.5844@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;12/12/2019;11610.34;Não;40;23070.478904/2015-70
+Vinícius Alves Pereira;312.973.414-73;3169269;vinicius.5578@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;17/03/2022;15139.12;Não;20;23070.651011/2017-62
+Samuel Moreira Silva;;1246592;samuel.7744@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;31/10/1998;19556.81;Sim;20;23070.647825/2024-45
+Lucas Ferreira Pereira;596.023.315-00;3603326;lucas.8465@ufj.edu.br;Assistente em Administração;ICS;M;08/03/2011;11464.12;Não;20;23070.275479/2018-11
+Samuel Soares Fernandes;60941750264;2173045;samuel.2004@ufj.edu.br;Professor do Magistério Superior;ICET;M;08/01/2018;14880.20;Não;40;23070.466528/2023-99
+Thiago Lopes Costa;850.959.145-81;1180749;thiago.4870@ufj.edu.br;Técnico de Laboratório;ICBS;F;13/07/2012;10833.73;Não;30;23070.234150/2022-32
+Rafaela Carvalho Costa;14204384501;1192874;rafaela.4257@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;26/04/2012;7955.02;Não;30;23070.734151/2018-83
+João Souza Carvalho;674.078.869-38;3142211;joao.5906@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;02/11/2022;4432.15;Não;20;23070.514493/2025-65
+Olívia Rocha Rodrigues;418.793.978-46;3563349;olivia.5204@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;02/04/1998;21373.29;Não;20;23070.984484/2016-65
+Gustavo Lima Ribeiro;982.437.804-91;2847154;gustavo.54@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;13/06/2012;9546.65;Não;30;23070.491401/2021-84
+Felipe Carvalho Moreira;203.273.571-77;1591327;felipe.5977@ufj.edu.br;Técnico de Laboratório;ICBS;F;03/12/2001;19200.06;Não;40;23070.918338/2020-68
+Matheus Soares Vieira;915.324.256-43;2596593;matheus.333@ufj.edu.br;Auxiliar em Administração;ICET;M;11/01/2017;18412.76;Não;40;23070.735173/2015-99
+Gabriela Silva Alves;413.653.298-95;2355503;gabriela.7115@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;28/03/1996;16990.97;Não;30;23070.146112/2015-73
+Isabela Martins Souza;337.004.917-19;2295503;isabela.4658@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;14/08/2024;16835.97;Não;30;23070.349940/2023-99
+Olívia Carvalho Ferreira;577.405.458-64;2833442;olivia.7040@ufj.edu.br;Auxiliar em Administração;ICBS;M;10/03/2019;16764.23;Não;30;23070.278614/2022-74
+Lucas Pereira Rocha;19887263443;3877499;lucas.9380@ufj.edu.br;Professor do Magistério Superior;ICBS;F;11/03/2004;16561.39;Não;40;23070.975034/2023-30
+Daniel Costa Vieira;071.320.448-69;2084510;daniel.5762@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;20/04/2011;18770.91;Não;20;23070.869747/2022-93
+Júlia Martins Martins;;2323935;julia.6853@ufj.edu.br;Auxiliar em Administração;Reitoria;F;06/06/1999;10635.52;Não;30;23070.488584/2022-93
+Mariana Lopes Dias;657.666.476-11;1196582;mariana.9220@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;29/09/2023;5653.89;Não;30;23070.436231/2017-19
+Pedro Ribeiro Santos;98878298891;3045354;pedro.2362@ufj.edu.br;Assistente em Administração;PROGRAD;M;11/05/2001;6165.61;Não;40;23070.833826/2023-56
+Júlia Santos Carvalho;298.738.640-08;1258803;julia.6234@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;15/05/2014;6841.22;Não;20;23070.938966/2016-42
+Henrique Santos Alves;39330111831;2102452;henrique.361@ufj.edu.br;Assistente em Administração;PROGRAD;M;23/05/2010;12938.33;Não;20;23070.830364/2019-55
+Eduarda Vieira Martins;14369745772;3967517;eduarda.8583@ufj.edu.br;Assistente em Administração;ICS;M;26/08/2020;19714.20;Não;40;23070.578440/2026-21
+Matheus Pereira Costa;669.633.895-00;3980433;matheus.8811@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;F;24/10/2015;15413.20;Não;30;23070.815670/2021-15
+Júlia Souza Barbosa;916.246.947-99;2765404;julia.2764@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;28/02/2001;11200.67;Não;20;23070.608817/2024-68
+Gabriela Carvalho Lopes;901.027.190-04;3850764;gabriela.5135@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;15/02/2002;4916.33;Não;30;23070.767881/2016-83
+Bruno Rocha Lima;624.462.201-42;2638656;bruno.5524@ufj.edu.br;Técnico de Laboratório;Reitoria;F;27/12/2021;7030.61;Não;20;23070.647276/2017-46
+Gabriela Neuhaus Rodrigues;538.140.307-02;2316503;gabriela.5144@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;03/03/2025;8199.43;Não;20;23070.396833/2023-48
+Gabriela Ribeiro Santos;509.332.809-04;3682890;gabriela.9267@ufj.edu.br;Técnico de Laboratório;ICET;F;20/11/2006;8126.77;Não;20;23070.190218/2015-89
+Ana Almeida Lopes;82353277322;3053190;ana.7156@ufj.edu.br;Assistente em Administração;PROGRAD;M;05/11/2012;4232.56;Não;30;23070.598928/2018-53
+Karen Gomes Fernandes;471.266.615-33;3866141;karen.4057@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;15/01/2003;11790.76;Não;20;23070.172324/2020-17
+Larissa Souza Alves;339.062.798-71;3571251;larissa.5425@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;23/03/2016;6589.93;Não;40;23070.173264/2017-87
+Vinícius Santos Pereira;191.275.939-08;3922664;vinicius.5951@ufj.edu.br;Técnico de Laboratório;ICS;M;09/02/2003;4601.24;Não;30;23070.806048/2017-32
+Bruno Moreira Martins;591.004.436-20;2053548;bruno.3542@ufj.edu.br;Assistente em Administração;PROGRAD;M;06/06/2004;18650.53;Não;40;23070.947630/2021-85
+Carla Lima Rodrigues;00722768354;2338570;carla.2585@ufj.edu.br;Auxiliar em Administração;ICET;M;19/06/2019;9072.55;Não;20;23070.730807/2018-34
+Samuel Ribeiro Alves;09006325856;2778924;samuel.7806@ufj.edu.br;Assistente em Administração;PROGRAD;M;01/08/2011;13479.05;Não;20;23070.679589/2025-49
+Olívia Rocha Silva;46332465697;3216110;olivia.4680@ufj.edu.br;Assistente em Administração;PROGRAD;M;02/01/2004;9325.04;Não;30;23070.313923/2020-18
+Rafaela Ribeiro Souza;769.659.596-22;2372413;rafaela.6757@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;31/01/2015;17135.15;Não;40;23070.983957/2021-44
+Rafaela Lima Rocha;09222514521;2481120;rafaela.7873@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;F;30/04/2015;15182.31;Não;30;23070.533284/2015-44
+Carla Gomes Rodrigues;430.297.081-28;1925595;carla.7983@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;22/09/1995;14778.74;Não;40;23070.893991/2017-49
+Matheus Alves Barbosa;95014962874;2091776;matheus.429@ufj.edu.br;Técnico de Laboratório;PROPEG;F;26/01/2022;4034.27;Não;40;23070.322736/2025-94
+João Lopes Martins;900.782.446-50;2807500;joao.6434@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;09/05/2014;20656.41;Não;40;23070.692516/2025-49
+Gabriela Soares Carvalho;508.559.256-55;1692762;gabriela.9363@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;15/05/2020;17264.84;Não;20;23070.443297/2022-30
+Pedro Pereira Rocha;689.270.472-73;1807139;pedro.3957@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;01/09/2013;10557.39;Não;20;23070.412750/2024-59
+Carla Fernandes Santos;862.886.887-97;3584001;carla.2785@ufj.edu.br;Assistente em Administração;PROGRAD;F;10/01/2006;15923.44;Não;40;23070.808664/2024-56
+Carla Soares Carvalho;561.344.088-32;1955706;carla.3865@ufj.edu.br;Auxiliar em Administração;Reitoria;F;10/06/2000;10505.80;Não;30;23070.591694/2021-84
+Carla Rodrigues Rocha;377.939.801-07;3824648;carla.2594@ufj.edu.br;Professor do Magistério Superior;ICS;M;24/08/2004;4820.20;Não;20;23070.132589/2015-90
+Eduarda Pereira Vieira;23133631470;1020429;eduarda.9736@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;F;03/10/2016;3864.53;Não;40;23070.723697/2021-71
+Felipe Santos Souza;59031775657;3412962;felipe.235@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;07/06/2024;14054.85;Sim;40;23070.183028/2022-58
+Karen Alves Ferreira;483.438.715-10;1305053;karen.5131@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;12/07/2014;14757.32;Não;40;23070.161428/2026-98
+Samuel Almeida Silva;28204009305;3754771;samuel.8524@ufj.edu.br;Auxiliar em Administração;Reitoria;M;17/02/2023;16554.53;Não;20;23070.978051/2018-31
+Daniel Martins Dias;059.324.183-54;1582305;daniel.5749@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;09/03/2002;9857.97;Não;20;23070.271993/2016-38
+Daniel Souza Carvalho;542.832.670-07;1425780;daniel.1377@ufj.edu.br;Técnico de Laboratório;ICS;F;04/06/2014;21757.11;Não;40;23070.663103/2021-27
+Vinícius Silva Ferreira; 538.642.673-74 ;1066020;vinicius.2805@ufj.edu.br;Professor do Magistério Superior;PROGRAD;F;05/09/2016;16029.62;Sim;30;23070.318854/2025-12
+João Dias Silva;319.841.050-94;2876358;joao.5291@ufj.edu.br;Professor do Magistério Superior;PROGRAD;M;07/05/2002;13407.22;Não;30;23070.568274/2015-39
+Thiago Lopes Soares;79700830721;2647117;thiago.4476@ufj.edu.br;Professor do Magistério Superior;PROPEG;F;10/06/2009;9225.79;Não;20;23070.621719/2017-66
+Felipe Almeida Rocha;732.829.018-87;1990938;felipe.2147@ufj.edu.br;Assistente em Administração;ICS;F;26/01/2002;4201.01;Não;20;23070.547928/2018-59
+Samuel Silva Oliveira;905.024.065-85;1269341;samuel.1093@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;26/06/1998;16661.29;Não;40;23070.511961/2019-79
+Lucas Almeida Vieira;886.312.407-88;3769265;lucas.9908@ufj.edu.br;Assistente em Administração;PROGRAD;F;20/01/2006;13305.77;Não;20;23070.705604/2015-25
+Daniel Lima Costa;767.761.952-50;2123965;daniel.9258@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;15/09/2016;3741.20;Não;20;23070.571702/2021-49
+Karen Oliveira Lopes;702.238.045-76;1964702;karen.5012@ufj.edu.br;Auxiliar em Administração;ICBS;M;27/08/2015;15485.25;Não;20;23070.863917/2017-17
+Vinícius Ribeiro Rocha;284.898.735-93;3972727;vinicius.8235@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;14/10/2022;14545.99;Sim;20;23070.759156/2026-53
+Júlia Lopes Dias;240.939.866-90;1819769;julia.9945@ufj.edu.br;Assistente em Administração;SIBI;M;10/12/2018;8433.96;Não;30;23070.360531/2024-81
+Henrique Costa Neuhaus;523.918.867-05;2699788;henrique.2730@ufj.edu.br;Técnico de Laboratório;Reitoria;M;15/02/2005;18778.28;Não;20;23070.509394/2025-30
+Bruno Souza Carvalho;340.142.156-52;3892867;bruno.3225@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;F;23/08/2013;7023.83;Não;40;23070.683642/2021-33
+Gabriela Alves Ribeiro;444.551.434-91;2218405;gabriela.2423@ufj.edu.br;Professor do Magistério Superior;ICS;M;25/03/2010;8037.62;Não;30;23070.695202/2020-71
+Larissa Gomes Ferreira;188.424.638-92;1459950;larissa.6024@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;F;18/04/2013;8189.10;Não;40;23070.282072/2019-94
+Mariana Gomes Ferreira;872.473.539-61;3593426;mariana.8665@ufj.edu.br;Assistente em Administração;ICS;M;04/10/2005;19227.28;Não;30;23070.948844/2016-43
+Lucas Rocha Oliveira;347.923.057-13;3339184;lucas.2820@ufj.edu.br;Assistente em Administração;Reitoria;F;26/02/1996;16760.14;Não;30;23070.524151/2019-40
+Gustavo Lopes Fernandes;624.301.460-61;2785824;gustavo.6903@ufj.edu.br;Técnico de Laboratório;ICS;F;09/12/2011;18371.05;Não;30;23070.354117/2026-67
+João Barbosa Souza;218.790.650-70;2781491;joao.1280@ufj.edu.br;Técnico de Laboratório;ICS;M;28/01/2021;3170.79;Não;20;23070.433888/2015-27
+Gustavo Alves Oliveira;040.272.898-03;2743253;gustavo.8389@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;29/09/2002;4141.48;Não;20;23070.377110/2026-99
+Vinícius Fernandes Gomes;07966997804;2095839;vinicius.2695@ufj.edu.br;Professor do Magistério Superior;ICS;M;20/10/1998;8287.03;Não;30;23070.511310/2015-92
+Pedro Pereira Lopes;86159528505;3512280;pedro.9834@ufj.edu.br;Técnico de Laboratório;PROPEG;M;05/08/2014;7053.46;Não;30;23070.836443/2024-74
+Felipe Vieira Pereira;;2318653;felipe.8184@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;28/06/2012;11427.98;Não;30;23070.854860/2025-22
+Bruno Ribeiro Vieira;48150439064;1991457;bruno.5596@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;22/10/2018;9755.73;Não;30;23070.749039/2025-59
+Nicolas Moreira Silva;635.476.075-66;1343461;nicolas.2818@ufj.edu.br;Professor do Magistério Superior;ICS;M;23/10/2000;10398.98;Não;30;23070.425898/2025-46
+Daniel Soares Silva;245.940.859-54;3655843;daniel.3846@ufj.edu.br;Técnico de Laboratório;PROPEG;F;02/02/2010;5992.07;Não;20;23070.593490/2022-85
+Karen Santos Almeida;655.737.485-05;1648899;karen.5420@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;16/09/2019;18759.55;Não;40;23070.986782/2025-16
+Carla Dias Lopes;227.929.496-60;2374705;carla.2665@ufj.edu.br;Auxiliar em Administração;SIBI;M;06/06/2006;15894.23;Não;40;23070.746510/2015-28
+Bruno Pereira Dias;407.008.415-04;3392221;bruno.1355@ufj.edu.br;Assistente em Administração;ICBS;M;23/04/2020;17056.12;Não;30;23070.332129/2026-79
+Karen Oliveira Moreira;976.352.946-87;1294956;karen.5126@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;23/12/1995;8151.27;Não;20;23070.123511/2021-41
+Gabriela Lima Carvalho;89787372852;1753121;gabriela.6275@ufj.edu.br;Auxiliar em Administração;Reitoria;F;08/10/2017;3780.27;Não;40;23070.169160/2022-20
+Thiago Martins Santos;330.854.418-08;3726738;thiago.4947@ufj.edu.br;Técnico de Laboratório;SIBI;F;29/10/2024;6433.95;Não;40;23070.308893/2016-38
+Pedro Fernandes Fernandes;21093676795;2919670;pedro.7608@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;18/06/2015;10172.03;Não;30;23070.446894/2024-17
+Gabriela Lima Soares;54351102624;3618344;gabriela.3357@ufj.edu.br;Assistente em Administração;PROPEG;F;17/07/2005;18629.12;Não;40;23070.887593/2017-34
+Júlia Pereira Alves;135.148.550-48;2948296;julia.384@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;21/05/2014;5633.68;Não;20;23070.504233/2022-46
+Júlia Souza Costa;144.876.216-23;2198099;julia.9225@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;F;30/04/2015;16248.00;Não;40;23070.575646/2018-16
+Felipe Vieira Gomes;95725202372;2515085;felipe.8320@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;04/01/2000;6055.35;Não;40;23070.377314/2023-81
+Vinícius Oliveira Vieira;949.516.599-72;1281939;vinicius.9577@ufj.edu.br;Assistente em Administração;SIBI;M;23/05/2008;11218.62;Não;20;23070.349830/2024-10
+Ana Lima Oliveira;242.867.855-80;2072256;ana.8098@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;M;15/11/2021;16062.38;Não;20;23070.818123/2019-58
+Olívia Santos Neuhaus;367.250.280-47;1240315;olivia.5082@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;30/06/2023;12410.45;Não;30;23070.144976/2025-41
+Daniel Carvalho Souza;40799216402;2468217;daniel.7897@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;12/12/2007;15304.34;Não;40;23070.799022/2018-26
+Beatriz Fernandes Martins;851.506.688-26;1294592;beatriz.5703@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;01/08/2009;9931.31;Não;30;23070.184883/2021-63
+Samuel Vieira Gomes;936.364.605-01;3385192;samuel.6080@ufj.edu.br;Professor do Magistério Superior;SIBI;F;21/03/1998;7162.59;Não;30;23070.297006/2017-26
+Isabela Ribeiro Oliveira;569.619.212-21;3689551;isabela.7049@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;02/01/2021;12235.60;Não;30;23070.698808/2023-90
+Vinícius Carvalho Neuhaus;96305270490;3972173;vinicius.3366@ufj.edu.br;Auxiliar em Administração;ICBS;F;04/08/2010;18460.37;Não;30;23070.362605/2017-40
+Ana Souza Rodrigues;690.176.319-02;1379487;ana.9359@ufj.edu.br;Técnico de Laboratório;Reitoria;M;07/08/2025;15380.13;Não;30;23070.799774/2020-38
+Thiago Martins Silva;223.063.567-00;1864383;thiago.5790@ufj.edu.br;Técnico de Laboratório;PROPEG;M;29/10/2022;16896.80;Não;40;23070.646137/2019-18
+Ana Gomes Silva;032.730.324-72;3196812;ana.2862@ufj.edu.br;Assistente em Administração;SIBI;F;28/07/2009;5419.17;Não;30;23070.979810/2021-20
+Daniel Fernandes Soares;203.806.958-12;3794230;daniel.6777@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;19/12/2003;20451.09;Sim;20;23070.844668/2016-22
+Larissa Ferreira Soares;779.036.666-14;1958546;larissa.6437@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;30/09/2017;4399.12;Não;30;23070.990293/2020-84
+Rafaela Lima Costa;;1843271;rafaela.8060@ufj.edu.br;Professor do Magistério Superior;ICBS;M;20/05/1996;18819.46;Não;20;23070.461796/2025-98
+Gabriela Dias Neuhaus;32452756768;1411644;gabriela.9546@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;24/07/2011;10653.36;Não;20;23070.578235/2016-26
+Júlia Martins Costa;94891852992;3119514;julia.3908@ufj.edu.br;Auxiliar em Administração;ICBS;F;24/04/1998;9232.12;Não;30;23070.563174/2022-62
+Isabela Vieira Oliveira;16576528230;1561523;isabela.6346@ufj.edu.br;Auxiliar em Administração;PROPEG;M;12/04/2020;15661.79;Não;20;23070.690058/2019-81
+Isabela Vieira Gomes;45776613817;3248380;isabela.7168@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;F;10/07/1996;16433.64;Não;20;23070.831318/2020-86
+Lucas Neuhaus Martins;832.395.936-61;1064026;lucas.1927@ufj.edu.br;Assistente em Administração;ICS;F;31/07/2023;11733.82;Não;20;23070.689216/2020-95
+Henrique Carvalho Santos;780.720.203-31;3658713;henrique.3527@ufj.edu.br;Auxiliar em Administração;ICS;F;31/01/2002;3216.72;Não;40;23070.547661/2021-71
+Nicolas Pereira Almeida;03734483689;2516648;nicolas.6899@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;26/12/2020;14949.60;Não;30;23070.791381/2020-72
+Thiago Gomes Alves;770.546.739-99;2023362;thiago.1253@ufj.edu.br;Assistente em Administração;ICET;M;19/02/2007;21766.93;Não;40;23070.658555/2022-40
+Júlia Dias Santos;886.810.253-68;1396443;julia.2248@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;24/09/2000;9008.50;Sim;40;23070.151069/2025-14
+Tatiane Costa Soares;01461597056;1171485;tatiane.429@ufj.edu.br;Auxiliar em Administração;ICET;F;22/03/2015;6983.06;Não;30;23070.370147/2021-66
+Beatriz Moreira Pereira;743.693.908-42;3534964;beatriz.4536@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;20/10/2020;10181.30;Não;20;23070.250419/2016-35
+Ana Ribeiro Gomes;84251119002;1823421;ana.5799@ufj.edu.br;Assistente em Administração;ICET;M;13/06/2002;15574.80;Não;20;23070.428742/2024-67
+Vinícius Barbosa Neuhaus;032.388.767-83;2632376;vinicius.7058@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;27/06/2018;13967.53;Não;20;23070.311825/2019-12
+Larissa Alves Vieira;783.874.430-00;3214791;larissa.1647@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;24/03/2002;16121.04;Não;20;23070.764418/2024-97
+Olívia Moreira Silva;63820715444;3345624;olivia.1318@ufj.edu.br;Assistente em Administração;ICS;F;05/01/2005;18673.16;Não;30;23070.634097/2021-17
+Karen Almeida Almeida;771.928.892-02;1139961;karen.3740@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;22/08/2014;8126.51;Não;40;23070.888950/2017-40
+Matheus Silva Alves;677.871.924-96;3504414;matheus.7745@ufj.edu.br;Técnico de Laboratório;PROPEG;M;16/11/2015;4218.74;Não;30;23070.704176/2021-71
+Isabela Moreira Ribeiro;45375257467;2246425;isabela.8500@ufj.edu.br;Técnico em Assuntos Educacionais;PROPEG;F;22/10/2013;15439.21;Sim;40;23070.150888/2026-24
+Rafaela Ribeiro Souza;115.673.385-50;1312759;rafaela.5249@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;06/03/2017;21870.55;Não;20;23070.793128/2021-78
+Ana Barbosa Fernandes;31934650200;3033683;ana.5253@ufj.edu.br;Técnico de Laboratório;ICET;F;23/01/2023;8684.71;Não;30;23070.495126/2018-98
+Henrique Alves Fernandes;349.524.570-79;2421876;henrique.1273@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;19/01/2013;6655.19;Não;40;23070.312367/2017-44
+Matheus Neuhaus Rodrigues;618.628.697-58;2052507;matheus.7897@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;18/05/2023;11918.47;Não;40;23070.461279/2025-45
+Pedro Fernandes Almeida;268.193.192-40;1750164;pedro.9380@ufj.edu.br;Professor do Magistério Superior;ICBS;F;04/04/2001;12698.15;Não;30;23070.294437/2020-40
+Matheus Vieira Lima;185.455.418-21;3570756;matheus.2700@ufj.edu.br;Auxiliar em Administração;Reitoria;F;20/09/2006;17550.63;Não;20;23070.464019/2021-38
+Ana Alves Ferreira;673.549.047-91;3430900;ana.8966@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;19/02/2014;18738.05;Não;40;23070.557898/2025-27
+Carla Alves Rodrigues;508.628.685-99;2618727;carla.4796@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;08/04/1997;16019.23;Não;40;23070.283331/2018-12
+Tatiane Ferreira Ribeiro;289.467.363-99;1327298;tatiane.6508@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;18/05/2012;3795.73;Não;40;23070.513276/2017-75
+Beatriz Silva Pereira;649.084.749-31;1338631;beatriz.1489@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;30/06/2025;3656.82;Sim;20;23070.847980/2026-22
+Mariana Carvalho Pereira;622.845.541-99;2216785;mariana.53@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;M;08/08/2022;20361.97;Não;30;23070.259659/2017-83
+Lucas Oliveira Souza;848.610.660-50;3767503;lucas.995@ufj.edu.br;Técnico de Laboratório;ICET;M;15/10/2013;14231.62;Não;30;23070.374566/2024-94
+Karen Alves Soares;916.244.106-00;2631003;karen.8064@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;10/02/2016;19599.17;Não;20;23070.179852/2021-54
+Bruno Ferreira Dias;38935440701;1319876;bruno.1118@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;28/08/2022;12800.39;Não;20;23070.793342/2025-13
+Lucas Rocha Neuhaus;66714853300;3755901;lucas.3273@ufj.edu.br;Técnico de Laboratório;ICS;M;01/06/2015;13923.31;Não;30;23070.871272/2016-31
+Tatiane Fernandes Moreira;92202881506;3741294;tatiane.2975@ufj.edu.br;Auxiliar em Administração;PROPEG;F;19/12/1999;19050.12;Não;40;23070.103759/2016-30
+Nicolas Barbosa Carvalho;05073249194;1971752;nicolas.9853@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;F;11/11/2025;17257.63;Não;40;23070.892373/2017-72
+Isabela Barbosa Martins;383.844.037-40;3694246;isabela.6448@ufj.edu.br;Assistente em Administração;Reitoria;M;04/12/2001;19016.56;Não;30;23070.873196/2023-12
+Gabriela Pereira Silva;414.863.290-80;3161502;gabriela.5241@ufj.edu.br;Assistente em Administração;ICET;M;06/02/2025;12711.99;Não;20;23070.450832/2024-13
+Karen Souza Fernandes;37721090717;2061724;karen.4743@ufj.edu.br;Técnico de Laboratório;Reitoria;F;21/03/1998;11961.64;Não;30;23070.995599/2026-11
+Ana Alves Moreira;68848657338;3008496;ana.4823@ufj.edu.br;Auxiliar em Administração;SIBI;M;30/11/2011;20966.95;Não;20;23070.512885/2021-17
+Beatriz Gomes Lopes;20818036826;3492306;beatriz.3462@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;15/12/2000;18019.82;Não;40;23070.755517/2019-10
+João Alves Vieira;51602695768;2850346;joao.6128@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;24/02/2020;8503.71;Não;20;23070.327570/2025-22
+Nicolas Alves Martins;175.248.135-62;2023849;nicolas.7996@ufj.edu.br;Assistente em Administração;ICBS;F;05/07/2022;7184.06;Não;40;23070.899930/2020-40
+Vinícius Ribeiro Rodrigues;608.853.298-05;2962886;vinicius.3888@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;09/10/1998;7825.22;Não;30;23070.976365/2026-48
+Olívia Costa Lima;377.049.909-34;2749070;olivia.7527@ufj.edu.br;Professor do Magistério Superior;PROGRAD;M;19/06/2012;21556.59;Não;30;23070.572613/2018-88
+Mariana Souza Santos;405.736.891-48;1214657;mariana.8511@ufj.edu.br;Assistente em Administração;ICS;M;27/01/2009;11156.98;Não;20;23070.133236/2022-30
+Thiago Souza Dias;877.169.916-39;2343329;thiago.8305@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;02/02/2006;8855.85;Não;20;23070.376499/2023-52
+Olívia Fernandes Moreira;126.572.818-69;1602178;olivia.9624@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;03/02/2024;6127.49;Não;40;23070.710795/2016-89
+Mariana Silva Rocha;158.553.730-61;3961838;mariana.4566@ufj.edu.br;Técnico de Laboratório;SIBI;F;24/07/2000;13062.63;Não;30;23070.618016/2015-73
+Daniel Carvalho Barbosa;481.440.004-71;1151872;daniel.7293@ufj.edu.br;Técnico de Laboratório;ICET;F;11/09/2005;17710.28;Sim;20;23070.861879/2021-49
+Beatriz Santos Almeida;972.968.228-30;3111003;beatriz.5419@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;29/12/2006;7913.84;Não;30;23070.703689/2026-86
+Eduarda Ribeiro Souza;973.665.475-30;3133764;eduarda.7570@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;M;01/01/1998;20294.91;Não;30;23070.296622/2024-99
+Eduarda Ribeiro Rocha;067.718.536-75;1008482;eduarda.1760@ufj.edu.br;Assistente em Administração;Reitoria;F;15/07/2006;4164.08;Não;30;23070.495334/2015-15
+João Souza Alves;667.752.707-71;1463467;joao.2561@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;11/09/2014;11169.52;Não;30;23070.109720/2021-47
+Felipe Moreira Almeida;90438817672;2937160;felipe.6524@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;14/06/2001;17026.61;Não;20;23070.515515/2025-39
+Tatiane Oliveira Costa;647.256.046-31;2960388;tatiane.8404@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;20/07/2014;14786.73;Não;20;23070.435830/2026-99
+Lucas Santos Dias;613.409.731-46;1566508;lucas.2545@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;11/09/2014;11273.11;Sim;30;23070.787849/2015-51
+Henrique Neuhaus Rocha;21694353281;3099580;henrique.7126@ufj.edu.br;Técnico de Laboratório;ICET;M;08/11/2019;19899.88;Não;40;23070.133577/2020-67
+Henrique Ferreira Souza;78864555250;2714471;henrique.1815@ufj.edu.br;Professor do Magistério Superior;ICET;M;02/07/1995;21865.16;Não;30;23070.621903/2015-56
+Felipe Barbosa Ribeiro;68744123531;3825409;felipe.9622@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;06/04/2009;13665.01;Não;30;23070.358483/2020-65
+Ana Santos Martins;551.517.975-73;1316905;ana.9595@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;09/10/2004;4271.42;Sim;30;23070.941603/2018-44
+Beatriz Lima Costa;019.762.134-10;2748508;beatriz.1471@ufj.edu.br;Assistente em Administração;SIBI;F;07/05/2009;5825.24;Não;30;23070.907425/2020-41
+Eduarda Rodrigues Rodrigues;470.810.148-10;3898214;eduarda.1781@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;10/08/2022;13609.03;Não;40;23070.730289/2025-42
+Henrique Almeida Gomes;126.817.930-25;1059580;henrique.8549@ufj.edu.br;Assistente em Administração;ICET;M;09/05/2024;20272.49;Não;40;23070.226603/2019-12
+Gabriela Alves Gomes;050.810.563-32;2431408;gabriela.8500@ufj.edu.br;Auxiliar em Administração;ICET;F;28/09/1999;17779.97;Sim;20;23070.530893/2026-63
+Tatiane Gomes Carvalho;;1575025;tatiane.1240@ufj.edu.br;Assistente em Administração;SIBI;M;06/12/2013;17739.81;Não;20;23070.256271/2026-97
+Gustavo Neuhaus Ribeiro;362.074.988-44;2105030;gustavo.9591@ufj.edu.br;Auxiliar em Administração;ICS;F;09/06/2012;3085.50;Não;20;23070.356577/2018-20
+Gustavo Lima Neuhaus;657.166.578-69;3649619;gustavo.1591@ufj.edu.br;Professor do Magistério Superior;PROGRAD;M;28/07/1997;8760.92;Não;40;23070.808221/2021-47
+Larissa Souza Martins;08629532270;1948373;larissa.386@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;17/04/2012;7838.79;Não;30;23070.203533/2018-95
+Tatiane Ribeiro Ribeiro;586.180.583-00;3418472;tatiane.4030@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;03/03/2007;15036.30;Não;20;23070.808133/2025-70
+Rafaela Soares Ribeiro;819.206.965-63;2597570;rafaela.3223@ufj.edu.br;Assistente em Administração;SIBI;F;26/07/2015;11276.23;Não;20;23070.534443/2023-40
+Carla Ferreira Lopes;418.399.557-40;3353103;carla.546@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;F;20/05/2015;12445.54;Não;20;23070.540920/2017-82
+João Ribeiro Silva;69447353428;1400482;joao.4628@ufj.edu.br;Auxiliar em Administração;ICS;F;24/09/2004;6539.31;Não;40;23070.229704/2023-65
+Matheus Neuhaus Carvalho;906.674.772-25;1217013;matheus.1608@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;26/01/1995;13474.78;Não;20;23070.877707/2022-81
+Felipe Martins Silva;877.795.334-76;1597550;felipe.2193@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;03/01/2001;8009.88;Não;30;23070.600058/2022-33
+Olívia Almeida Lima;502.188.521-93;1418623;olivia.4629@ufj.edu.br;Assistente em Administração;SIBI;F;12/03/2005;16508.53;Não;20;23070.710728/2021-78
+Pedro Fernandes Soares;204.759.835-48;3782446;pedro.8250@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;06/07/1997;19728.74;Não;40;23070.969680/2018-97
+Tatiane Ferreira Soares;202.546.167-47;3483248;tatiane.4758@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;26/07/2018;15625.62;Não;40;23070.641883/2021-37
+Júlia Carvalho Neuhaus;395.945.921-17;1481363;julia.9189@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;20/04/2005;21104.23;Não;40;23070.154168/2016-89
+Isabela Almeida Alves;962.638.965-66;2224987;isabela.9229@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;21/06/2016;13525.15;Não;20;23070.121312/2015-80
+Júlia Rocha Souza;;1126492;julia.1606@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;28/09/2021;4096.47;Não;20;23070.437443/2022-51
+Tatiane Costa Souza;90967108004;1006563;tatiane.4354@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;30/03/2007;5975.91;Não;40;23070.772252/2019-98
+Tatiane Martins Carvalho;294.830.517-97;1521341;tatiane.9616@ufj.edu.br;Técnico em Assuntos Educacionais;PROPEG;F;28/01/2003;15398.16;Não;30;23070.315662/2018-51
+Henrique Carvalho Almeida;777.734.265-70;3231505;henrique.7908@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;29/05/1995;8691.57;Não;30;23070.728375/2016-42
+Ana Lopes Lopes;28061990776;2108136;ana.6470@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;26/12/2024;8186.04;Não;40;23070.194479/2022-25
+Beatriz Ferreira Gomes;566.830.325-05;1827224;beatriz.6348@ufj.edu.br;Assistente em Administração;ICBS;M;14/08/2009;13108.36;Não;30;23070.613404/2018-50
+Gustavo Silva Lopes;107.283.947-40;2619030;gustavo.4401@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;30/06/2025;10198.67;Não;40;23070.770051/2024-36
+Matheus Martins Dias;196.275.644-00;1935183;matheus.9514@ufj.edu.br;Auxiliar em Administração;PROPEG;F;29/03/2023;14497.96;Não;30;23070.328287/2015-17
+Larissa Martins Alves;105.164.078-48;2939112;larissa.918@ufj.edu.br;Auxiliar em Administração;ICS;F;04/03/2004;17077.02;Não;20;23070.821238/2026-70
+Gustavo Rocha Dias;965.272.959-01;3282226;gustavo.6441@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;04/01/2010;9850.30;Não;40;23070.848921/2015-70
+Carla Ferreira Moreira;969.915.482-94;3005960;carla.165@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;23/09/2004;17742.68;Não;20;23070.234942/2021-75
+Tatiane Alves Lopes;602.136.884-33;1317686;tatiane.5903@ufj.edu.br;Técnico de Laboratório;ICS;F;02/04/2022;21825.69;Não;20;23070.834406/2025-92
+Lucas Oliveira Neuhaus;617.655.892-15;1650698;lucas.3616@ufj.edu.br;Assistente em Administração;ICBS;M;16/12/2019;12314.68;Não;30;23070.304429/2015-95
+Eduarda Rodrigues Fernandes;293.352.878-90;3568869;eduarda.8166@ufj.edu.br;Assistente em Administração;Reitoria;M;07/11/2021;15329.45;Não;20;23070.530480/2023-95
+João Neuhaus Lopes;45507283109;1041136;joao.2023@ufj.edu.br;Assistente em Administração;ICET;F;20/03/2019;12123.48;Não;30;23070.958600/2020-13
+Gustavo Dias Costa;058.010.886-44;3040452;gustavo.9750@ufj.edu.br;Assistente em Administração;PROGRAD;M;11/07/2014;4508.21;Não;40;23070.950729/2026-80
+Nicolas Martins Alves;465.333.477-30;2159734;nicolas.9415@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;21/11/2020;19989.13;Não;40;23070.551311/2017-74
+Daniel Barbosa Oliveira;237.438.734-86;2313750;daniel.833@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;23/05/1995;9070.33;Não;30;23070.596226/2017-63
+Ana Barbosa Lopes;962.914.597-95;2891198;ana.3880@ufj.edu.br;Técnico de Laboratório;ICET;M;16/01/2021;5182.18;Não;30;23070.887874/2019-72
+Gustavo Pereira Martins;397.885.874-61;3122171;gustavo.9768@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;M;23/03/2000;7650.07;Não;40;23070.661218/2019-43
+Isabela Neuhaus Barbosa;163.952.574-20;3002661;isabela.7820@ufj.edu.br;Assistente em Administração;Reitoria;M;20/09/2023;5998.41;Não;40;23070.387482/2023-68
+Olívia Ribeiro Martins;191.898.755-67;3066853;olivia.9719@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;03/09/2021;3769.32;Não;20;23070.439410/2024-11
+Karen Gomes Ribeiro;736.585.405-75;3379324;karen.1110@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;18/04/2003;8518.55;Não;40;23070.875300/2022-23
+Eduarda Alves Barbosa;06533535960;2980989;eduarda.5150@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;06/01/2002;12571.61;Não;20;23070.723285/2021-10
+Rafaela Lopes Fernandes;578.827.376-58;2038303;rafaela.786@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;23/01/2021;15183.30;Não;20;23070.558589/2021-62
+Ana Vieira Lopes;785.500.445-98;3775621;ana.769@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;17/01/2002;20957.94;Não;40;23070.910959/2026-13
+Matheus Oliveira Silva;932.265.278-00;1664120;matheus.5672@ufj.edu.br;Técnico de Laboratório;Reitoria;F;01/12/2009;14801.89;Não;40;23070.468290/2021-73
+Daniel Oliveira Almeida;398.724.581-62;3475941;daniel.9071@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;28/04/1995;12402.04;Não;20;23070.824233/2023-10
+Lucas Alves Neuhaus;972.683.950-51;2901860;lucas.403@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;02/05/2013;14514.19;Não;20;23070.917346/2017-78
+Daniel Costa Martins;870.278.537-44;3387239;daniel.9131@ufj.edu.br;Professor do Magistério Superior;PROGRAD;F;29/11/2008;4604.95;Não;30;23070.353056/2015-64
+Júlia Alves Vieira;85830684888;1856429;julia.6974@ufj.edu.br;Professor do Magistério Superior;SIBI;M;06/04/2002;6780.08;Não;30;23070.799094/2021-15
+Mariana Lopes Lopes;595.735.410-41;2335682;mariana.7250@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;15/07/1995;8579.62;Não;40;23070.965159/2026-78
+Larissa Barbosa Neuhaus;108.558.723-14;2437019;larissa.7946@ufj.edu.br;Assistente em Administração;PROPEG;M;25/03/2023;5830.60;Não;20;23070.402126/2016-12
+Thiago Gomes Oliveira;749.316.608-00;3814868;thiago.1957@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;26/05/2010;15069.03;Não;30;23070.193671/2018-92
+João Silva Moreira;50004584007;3687380;joao.9082@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;14/01/1996;10716.62;Não;40;23070.814888/2015-93
+Mariana Gomes Barbosa;935.658.036-73;1885693;mariana.9224@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;14/04/2001;19545.73;Não;30;23070.908678/2023-22
+Pedro Santos Soares;351.424.496-06;2683499;pedro.4069@ufj.edu.br;Professor do Magistério Superior;ICET;F;28/08/2006;9782.35;Não;40;23070.675430/2015-44
+Júlia Neuhaus Fernandes;867.251.409-20;2579070;julia.1803@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;19/04/1998;12458.51;Não;40;23070.625425/2016-60
+Nicolas Fernandes Fernandes;03846912859;1402360;nicolas.5987@ufj.edu.br;Professor do Magistério Superior;SIBI;M;08/08/2009;7961.07;Não;20;23070.487650/2022-39
+Daniel Rodrigues Ribeiro;12769876252;1678639;daniel.9578@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;26/07/2007;9913.34;Não;40;23070.691469/2025-74
+Vinícius Almeida Souza;331.571.604-86;1723474;vinicius.6279@ufj.edu.br;Assistente em Administração;PROGRAD;M;05/12/1998;20036.43;Não;30;23070.375243/2016-57
+Felipe Carvalho Lima;58296945495;1362015;felipe.9403@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;29/05/2006;14303.81;Não;30;23070.241596/2015-87
+Gabriela Fernandes Alves;965.242.760-86;3957125;gabriela.7970@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;01/08/2014;7969.06;Não;30;23070.103567/2017-65
+Júlia Souza Alves;425.556.183-41;1601372;julia.7059@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;06/07/2000;19398.69;Não;20;23070.983389/2015-83
+Matheus Ribeiro Lima;527.505.688-54;3678535;matheus.1021@ufj.edu.br;Assistente em Administração;ICBS;F;04/09/2014;5970.73;Não;30;23070.297286/2018-49
+Bruno Moreira Dias;93781326772;1664198;bruno.7404@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;16/08/2000;11527.68;Não;30;23070.560289/2019-65
+Vinícius Costa Soares;194.687.749-29;3877273;vinicius.2484@ufj.edu.br;Assistente em Administração;PROGRAD;F;09/04/1998;6823.83;Não;40;23070.618945/2017-61
+Nicolas Soares Lima;905.366.783-08;1783183;nicolas.530@ufj.edu.br;Professor do Magistério Superior;SIBI;F;04/04/2004;19611.61;Não;40;23070.115533/2020-41
+João Santos Alves;833.315.180-93;1442080;joao.6531@ufj.edu.br;Assistente em Administração;ICET;F;12/03/2006;11044.12;Não;20;23070.725991/2018-74
+Rafaela Moreira Neuhaus;531.154.397-33;3282445;rafaela.1554@ufj.edu.br;Técnico de Laboratório;Reitoria;M;19/11/1998;19344.85;Não;20;23070.122532/2025-58
+Beatriz Carvalho Silva;236.504.602-97;2721333;beatriz.2870@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;27/06/2001;20728.90;Sim;20;23070.769335/2023-99
+Eduarda Carvalho Rocha;35062108403;1139107;eduarda.1277@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;14/09/2012;5583.02;Não;40;23070.167418/2015-82
+Vinícius Lopes Rocha;686.650.836-34;3316702;vinicius.1532@ufj.edu.br;Auxiliar em Administração;ICBS;F;19/01/2008;3797.47;Sim;30;23070.305483/2015-77
+Matheus Almeida Oliveira;390.390.920-36;1218309;matheus.5601@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;21/08/2016;3138.17;Não;40;23070.398367/2022-46
+Rafaela Costa Rocha;888.921.327-25;1958029;rafaela.8741@ufj.edu.br;Assistente em Administração;ICBS;F;26/09/2021;17908.73;Não;20;23070.702823/2022-95
+Matheus Ferreira Costa;14938475464;1984505;matheus.1407@ufj.edu.br;Auxiliar em Administração;SIBI;M;12/03/2011;14402.93;Não;20;23070.160220/2022-90
+Tatiane Ferreira Neuhaus;636.698.375-58;2507750;tatiane.5998@ufj.edu.br;Assistente em Administração;PROPEG;F;17/03/2019;12363.92;Não;40;23070.624079/2026-69
+Bruno Barbosa Vieira;31721135901;3963751;bruno.8207@ufj.edu.br;Assistente em Administração;Reitoria;F;10/08/2005;5089.83;Não;40;23070.541047/2024-63
+Isabela Silva Souza;46019335283;1029924;isabela.7133@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;18/10/2025;13773.89;Não;30;23070.879344/2019-26
+Beatriz Martins Martins;331.614.082-41;1798181;beatriz.1736@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;31/12/2025;11528.68;Não;40;23070.409438/2020-69
+Gustavo Lima Santos;199.508.190-67;1023822;gustavo.5461@ufj.edu.br;Técnico de Laboratório;Reitoria;M;21/01/2002;18248.81;Sim;30;23070.727154/2020-21
+Pedro Carvalho Pereira;413.022.867-65;1410264;pedro.900@ufj.edu.br;Técnico de Laboratório;PROPEG;M;22/12/1995;6202.10;Não;20;23070.484127/2022-66
+Olívia Gomes Oliveira;905.717.532-05;1538989;olivia.8136@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;28/04/2002;10481.54;Não;40;23070.587157/2023-89
+Júlia Soares Barbosa;168.317.151-92;1392655;julia.1102@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;19/01/2002;8562.49;Não;30;23070.481955/2019-63
+Olívia Alves Oliveira;371.741.906-42;2687315;olivia.9793@ufj.edu.br;Assistente em Administração;PROPEG;F;07/05/2019;9685.79;Não;20;23070.301385/2019-10
+Daniel Rocha Oliveira;617.061.301-71;1434230;daniel.2069@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;24/10/2024;21094.94;Não;40;23070.192115/2022-30
+Ana Pereira Costa;656.400.191-66;3792164;ana.5206@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;20/08/2014;13506.15;Sim;30;23070.178769/2016-63
+Isabela Alves Lima;241.147.546-28;2830805;isabela.2377@ufj.edu.br;Auxiliar em Administração;ICBS;F;07/04/2005;21094.30;Não;30;23070.408126/2017-19
+Thiago Oliveira Carvalho;460.389.515-12;3572708;thiago.2448@ufj.edu.br;Assistente em Administração;SIBI;M;16/04/2009;5790.38;Não;30;23070.400547/2021-42
+Karen Alves Pereira;64950605488;1433691;karen.1584@ufj.edu.br;Técnico de Laboratório;ICS;F;17/10/2023;15811.65;Não;40;23070.928118/2018-90
+Daniel Dias Silva;890.786.957-06;2575971;daniel.886@ufj.edu.br;Auxiliar em Administração;Reitoria;F;21/04/2007;5023.08;Não;40;23070.391829/2025-46
+Pedro Gomes Lopes;43597369758;1144402;pedro.1546@ufj.edu.br;Auxiliar em Administração;PROPEG;F;11/04/2011;18896.98;Não;40;23070.607182/2020-16
+Isabela Silva Vieira;01185968962;3921464;isabela.7344@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;03/08/2002;13728.53;Não;40;23070.471519/2015-86
+Lucas Lopes Vieira;18472668002;2663998;lucas.3376@ufj.edu.br;Auxiliar em Administração;ICBS;M;14/06/1998;11094.39;Não;20;23070.725818/2020-44
+Bruno Moreira Neuhaus;627.890.880-80;2651518;bruno.8239@ufj.edu.br;Professor do Magistério Superior;ICS;F;14/12/2024;18611.92;Não;40;23070.448375/2024-27
+Samuel Rodrigues Ferreira;12567725008;3894620;samuel.3519@ufj.edu.br;Assistente em Administração;SIBI;F;17/01/2014;6322.40;Não;20;23070.373893/2016-34
+Isabela Ferreira Lopes;732.357.374-21;1754547;isabela.1668@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;30/04/2022;7799.98;Não;40;23070.350043/2022-43
+Daniel Ribeiro Rocha;199.425.059-38;1570180;daniel.5416@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;06/02/2011;16092.66;Não;40;23070.615581/2022-87
+Thiago Moreira Barbosa;42737957281;1933345;thiago.8539@ufj.edu.br;Técnico de Laboratório;ICS;F;24/02/2021;5823.17;Não;20;23070.206931/2025-91
+Carla Pereira Rocha;10753502470;2698716;carla.9459@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;25/08/2002;7011.45;Não;20;23070.290169/2018-31
+Bruno Fernandes Lopes;857.094.391-18;2042501;bruno.7874@ufj.edu.br;Auxiliar em Administração;PROPEG;M;16/04/2018;6896.94;Não;20;23070.336130/2016-64
+Gustavo Fernandes Ferreira;08099371585;1447571;gustavo.3809@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;06/11/2021;13344.83;Não;20;23070.666558/2015-35
+Olívia Rocha Lima;738.113.370-92;3814979;olivia.4109@ufj.edu.br;Assistente em Administração;SIBI;F;25/09/2008;19003.97;Não;20;23070.560976/2022-11
+Ana Costa Pereira;588.234.811-04;3144018;ana.459@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;07/08/1997;18313.47;Não;40;23070.393949/2022-71
+Tatiane Fernandes Ferreira;875.371.564-09;1420751;tatiane.5271@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;22/09/1995;10245.19;Não;30;23070.163809/2025-94
+Júlia Martins Alves;311.916.119-57;2394141;julia.5530@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;21/03/2004;16801.55;Não;30;23070.818462/2015-39
+Pedro Lopes Barbosa;70379306107;3258432;pedro.9524@ufj.edu.br;Professor do Magistério Superior;ICET;M;24/08/2011;12829.84;Não;20;23070.945625/2016-60
+Felipe Lima Almeida;424.684.732-13;2510728;felipe.5273@ufj.edu.br;Técnico de Laboratório;PROPEG;F;25/10/2020;15550.84;Não;40;23070.329473/2021-66
+Vinícius Rocha Souza;72095789008;1982115;vinicius.5150@ufj.edu.br;Professor do Magistério Superior;ICS;M;16/03/2019;19334.28;Sim;40;23070.375831/2019-51
+Nicolas Costa Moreira;817.442.054-18;1232917;nicolas.5933@ufj.edu.br;Assistente em Administração;PROPEG;M;22/09/2016;18153.73;Não;40;23070.925296/2017-16
+Daniel Neuhaus Martins;599.300.134-82;3632642;daniel.1295@ufj.edu.br;Professor do Magistério Superior;PROPEG;F;21/05/2012;14971.49;Não;20;23070.983848/2019-44
+Nicolas Ribeiro Gomes;000.040.046-71;2069002;nicolas.5888@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;14/09/2018;18046.76;Não;40;23070.949062/2022-54
+Felipe Ribeiro Carvalho;;3313564;felipe.9528@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;24/01/2014;5556.48;Não;20;23070.187194/2018-77
+Bruno Moreira Lopes;118.121.652-42;3857428;bruno.6119@ufj.edu.br;Auxiliar em Administração;ICS;M;24/05/2020;9268.12;Não;20;23070.214136/2020-12
+Olívia Oliveira Lopes;64776310325;1655610;olivia.4065@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;01/03/2016;4100.30;Não;30;23070.204480/2021-75
+Isabela Gomes Lima;645.892.441-01;3786179;isabela.8894@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;F;10/11/2005;19414.99;Não;30;23070.882112/2025-97
+Isabela Lopes Moreira;297.591.448-24;3412791;isabela.5019@ufj.edu.br;Professor do Magistério Superior;PROGRAD;M;29/03/2010;19163.98;Não;30;23070.524859/2018-84
+Eduarda Rocha Neuhaus;87807376767;2753479;eduarda.4182@ufj.edu.br;Técnico de Laboratório;Reitoria;M;29/10/2018;3860.45;Não;20;23070.467642/2016-82
+Daniel Fernandes Almeida;28974767619;2783010;daniel.6568@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;23/12/2021;6604.80;Não;30;23070.979339/2019-26
+Karen Vieira Dias;317.697.085-45;2763538;karen.7341@ufj.edu.br;Auxiliar em Administração;ICS;F;09/03/2023;10120.59;Não;40;23070.924426/2018-85
+Larissa Dias Carvalho;447.771.405-04;2888617;larissa.7678@ufj.edu.br;Técnico em Assuntos Educacionais;PROPEG;F;02/11/1998;9839.53;Sim;30;23070.747707/2019-14
+Larissa Barbosa Moreira;857.525.637-80;2083542;larissa.4386@ufj.edu.br;Assistente em Administração;PROPEG;M;09/02/2010;16480.86;Não;30;23070.973931/2025-62
+Gabriela Pereira Costa;205.095.307-02;1673389;gabriela.7717@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;14/06/2012;13863.91;Não;40;23070.622169/2015-81
+Tatiane Lima Ferreira;660.366.980-38;3668505;tatiane.3080@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;08/04/2019;6277.11;Não;40;23070.963834/2019-35
+Júlia Ribeiro Santos;79616537750;2958884;julia.8619@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;06/10/1999;10981.43;Não;20;23070.714904/2016-59
+Gabriela Dias Carvalho;072.592.501-94;2628216;gabriela.9945@ufj.edu.br;Assistente em Administração;SIBI;M;13/10/2018;4177.59;Não;20;23070.318271/2015-71
+Matheus Santos Silva;334.902.374-63;1971813;matheus.2923@ufj.edu.br;Auxiliar em Administração;ICBS;M;20/12/2022;8346.73;Não;20;23070.830547/2021-96
+Tatiane Rocha Ribeiro;911.294.640-08;2037156;tatiane.1126@ufj.edu.br;Auxiliar em Administração;ICBS;M;23/11/2021;20207.92;Não;30;23070.718789/2020-22
+Carla Rocha Rodrigues;;1790902;carla.3786@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;14/01/2022;21088.96;Sim;40;23070.553732/2025-84
+Isabela Rodrigues Alves;438.375.428-74;3100964;isabela.4923@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;28/10/2005;8823.33;Não;30;23070.156319/2026-41
+Ana Neuhaus Ferreira;721.793.162-24;2500512;ana.773@ufj.edu.br;Assistente em Administração;Reitoria;F;16/01/2014;11426.77;Não;30;23070.982796/2025-91
+João Dias Moreira;726.877.938-09;3793443;joao.8636@ufj.edu.br;Assistente em Administração;ICS;F;15/08/2018;21382.94;Não;40;23070.611278/2022-42
+Pedro Fernandes Martins;104.076.296-45;3602266;pedro.6250@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;17/03/2009;12235.46;Não;40;23070.152633/2017-12
+João Silva Lima;07191294353;3887679;joao.4081@ufj.edu.br;Professor do Magistério Superior;ICBS;M;07/05/2011;11318.25;Não;30;23070.750456/2021-38
+Thiago Ribeiro Costa;;3442929;thiago.3442@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;F;12/05/1996;19762.93;Não;40;23070.416819/2020-60
+Olívia Pereira Oliveira;700.174.931-10;2891679;olivia.5899@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;22/04/1995;6512.82;Não;40;23070.991243/2022-37
+Olívia Alves Pereira;701.014.926-77;1656344;olivia.1267@ufj.edu.br;Auxiliar em Administração;ICBS;F;19/05/2025;20032.63;Não;20;23070.536132/2016-36
+Rafaela Martins Costa;96602514326;2431899;rafaela.8898@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;16/11/1997;18770.96;Não;20;23070.924365/2015-48
+Karen Santos Oliveira;311.959.602-71;3021314;karen.6665@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;28/09/2016;14532.08;Não;30;23070.369136/2023-52
+Mariana Rodrigues Costa;042.246.406-60;3477419;mariana.4326@ufj.edu.br;Técnico de Laboratório;ICS;M;20/02/2010;19201.94;Não;40;23070.643395/2017-73
+Beatriz Lopes Souza;488.160.580-13;1317251;beatriz.9308@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;M;25/12/2016;3798.73;Não;30;23070.873866/2023-58
+Karen Santos Lima;41442942690;3070665;karen.317@ufj.edu.br;Auxiliar em Administração;ICET;M;15/12/1996;4231.15;Não;20;23070.559543/2025-75
+Matheus Carvalho Ferreira;497.042.416-07;3363238;matheus.8282@ufj.edu.br;Assistente em Administração;ICBS;F;22/12/2014;21541.16;Não;20;23070.560470/2025-11
+Bruno Carvalho Fernandes;43659723916;3728634;bruno.7669@ufj.edu.br;Técnico de Laboratório;ICS;F;13/01/2009;7779.93;Não;20;23070.438109/2015-13
+Thiago Lopes Carvalho;;3884891;thiago.7500@ufj.edu.br;Professor do Magistério Superior;ICET;F;17/02/2015;20339.20;Não;20;23070.631527/2019-57
+Lucas Almeida Carvalho;67706672158;3533830;lucas.2620@ufj.edu.br;Auxiliar em Administração;Reitoria;M;18/04/2021;19418.56;Não;20;23070.765940/2024-29
+Daniel Ribeiro Ferreira;259.783.367-41;2176033;daniel.901@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;25/10/2025;17636.84;Não;40;23070.947677/2019-46
+Júlia Almeida Rocha;698.801.225-77;2698712;julia.2124@ufj.edu.br;Auxiliar em Administração;Reitoria;M;23/04/1999;17116.77;Não;40;23070.140162/2017-55
+Pedro Dias Santos;620.637.035-66;2413694;pedro.5772@ufj.edu.br;Professor do Magistério Superior;PROPEG;F;23/07/2012;11324.12;Não;20;23070.556752/2026-62
+Eduarda Vieira Martins;586.360.253-89;2575869;eduarda.8422@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;04/10/2022;5815.27;Não;30;23070.477054/2015-80
+Ana Martins Barbosa;97873871835;1839236;ana.4720@ufj.edu.br;Professor do Magistério Superior;ICET;F;09/08/2014;10400.69;Não;40;23070.401147/2018-82
+Henrique Silva Silva;03560897033;2609828;henrique.4530@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;M;24/09/2011;14852.56;Não;30;23070.590186/2024-16
+Larissa Costa Neuhaus;304.702.789-78;1098988;larissa.2628@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;04/02/2000;21957.96;Não;20;23070.436217/2025-16
+Daniel Barbosa Fernandes;575.473.880-35;3273057;daniel.4642@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;03/03/2012;6038.36;Não;30;23070.922143/2015-66
+Felipe Ribeiro Costa;05285155002;1491011;felipe.3098@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;13/08/1998;4745.55;Não;40;23070.597007/2025-54
+Ana Neuhaus Ribeiro;91841805106;2214222;ana.1678@ufj.edu.br;Professor do Magistério Superior;ICET;M;02/08/2006;15007.06;Não;30;23070.870678/2020-18
+Karen Carvalho Vieira;332.769.268-81;3398072;karen.9576@ufj.edu.br;Técnico de Laboratório;Reitoria;M;10/06/2022;6858.23;Não;20;23070.807144/2020-32
+Gabriela Barbosa Santos;056.360.712-21;2265293;gabriela.2026@ufj.edu.br;Técnico de Laboratório;Reitoria;M;13/08/2022;4644.42;Não;40;23070.953647/2016-82
+Henrique Carvalho Martins;364.365.314-08;2321697;henrique.9777@ufj.edu.br;Assistente em Administração;SIBI;F;07/07/2011;3602.82;Não;30;23070.214151/2019-58
+Júlia Pereira Rocha;187.989.763-62;2006018;julia.769@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;25/12/2001;18398.55;Não;20;23070.825092/2023-77
+Larissa Pereira Souza;602.509.270-20;2084251;larissa.104@ufj.edu.br;Assistente em Administração;Reitoria;M;10/01/2012;11146.09;Não;20;23070.951213/2022-93
+Eduarda Martins Santos;757.896.636-72;3111687;eduarda.484@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;09/10/2018;4099.79;Não;40;23070.254385/2018-34
+Bruno Vieira Almeida;;3553097;bruno.9525@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;05/06/2017;3957.14;Não;30;23070.204098/2023-98
+Mariana Rodrigues Souza;;3126548;mariana.6793@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;03/09/2017;15329.41;Não;30;23070.670889/2024-59
+Ana Silva Martins;688.127.904-37;1685477;ana.6063@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;20/06/2009;12568.03;Não;40;23070.913949/2016-96
+Olívia Barbosa Rodrigues;41997970333;1517204;olivia.686@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;24/01/2020;16772.73;Não;30;23070.860666/2019-42
+Rafaela Almeida Fernandes;483.346.586-80;3902671;rafaela.7511@ufj.edu.br;Técnico de Laboratório;ICET;F;26/06/1999;7114.48;Não;40;23070.821150/2015-64
+Júlia Carvalho Neuhaus;405.997.430-77;3228032;julia.8180@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;04/07/2018;6286.58;Sim;30;23070.840335/2018-66
+Daniel Rodrigues Carvalho;887.041.557-00;3267073;daniel.1622@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;29/06/1998;8390.40;Não;20;23070.981570/2022-95
+Karen Martins Rodrigues;99443317834;1667103;karen.7375@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;15/02/2024;19416.41;Não;30;23070.241413/2015-77
+João Silva Almeida;640.157.746-04;2619819;joao.2285@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;05/03/2014;9515.95;Não;30;23070.796242/2019-29
+Isabela Costa Fernandes;672.929.907-03;1679549;isabela.2226@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;11/06/2014;15657.94;Não;30;23070.209275/2018-76
+Felipe Almeida Moreira;386.883.392-79;1850976;felipe.8798@ufj.edu.br;Auxiliar em Administração;SIBI;F;16/12/2001;9804.88;Não;30;23070.780718/2023-63
+Felipe Vieira Carvalho;103.565.748-14;1217289;felipe.9177@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;12/09/2008;18816.23;Não;30;23070.252734/2022-39
+Larissa Ribeiro Silva;001.266.460-07;3455644;larissa.7119@ufj.edu.br;Assistente em Administração;ICET;F;15/04/1995;3892.18;Não;30;23070.472892/2025-85
+Karen Gomes Costa;300.178.462-85;3745275;karen.8053@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;04/01/2024;8981.03;Não;20;23070.456384/2025-96
+Samuel Vieira Soares;730.732.166-18;2566641;samuel.6561@ufj.edu.br;Professor do Magistério Superior;ICET;M;26/08/1997;14916.77;Não;30;23070.887488/2016-25
+Pedro Oliveira Alves;402.500.642-19;1619477;pedro.7520@ufj.edu.br;Assistente em Administração;Reitoria;M;21/10/2020;15280.83;Não;30;23070.454871/2017-65
+Matheus Dias Ribeiro;53477411633;1062385;matheus.2581@ufj.edu.br;Assistente em Administração;PROPEG;F;24/08/2019;13212.21;Não;30;23070.728627/2025-81
+Pedro Costa Vieira;204.155.282-40;1958037;pedro.824@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;02/12/1995;20295.50;Não;20;23070.732391/2022-68
+Júlia Lima Gomes;433.294.578-64;2797624;julia.8183@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;11/03/2016;20918.74;Não;40;23070.767374/2021-45
+Vinícius Lopes Rodrigues;834.190.671-60;1091365;vinicius.537@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;30/01/2008;21701.55;Não;20;23070.707062/2024-41
+Carla Martins Rocha;12826585908;2970625;carla.834@ufj.edu.br;Assistente em Administração;ICS;F;11/05/2010;15221.83;Não;40;23070.695461/2016-56
+Beatriz Soares Neuhaus;45651234365;2112490;beatriz.4519@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;23/01/2018;17671.28;Não;40;23070.326969/2016-40
+Tatiane Costa Barbosa;357.845.907-07;1877747;tatiane.2033@ufj.edu.br;Auxiliar em Administração;ICBS;F;01/08/2023;4914.33;Não;30;23070.423556/2025-29
+Daniel Dias Soares;44788937727;1217471;daniel.7998@ufj.edu.br;Assistente em Administração;ICET;M;16/02/1996;14812.60;Sim;40;23070.120929/2025-61
+Eduarda Martins Dias;76243265749;1641403;eduarda.64@ufj.edu.br;Auxiliar em Administração;ICET;M;10/01/2017;3761.77;Não;40;23070.988891/2025-40
+Olívia Barbosa Soares;523.999.636-95;3372769;olivia.1793@ufj.edu.br;Assistente em Administração;PROPEG;M;04/01/2007;5044.96;Não;40;23070.671838/2025-38
+Rafaela Ribeiro Almeida;928.262.901-50;2759131;rafaela.5775@ufj.edu.br;Assistente em Administração;PROPEG;F;09/08/2016;20641.85;Não;40;23070.971549/2026-73
+Daniel Ribeiro Rocha;333.179.313-29;3689162;daniel.4904@ufj.edu.br;Assistente em Administração;SIBI;F;23/08/2022;18805.08;Não;30;23070.497892/2020-90
+Bruno Rodrigues Souza;002.786.499-55;2496427;bruno.8559@ufj.edu.br;Professor do Magistério Superior;ICET;M;30/05/2000;15093.49;Sim;20;23070.637642/2025-16
+Larissa Carvalho Alves;05376932893;2961525;larissa.9439@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;20/04/2025;19008.34;Não;20;23070.287680/2021-75
+Matheus Barbosa Lopes; 115.243.872-74 ;3752846;matheus.440@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;09/05/1999;8899.14;Não;30;23070.785914/2024-44
+Thiago Souza Vieira;645.962.438-08;2165822;thiago.113@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;15/01/2015;20883.81;Não;30;23070.572348/2018-95
+Larissa Carvalho Soares;705.182.511-95;1128001;larissa.3147@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;09/11/2000;21947.13;Não;40;23070.210534/2019-45
+Gustavo Ribeiro Carvalho;196.676.015-95;1228976;gustavo.4438@ufj.edu.br;Assistente em Administração;ICET;F;17/01/1995;21757.59;Não;30;23070.458785/2022-58
+Júlia Gomes Almeida;657.329.774-14;1350598;julia.971@ufj.edu.br;Professor do Magistério Superior;SIBI;M;22/07/2022;3399.23;Não;40;23070.259269/2018-41
+Bruno Barbosa Gomes;621.470.616-38;2402637;bruno.3619@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;22/02/2004;17744.56;Não;20;23070.669557/2024-10
+Pedro Moreira Soares;62930961503;1235582;pedro.7857@ufj.edu.br;Professor do Magistério Superior;SIBI;M;17/06/2000;10548.84;Não;30;23070.988525/2022-17
+Karen Vieira Santos;17977963132;3493187;karen.9434@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;19/06/2020;20671.63;Não;20;23070.676196/2022-44
+Vinícius Carvalho Oliveira;298.308.788-30;2304304;vinicius.7695@ufj.edu.br;Auxiliar em Administração;ICBS;M;21/09/2004;11650.12;Não;40;23070.876797/2021-78
+Matheus Carvalho Ferreira;482.300.971-19;2360855;matheus.4226@ufj.edu.br;Assistente em Administração;PROPEG;F;09/03/2000;18435.84;Não;20;23070.503328/2022-29
+Gustavo Dias Oliveira;56781408259;3242735;gustavo.3000@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;28/09/2023;7559.54;Não;30;23070.158653/2024-45
+Matheus Rocha Ferreira;315.963.781-66;1934119;matheus.1945@ufj.edu.br;Professor do Magistério Superior;PROPEG;F;30/12/2017;16815.39;Não;30;23070.946357/2024-12
+Ana Lima Almeida;464.494.058-56;1272252;ana.5393@ufj.edu.br;Auxiliar em Administração;Reitoria;M;26/12/2001;12395.76;Não;20;23070.837487/2025-19
+Vinícius Dias Ferreira;890.098.606-63;3192095;vinicius.1199@ufj.edu.br;Assistente em Administração;ICS;M;26/08/2023;11106.18;Não;20;23070.207821/2022-69
+Matheus Rodrigues Barbosa;06708058588;3325201;matheus.2526@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;13/12/2022;15303.13;Não;40;23070.718039/2026-51
+Júlia Lopes Ferreira;00303151820;2734873;julia.1523@ufj.edu.br;Assistente em Administração;SIBI;F;31/10/2001;16038.93;Não;40;23070.590991/2021-43
+Larissa Souza Barbosa;58325199067;1347079;larissa.174@ufj.edu.br;Técnico de Laboratório;Reitoria;F;08/10/2006;20713.03;Não;20;23070.564589/2022-99
+Beatriz Lopes Santos;942.682.395-61;2554958;beatriz.4334@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;22/02/2019;17968.96;Não;40;23070.764365/2015-25
+Daniel Costa Rocha;769.415.139-00;3288691;daniel.5949@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;09/02/2016;9870.70;Não;20;23070.739414/2022-41
+Daniel Almeida Costa;523.243.421-70;1857803;daniel.9331@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;14/08/2009;20919.67;Não;20;23070.614674/2018-38
+Lucas Silva Silva;455.804.829-73;2227278;lucas.692@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;25/05/2003;9940.97;Não;30;23070.884856/2017-83
+Gabriela Neuhaus Neuhaus;625.873.608-46;1253702;gabriela.6026@ufj.edu.br;Auxiliar em Administração;ICBS;F;02/10/2013;5728.50;Não;40;23070.796666/2016-62
+Olívia Ribeiro Silva;53270341431;2861550;olivia.7821@ufj.edu.br;Técnico de Laboratório;SIBI;F;14/11/2016;4705.24;Sim;40;23070.716406/2023-70
+Ana Soares Silva;538.289.812-08;3954697;ana.2468@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;26/04/2015;16070.72;Não;20;23070.896358/2025-72
+Thiago Martins Lima;512.562.220-62;3271854;thiago.3377@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;24/11/2000;14173.64;Não;30;23070.227951/2018-76
+Bruno Almeida Oliveira;606.993.994-83;2425514;bruno.1226@ufj.edu.br;Técnico de Laboratório;Reitoria;F;25/08/2022;5676.90;Não;40;23070.641376/2026-58
+Ana Gomes Moreira;85710363065;2511183;ana.6180@ufj.edu.br;Assistente em Administração;SIBI;F;04/03/2009;14904.43;Não;30;23070.743302/2019-19
+Eduarda Alves Costa;88990888611;1130242;eduarda.8616@ufj.edu.br;Professor do Magistério Superior;ICET;M;18/06/1999;8364.54;Não;20;23070.838187/2021-13
+Henrique Carvalho Soares;;3726942;henrique.5477@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;15/03/2007;6978.98;Não;20;23070.917439/2016-35
+Felipe Carvalho Moreira;763.831.918-45;1229938;felipe.4997@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;03/02/1997;17651.64;Sim;40;23070.611927/2020-58
+Rafaela Moreira Lima;81801874700;1696806;rafaela.9813@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;08/07/2000;6030.29;Não;40;23070.825355/2022-49
+Mariana Silva Alves;31217817077;2293607;mariana.2921@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;04/08/2018;13344.43;Não;20;23070.658956/2020-88
+Thiago Ferreira Silva;041.652.726-47;1375100;thiago.9074@ufj.edu.br;Professor do Magistério Superior;ICET;M;07/02/2005;4840.41;Não;20;23070.582013/2024-94
+Felipe Costa Oliveira;22380137099;1740827;felipe.499@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;22/03/1995;4420.24;Não;30;23070.507022/2024-59
+Carla Moreira Pereira;077.272.045-28;1203698;carla.9371@ufj.edu.br;Professor do Magistério Superior;SIBI;F;12/12/2025;16018.74;Não;20;23070.352683/2018-56
+Ana Souza Martins;625.104.946-43;1501291;ana.7961@ufj.edu.br;Professor do Magistério Superior;PROPEG;F;27/02/2010;4909.40;Não;20;23070.130742/2024-60
+Olívia Alves Santos;924.074.135-63;3378435;olivia.6884@ufj.edu.br;Assistente em Administração;Reitoria;F;10/04/2020;3947.87;Não;20;23070.793041/2023-56
+Pedro Lima Alves;19580008418;1427700;pedro.6430@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;05/03/2011;3832.19;Não;30;23070.644751/2018-92
+Daniel Lima Martins;039.455.846-47;2206174;daniel.2653@ufj.edu.br;Professor do Magistério Superior;ICS;F;20/04/2001;7058.57;Não;30;23070.464964/2016-86
+Rafaela Fernandes Barbosa;;1066367;rafaela.9739@ufj.edu.br;Técnico de Laboratório;PROPEG;F;23/06/2015;21411.68;Não;40;23070.706464/2017-59
+Olívia Lopes Rocha;046.162.284-00;1823254;olivia.9907@ufj.edu.br;Assistente em Administração;SIBI;M;21/05/2002;3193.00;Não;30;23070.986378/2023-72
+Carla Silva Pereira;534.764.144-42;1598343;carla.7694@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;14/02/2010;7139.77;Não;30;23070.708664/2020-55
+Ana Fernandes Santos;90695473506;2781427;ana.4176@ufj.edu.br;Técnico de Laboratório;ICBS;M;11/02/2004;10843.79;Não;40;23070.126009/2024-76
+Felipe Lima Costa;81464702381;2754655;felipe.108@ufj.edu.br;Assistente em Administração;ICS;M;28/08/1997;17902.69;Não;20;23070.480638/2017-52
+Karen Alves Dias;341.762.280-83;3415909;karen.5685@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;M;05/12/2006;15900.38;Não;20;23070.570948/2024-14
+Lucas Fernandes Lima;817.393.396-06;3593912;lucas.1702@ufj.edu.br;Auxiliar em Administração;ICBS;M;26/03/2024;15558.22;Não;20;23070.243254/2015-58
+João Martins Lima;764.785.625-14;1200225;joao.9104@ufj.edu.br;Assistente em Administração;ICET;F;07/02/2024;19471.69;Não;30;23070.359851/2024-84
+Tatiane Rodrigues Ribeiro;099.286.102-07;3185094;tatiane.5651@ufj.edu.br;Professor do Magistério Superior;PROGRAD;F;19/09/2018;15847.50;Não;40;23070.449766/2017-11
+Henrique Ferreira Dias;865.918.198-00;1148156;henrique.5726@ufj.edu.br;Auxiliar em Administração;Reitoria;F;14/03/2010;6700.47;Sim;30;23070.329967/2015-95
+Samuel Pereira Santos;84016776961;1596935;samuel.1077@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;24/09/2009;3241.34;Não;20;23070.706747/2022-14
+Vinícius Ribeiro Lopes;45406914308;3138401;vinicius.7458@ufj.edu.br;Técnico de Laboratório;Reitoria;M;08/01/2006;5212.48;Não;40;23070.432847/2026-57
+Nicolas Lopes Carvalho;979.296.263-85;1688138;nicolas.7806@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;08/12/2016;17364.87;Não;40;23070.745712/2016-83
+Matheus Santos Costa;514.134.307-32;2665875;matheus.8502@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;21/07/2019;4631.14;Não;30;23070.135015/2020-90
+Carla Vieira Souza;024.236.374-11;3774885;carla.3532@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;F;09/10/2004;21429.78;Não;30;23070.302142/2019-19
+Gabriela Ribeiro Dias;168.261.114-03;2934691;gabriela.6264@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;15/06/2006;11764.00;Não;20;23070.868591/2020-49
+Daniel Lima Costa;647.311.688-56;2370765;daniel.9716@ufj.edu.br;Técnico de Laboratório;SIBI;F;27/03/2016;15104.67;Não;40;23070.778557/2023-87
+Isabela Pereira Fernandes;14857816555;2818521;isabela.170@ufj.edu.br;Auxiliar em Administração;ICET;M;27/01/1998;12656.85;Não;40;23070.236167/2019-46
+Mariana Moreira Ferreira;261.734.608-07;2918942;mariana.3574@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;19/04/2020;6707.79;Não;20;23070.299213/2022-27
+Beatriz Rodrigues Vieira;804.503.083-67;2162594;beatriz.9310@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;03/11/2007;12311.58;Não;20;23070.860589/2022-35
+Samuel Moreira Carvalho;133.722.781-19;3341536;samuel.1241@ufj.edu.br;Assistente em Administração;Reitoria;F;17/05/2011;16079.13;Não;20;23070.283402/2016-35
+Mariana Lopes Oliveira;338.417.876-90;1055949;mariana.2541@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;05/03/2016;6037.42;Não;40;23070.363061/2023-75
+Carla Silva Costa;391.678.128-64;3142151;carla.3996@ufj.edu.br;Auxiliar em Administração;Reitoria;M;13/06/2023;13779.17;Sim;20;23070.914842/2023-29
+Thiago Ferreira Almeida;814.695.395-60;2027966;thiago.6919@ufj.edu.br;Auxiliar em Administração;ICBS;F;27/10/2002;3812.01;Não;30;23070.953771/2023-63
+Daniel Dias Oliveira;230.678.019-62;2172049;daniel.6329@ufj.edu.br;Professor do Magistério Superior;ICS;M;23/06/1998;19126.47;Não;20;23070.367725/2019-66
+Daniel Ferreira Santos;362.487.485-35;2689022;daniel.3054@ufj.edu.br;Técnico de Laboratório;SIBI;F;07/07/2016;20606.70;Não;20;23070.936514/2022-68
+Nicolas Silva Moreira;395.136.899-30;1206514;nicolas.7000@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;09/07/2013;14279.61;Não;20;23070.535377/2021-41
+Matheus Pereira Lopes;561.845.357-65;2899544;matheus.7901@ufj.edu.br;Auxiliar em Administração;PROPEG;F;11/11/2025;14578.30;Sim;40;23070.345066/2021-19
+Samuel Dias Soares;374.489.239-51;2582635;samuel.624@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;20/07/2009;3082.59;Não;30;23070.620651/2025-17
+Eduarda Souza Lopes;295.988.161-33;1014125;eduarda.3846@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;05/04/2002;14192.90;Não;40;23070.959243/2026-13
+João Alves Lopes;26980865560;1503834;joao.258@ufj.edu.br;Técnico de Laboratório;ICS;M;20/02/1995;19465.89;Não;40;23070.626844/2018-89
+Thiago Alves Dias;29402759476;1761731;thiago.5891@ufj.edu.br;Professor do Magistério Superior;SIBI;M;10/02/2015;9924.38;Não;30;23070.646756/2021-37
+Larissa Rodrigues Fernandes;07056055745;1881561;larissa.8584@ufj.edu.br;Professor do Magistério Superior;ICET;M;19/04/1995;17797.42;Não;30;23070.968271/2016-62
+Thiago Dias Oliveira;317.660.244-83;3909249;thiago.6146@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;21/11/2017;4607.81;Não;40;23070.956561/2021-89
+Olívia Costa Almeida;546.068.342-42;2752887;olivia.360@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;31/03/2023;8895.62;Não;30;23070.716966/2021-58
+Gustavo Santos Fernandes;187.588.041-02;2212682;gustavo.331@ufj.edu.br;Técnico de Laboratório;Reitoria;M;13/08/2018;11453.34;Não;20;23070.940953/2026-59
+Daniel Vieira Pereira;902.293.094-70;2234409;daniel.3539@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;07/11/2003;8218.88;Não;30;23070.446406/2022-87
+Vinícius Barbosa Silva;725.668.723-09;1240757;vinicius.6261@ufj.edu.br;Técnico de Laboratório;PROPEG;M;20/08/2018;21528.92;Não;20;23070.778796/2025-57
+Daniel Santos Gomes;67776795968;3753257;daniel.3315@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;24/12/2021;10277.58;Não;20;23070.717981/2021-70
+Karen Costa Almeida;120.945.402-51;3256926;karen.4561@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;17/05/2021;11490.57;Não;20;23070.346988/2025-59
+Mariana Lopes Lima;868.996.908-02;3008774;mariana.8500@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;25/06/2000;13245.39;Não;40;23070.140024/2026-89
+João Barbosa Santos;447.427.072-06;2519601;joao.4927@ufj.edu.br;Assistente em Administração;ICBS;M;25/02/2020;10827.33;Não;30;23070.364812/2022-93
+Felipe Fernandes Lopes;07519391450;2601510;felipe.129@ufj.edu.br;Técnico de Laboratório;ICBS;F;30/03/2005;8968.78;Não;40;23070.738909/2026-24
+Matheus Silva Fernandes;587.770.750-72;1445904;matheus.3145@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;16/06/2009;10480.10;Sim;40;23070.601369/2026-48
+Beatriz Dias Martins;177.186.266-10;2843988;beatriz.8652@ufj.edu.br;Professor do Magistério Superior;SIBI;F;27/02/2005;17546.47;Não;40;23070.225179/2018-11
+Gabriela Rodrigues Neuhaus;249.864.094-09;2687788;gabriela.6506@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;11/05/1996;17776.91;Não;30;23070.382092/2018-42
+Tatiane Rocha Costa;21762080133;3938659;tatiane.2903@ufj.edu.br;Auxiliar em Administração;Reitoria;M;09/10/2017;6106.88;Não;20;23070.928224/2025-85
+Felipe Silva Ribeiro;65045686933;2756432;felipe.9818@ufj.edu.br;Professor do Magistério Superior;ICS;F;19/10/2004;6574.73;Não;30;23070.239495/2019-11
+Isabela Souza Costa;584.276.861-53;3733234;isabela.2869@ufj.edu.br;Técnico de Laboratório;Reitoria;F;23/02/2005;7541.44;Não;40;23070.425806/2017-12
+Carla Fernandes Lima;57661629526;1222505;carla.6799@ufj.edu.br;Professor do Magistério Superior;ICET;F;28/06/1998;13158.06;Não;40;23070.610486/2018-95
+Felipe Rocha Carvalho;234.655.461-80;1534666;felipe.1018@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;30/05/2015;15832.93;Não;30;23070.807648/2015-19
+Vinícius Soares Barbosa;89143535402;1755678;vinicius.5627@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;09/04/2017;16177.71;Não;20;23070.920165/2023-46
+Júlia Almeida Costa;340.749.185-95;1077410;julia.6142@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;06/07/2010;15760.78;Não;30;23070.537956/2026-54
+Carla Rodrigues Santos;061.195.973-95;3680903;carla.7212@ufj.edu.br;Assistente em Administração;Reitoria;F;29/05/2005;5257.83;Não;30;23070.424404/2018-86
+Thiago Lima Lima;280.540.092-59;1883758;thiago.1770@ufj.edu.br;Assistente em Administração;ICET;M;17/02/2020;12433.69;Não;30;23070.817792/2018-84
+Ana Santos Pereira;329.262.055-46;3973749;ana.6034@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;26/08/2017;8729.13;Não;30;23070.935356/2020-66
+Samuel Moreira Pereira;393.994.310-02;3425786;samuel.5762@ufj.edu.br;Auxiliar em Administração;PROPEG;M;15/07/2019;11357.93;Não;40;23070.996922/2015-96
+Tatiane Costa Lopes;83978301890;3527110;tatiane.9225@ufj.edu.br;Assistente em Administração;PROGRAD;M;27/06/2023;16144.70;Não;30;23070.890295/2019-53
+Nicolas Ferreira Dias; 670.327.188-76 ;2875911;nicolas.5853@ufj.edu.br;Técnico de Laboratório;PROPEG;F;02/01/2021;13491.16;Não;20;23070.136234/2022-53
+Matheus Rodrigues Santos;90743906411;3235425;matheus.4128@ufj.edu.br;Técnico de Laboratório;Reitoria;F;09/11/1996;5831.86;Não;30;23070.964754/2019-11
+Matheus Lopes Pereira;971.890.112-42;1242953;matheus.3218@ufj.edu.br;Técnico de Laboratório;ICBS;F;16/09/2012;14749.32;Não;20;23070.554616/2016-91
+Beatriz Martins Carvalho;471.079.352-24;2857940;beatriz.5607@ufj.edu.br;Assistente em Administração;ICBS;F;23/05/2019;7711.34;Sim;20;23070.111991/2025-10
+Carla Neuhaus Martins;83215290030;3064821;carla.4846@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;05/01/2007;7005.11;Não;30;23070.125376/2019-28
+Samuel Dias Pereira;72324644797;1485202;samuel.634@ufj.edu.br;Professor do Magistério Superior;SIBI;F;17/04/2014;11630.20;Não;30;23070.575139/2023-78
+Vinícius Ferreira Oliveira;81007290854;3771188;vinicius.4224@ufj.edu.br;Auxiliar em Administração;ICET;F;24/05/2024;4805.59;Não;30;23070.904672/2021-44
+Olívia Rocha Dias;585.757.903-15;1943377;olivia.6538@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;M;11/12/2016;20701.65;Sim;20;23070.958091/2024-89
+Júlia Barbosa Vieira;378.486.523-27;1180285;julia.8825@ufj.edu.br;Assistente em Administração;PROPEG;F;07/09/2003;8026.72;Não;30;23070.741591/2023-32
+Ana Almeida Santos;;1645565;ana.6443@ufj.edu.br;Assistente em Administração;PROPEG;M;14/01/2015;9597.13;Não;40;23070.555256/2019-21
+Nicolas Alves Soares;11723035840;1687253;nicolas.1480@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;25/09/2025;7715.73;Não;20;23070.920793/2026-43
+Samuel Rocha Rocha;;3899835;samuel.8456@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;17/06/2002;17663.68;Não;30;23070.419341/2026-39
+Bruno Martins Costa;772.112.716-55;3166493;bruno.1741@ufj.edu.br;Auxiliar em Administração;ICS;M;22/08/2013;20105.72;Sim;30;23070.234946/2016-52
+Eduarda Carvalho Lopes;71107068690;3206118;eduarda.7106@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;17/01/2008;11980.53;Não;40;23070.980708/2019-64
+Samuel Vieira Costa;74252577691;3258081;samuel.9560@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;01/12/2004;15929.78;Não;20;23070.506878/2025-59
+Bruno Pereira Neuhaus;37014095013;3847451;bruno.7217@ufj.edu.br;Assistente em Administração;ICS;M;09/12/2024;14992.23;Não;20;23070.160769/2025-49
+Pedro Lopes Rodrigues;961.159.533-67;3118646;pedro.4781@ufj.edu.br;Técnico de Laboratório;ICBS;F;27/06/2014;6518.50;Não;40;23070.191319/2020-99
+Gustavo Carvalho Martins;30980518334;2103347;gustavo.3287@ufj.edu.br;Auxiliar em Administração;Reitoria;M;14/03/2006;9112.90;Não;40;23070.647672/2022-66
+Vinícius Rocha Pereira;24416762100;3251421;vinicius.8050@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;31/10/2007;12495.75;Não;40;23070.310804/2017-60
+Rafaela Pereira Neuhaus; 709.295.162-30 ;3349442;rafaela.9663@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;17/11/2006;12998.06;Não;20;23070.559358/2022-36
+Henrique Souza Ferreira;128.766.340-07;2074183;henrique.1718@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;23/12/2015;11081.19;Não;20;23070.418086/2021-88
+Mariana Soares Costa;169.217.517-32;1437516;mariana.4065@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;13/09/2009;7950.46;Não;40;23070.756596/2020-10
+Larissa Silva Ribeiro;745.807.664-07;3242616;larissa.7540@ufj.edu.br;Assistente em Administração;ICS;F;23/06/2019;15663.31;Não;30;23070.556872/2015-73
+Samuel Pereira Alves;482.245.248-41;3251296;samuel.1954@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;20/02/2006;8875.11;Não;40;23070.970026/2020-49
+Nicolas Souza Lima;91014739136;3639708;nicolas.2785@ufj.edu.br;Auxiliar em Administração;Reitoria;M;26/04/2018;7757.62;Não;40;23070.108592/2025-22
+Eduarda Almeida Lopes;77156853996;1018852;eduarda.9687@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;05/03/2007;12261.61;Não;30;23070.114689/2023-10
+Matheus Alves Silva;892.290.641-30;3537645;matheus.6384@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;07/12/2001;16196.17;Não;30;23070.364063/2020-26
+Nicolas Rocha Costa;280.238.656-50;1748346;nicolas.6793@ufj.edu.br;Professor do Magistério Superior;ICET;M;31/12/2020;13331.25;Não;20;23070.651216/2023-75
+Ana Silva Moreira;05378286808;3009333;ana.2635@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;19/05/2015;4339.89;Sim;40;23070.165558/2021-83
+Gustavo Ferreira Ferreira;97662154130;2461282;gustavo.1120@ufj.edu.br;Auxiliar em Administração;ICET;M;12/02/1995;18929.42;Não;20;23070.576413/2026-27
+Vinícius Dias Ferreira;942.863.583-99;2284930;vinicius.9574@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;04/02/2020;14069.89;Não;40;23070.611000/2025-93
+Isabela Barbosa Costa;109.233.558-71;3114567;isabela.5718@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;10/12/2012;15441.10;Não;40;23070.202179/2021-20
+Matheus Barbosa Silva;875.302.961-59;2140321;matheus.9597@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;22/11/1997;11143.32;Não;40;23070.790635/2017-93
+Bruno Ferreira Almeida;891.454.811-21;3358978;bruno.1992@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;15/02/2010;17880.84;Não;40;23070.607139/2019-85
+Isabela Santos Santos;262.886.580-73;3068838;isabela.3047@ufj.edu.br;Professor do Magistério Superior;ICET;M;29/06/2015;18241.15;Não;30;23070.399079/2018-94
+Matheus Costa Almeida; 292.555.680-94 ;3945251;matheus.8975@ufj.edu.br;Técnico de Laboratório;ICET;F;30/08/1999;9449.75;Não;20;23070.233917/2018-58
+Eduarda Lima Moreira;94700251999;3905055;eduarda.661@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;29/10/2008;16193.81;Não;20;23070.751683/2020-70
+Júlia Lopes Ferreira;877.476.308-32;1891814;julia.5470@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;F;01/04/2025;4078.94;Não;30;23070.361982/2019-92
+Olívia Gomes Rocha;180.420.223-10;1064634;olivia.5187@ufj.edu.br;Técnico de Laboratório;PROPEG;M;06/03/2006;7081.17;Não;30;23070.682238/2025-33
+Rafaela Lopes Martins;755.525.868-40;2358004;rafaela.6304@ufj.edu.br;Assistente em Administração;ICET;M;31/03/2012;8080.09;Sim;30;23070.650652/2017-94
+Mariana Gomes Soares;300.025.546-07;3688860;mariana.4352@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;13/12/2014;14812.38;Não;40;23070.378402/2025-90
+Rafaela Gomes Gomes;414.505.633-76;3023258;rafaela.671@ufj.edu.br;Auxiliar em Administração;PROPEG;F;11/12/1997;12928.93;Não;40;23070.226485/2018-78
+Larissa Almeida Ribeiro;559.422.981-73;3789931;larissa.3138@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;08/06/1998;14703.98;Não;30;23070.853717/2016-20
+Rafaela Silva Souza;677.436.048-37;3616072;rafaela.51@ufj.edu.br;Auxiliar em Administração;PROPEG;F;02/09/2014;4887.87;Não;40;23070.535815/2024-44
+Pedro Lima Barbosa;47688938643;1341817;pedro.6415@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;08/03/2012;8835.42;Não;40;23070.806629/2015-79
+João Alves Oliveira;652.179.005-63;1812502;joao.1071@ufj.edu.br;Técnico de Laboratório;ICET;M;16/04/2009;16241.34;Não;20;23070.246739/2025-78
+Beatriz Gomes Costa;876.955.912-03;2743826;beatriz.8461@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;03/04/2018;7593.66;Não;20;23070.919244/2023-98
+Júlia Pereira Ribeiro;412.345.923-47;1740047;julia.6068@ufj.edu.br;Professor do Magistério Superior;ICBS;M;03/08/2010;9065.84;Não;20;23070.903058/2021-32
+Thiago Moreira Almeida;35149286303;1561188;thiago.8133@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;05/11/2015;7872.27;Não;20;23070.236012/2023-19
+Bruno Martins Silva;763.443.346-22;1008639;bruno.2983@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;09/11/2012;8276.91;Não;40;23070.287934/2024-80
+Matheus Lopes Santos;521.514.351-05;2991655;matheus.2151@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;14/12/1996;8001.52;Não;40;23070.427145/2023-56
+Felipe Martins Santos;235.472.240-04;2340318;felipe.5911@ufj.edu.br;Professor do Magistério Superior;SIBI;F;14/03/2000;21874.84;Não;20;23070.379279/2020-93
+Rafaela Barbosa Rodrigues;234.087.056-90;3358913;rafaela.3704@ufj.edu.br;Assistente em Administração;PROPEG;M;09/01/2013;7557.37;Não;40;23070.166381/2023-29
+Samuel Lima Alves;748.698.005-35;2508156;samuel.8010@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;24/12/2022;21498.27;Sim;30;23070.760249/2021-10
+Tatiane Dias Gomes;;2056413;tatiane.7480@ufj.edu.br;Professor do Magistério Superior;ICS;M;10/02/2009;3294.87;Não;30;23070.463866/2020-76
+Vinícius Barbosa Rocha;065.869.722-64;1847063;vinicius.2782@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;10/10/2005;3344.72;Não;40;23070.167186/2024-23
+Bruno Carvalho Vieira;136.359.114-29;1616499;bruno.819@ufj.edu.br;Auxiliar em Administração;SIBI;F;28/12/2000;18498.83;Não;40;23070.531129/2025-25
+Isabela Silva Moreira;454.224.922-00;2204787;isabela.3939@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;02/07/1997;3286.44;Não;20;23070.569332/2023-87
+Felipe Fernandes Dias;435.097.913-12;2407820;felipe.3782@ufj.edu.br;Auxiliar em Administração;PROPEG;M;24/03/2000;15088.14;Não;30;23070.292721/2024-45
+Gustavo Moreira Soares;76408977936;2522117;gustavo.3541@ufj.edu.br;Professor do Magistério Superior;PROGRAD;F;03/10/2019;6595.16;Não;20;23070.726434/2015-60
+Henrique Pereira Martins;73156726133;3054718;henrique.3250@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;30/05/2009;18421.39;Não;40;23070.593558/2026-67
+Olívia Alves Fernandes;243.821.462-75;3491449;olivia.2631@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;30/10/2003;12918.83;Não;20;23070.624395/2020-32
+Gustavo Ferreira Alves;062.709.401-50;2165598;gustavo.4913@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;13/03/2002;6524.97;Sim;30;23070.950366/2020-59
+Olívia Dias Silva;939.350.462-86;3911424;olivia.3109@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;25/01/2000;9695.88;Não;30;23070.679670/2026-39
+Gabriela Moreira Soares;959.190.530-03;3429784;gabriela.4400@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;02/08/2020;9565.75;Não;20;23070.462140/2022-26
+Henrique Ferreira Neuhaus;300.708.618-38;2827591;henrique.9889@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;23/07/2025;11671.23;Não;40;23070.889819/2020-31
+Gustavo Barbosa Souza;35650869200;3787416;gustavo.2293@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;07/12/2009;18556.47;Não;30;23070.941847/2025-95
+Júlia Lima Rocha;10556241207;2773438;julia.6697@ufj.edu.br;Técnico de Laboratório;ICET;M;19/03/1997;17040.40;Não;30;23070.607377/2015-41
+Gabriela Carvalho Lima;45320654375;1588177;gabriela.6694@ufj.edu.br;Assistente em Administração;Reitoria;M;19/08/1997;16214.28;Não;20;23070.601697/2016-54
+Eduarda Moreira Lima;10915683083;3596677;eduarda.5992@ufj.edu.br;Analista de Tecnologia da Informação;ICS;F;03/05/2002;21836.54;Não;30;23070.389024/2024-66
+João Almeida Fernandes;676.442.863-81;1155247;joao.7656@ufj.edu.br;Técnico de Laboratório;ICS;F;07/02/1998;16930.09;Não;30;23070.980079/2019-77
+Beatriz Silva Ribeiro;421.187.490-07;1107032;beatriz.4588@ufj.edu.br;Auxiliar em Administração;ICS;F;05/07/2024;21409.95;Não;30;23070.277784/2026-34
+Júlia Oliveira Neuhaus;492.049.930-22;3990292;julia.6797@ufj.edu.br;Professor do Magistério Superior;PROGRAD;F;01/11/2000;4394.31;Não;40;23070.988572/2019-97
+Gabriela Oliveira Silva;503.158.878-00;2327486;gabriela.647@ufj.edu.br;Técnico de Laboratório;ICET;M;15/12/2014;21366.66;Não;20;23070.380256/2016-43
+Rafaela Pereira Ribeiro;560.951.427-41;2988641;rafaela.857@ufj.edu.br;Professor do Magistério Superior;PROPEG;F;21/03/2019;10377.35;Não;30;23070.228098/2016-20
+Júlia Carvalho Ferreira;714.359.341-99;1149994;julia.6447@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;20/06/1995;15004.28;Sim;30;23070.295847/2020-54
+Gabriela Souza Moreira;37122072550;1133551;gabriela.8951@ufj.edu.br;Assistente em Administração;ICBS;M;24/11/1995;13427.08;Não;20;23070.875620/2024-64
+Matheus Vieira Rodrigues; 336.010.999-69 ;1996365;matheus.1228@ufj.edu.br;Professor do Magistério Superior;PROGRAD;F;26/02/1996;18415.41;Não;40;23070.219814/2017-89
+Olívia Moreira Souza;922.887.415-54;3977864;olivia.9695@ufj.edu.br;Auxiliar em Administração;ICBS;M;15/11/2006;15082.53;Não;30;23070.960700/2015-29
+Mariana Carvalho Lima;738.696.648-27;1262361;mariana.1370@ufj.edu.br;Assistente em Administração;ICS;F;14/05/2020;15170.32;Não;30;23070.255622/2019-34
+Ana Neuhaus Carvalho;798.367.781-28;1048538;ana.8090@ufj.edu.br;Auxiliar em Administração;ICBS;M;31/05/1997;12563.02;Não;40;23070.475925/2016-98
+Henrique Alves Neuhaus;579.208.236-76;2616252;henrique.1384@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;11/09/1998;11478.12;Sim;20;23070.718272/2020-24
+Matheus Rodrigues Martins;608.696.110-70;3326483;matheus.4447@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;23/06/2020;6430.06;Não;30;23070.510077/2022-37
+Beatriz Carvalho Silva;633.399.506-10;2640155;beatriz.6635@ufj.edu.br;Técnico de Laboratório;ICET;M;21/11/2010;3376.21;Não;40;23070.138711/2020-16
+Matheus Barbosa Santos;069.250.980-14;2474233;matheus.6084@ufj.edu.br;Assistente em Administração;PROGRAD;F;30/03/2021;13904.36;Não;20;23070.985232/2017-43
+Gabriela Carvalho Oliveira;502.999.076-35;1386766;gabriela.9533@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;03/06/2022;19669.96;Não;30;23070.647227/2019-88
+Ana Pereira Rodrigues;177.491.176-01;2840822;ana.5463@ufj.edu.br;Professor do Magistério Superior;ICET;M;12/06/2003;18688.83;Não;20;23070.873650/2016-52
+Olívia Ribeiro Rocha;229.508.386-93;1150065;olivia.3251@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;27/03/2017;8531.61;Não;30;23070.514853/2022-57
+Gabriela Costa Oliveira;347.439.270-05;3173154;gabriela.1724@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;27/02/1996;6942.28;Não;20;23070.221295/2015-41
+Larissa Rodrigues Silva;341.609.909-59;2946317;larissa.5703@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;F;19/12/2012;10573.13;Não;30;23070.515490/2019-49
+Isabela Barbosa Santos;94616222797;3893305;isabela.7283@ufj.edu.br;Técnico de Laboratório;ICS;F;10/04/2010;8102.78;Não;20;23070.277600/2026-58
+Ana Neuhaus Ferreira;465.592.189-70;2329861;ana.6286@ufj.edu.br;Auxiliar em Administração;SIBI;M;10/01/2023;13946.49;Não;20;23070.801157/2024-67
+Isabela Ribeiro Alves;180.238.487-12;2722263;isabela.1390@ufj.edu.br;Assistente em Administração;PROGRAD;F;27/01/2005;15722.88;Não;20;23070.496091/2025-92
+Bruno Barbosa Santos;753.794.763-50;1439092;bruno.8671@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;F;04/09/2020;3304.71;Não;40;23070.274000/2025-72
+Samuel Costa Ferreira;461.512.167-92;2691319;samuel.84@ufj.edu.br;Auxiliar em Administração;SIBI;F;23/12/1998;3374.90;Sim;30;23070.432757/2023-89
+Olívia Soares Dias;42565829329;3335354;olivia.5410@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;19/03/2008;14894.13;Não;20;23070.702156/2023-61
+Gabriela Soares Alves;669.081.449-17;3227417;gabriela.6421@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;05/02/2005;6482.86;Não;20;23070.180455/2020-94
+Gabriela Silva Lopes;;3520456;gabriela.1720@ufj.edu.br;Professor do Magistério Superior;PROGRAD;M;01/03/2018;11071.78;Não;30;23070.165132/2023-91
+Thiago Pereira Pereira;451.298.294-92;2455685;thiago.4488@ufj.edu.br;Auxiliar em Administração;Reitoria;F;04/04/2017;13641.29;Não;40;23070.615326/2026-49
+Eduarda Ribeiro Silva;438.203.950-91;3727828;eduarda.919@ufj.edu.br;Auxiliar em Administração;SIBI;M;10/01/2015;19476.11;Não;20;23070.915059/2020-34
+Gustavo Costa Lopes;603.673.361-54;2128785;gustavo.2971@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;25/12/2010;17525.14;Não;30;23070.870267/2018-29
+Vinícius Costa Carvalho;148.243.648-50;2434546;vinicius.1241@ufj.edu.br;Auxiliar em Administração;ICBS;M;22/07/2025;9872.02;Não;20;23070.163096/2021-18
+Isabela Martins Silva;41964000947;1650470;isabela.5374@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;M;08/12/2021;15440.73;Não;20;23070.567779/2023-41
+Larissa Fernandes Lopes;654.023.471-66;2187491;larissa.5655@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;19/07/2024;19683.39;Não;40;23070.778944/2017-63
+Lucas Rocha Carvalho;293.675.627-80;2551199;lucas.4135@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;F;06/07/2005;17802.54;Não;40;23070.892708/2024-41
+Vinícius Almeida Ribeiro;536.422.094-08;2837248;vinicius.560@ufj.edu.br;Assistente em Administração;PROGRAD;M;03/11/2012;9802.97;Não;40;23070.310645/2024-94
+Beatriz Moreira Silva;87692704309;3145145;beatriz.8860@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;25/10/1997;19174.49;Não;40;23070.642853/2018-44
+Larissa Rocha Lima;29973854403;1741298;larissa.4602@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;11/07/2008;16278.71;Não;30;23070.836737/2026-90
+Vinícius Moreira Fernandes;087.634.272-14;2289086;vinicius.7205@ufj.edu.br;Professor do Magistério Superior;ICS;M;24/12/2014;13447.54;Não;40;23070.189209/2020-62
+Daniel Martins Ferreira;73671387319;1264478;daniel.4790@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;13/07/2020;16125.94;Não;30;23070.535569/2026-25
+Nicolas Ferreira Gomes;698.896.762-14;1318753;nicolas.8238@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;18/07/2020;21499.46;Não;20;23070.370148/2022-61
+Larissa Fernandes Carvalho;716.714.895-43;2930445;larissa.9999@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;27/09/2002;6653.35;Não;20;23070.726687/2023-17
+Ana Barbosa Alves;13734542456;3006271;ana.1580@ufj.edu.br;Assistente em Administração;PROPEG;F;09/02/2003;21024.00;Não;40;23070.449435/2016-66
+Carla Barbosa Silva;067.769.313-30;1407649;carla.6419@ufj.edu.br;Assistente em Administração;Reitoria;F;31/08/2003;10604.71;Não;30;23070.438054/2015-38
+Lucas Pereira Pereira;210.125.467-05;2373658;lucas.9770@ufj.edu.br;Assistente em Administração;PROPEG;M;20/02/2016;3803.29;Não;30;23070.101953/2020-64
+Samuel Dias Neuhaus;83201435430;2555649;samuel.6372@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;07/08/2014;12510.50;Não;40;23070.993093/2019-95
+João Neuhaus Gomes;810.632.673-07;3367840;joao.2297@ufj.edu.br;Técnico de Laboratório;ICET;M;22/04/2001;19483.42;Não;20;23070.745912/2024-27
+Beatriz Oliveira Oliveira;247.435.069-13;3783765;beatriz.7928@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;F;19/07/2017;12122.49;Não;20;23070.245127/2015-37
+Rafaela Rodrigues Neuhaus;839.901.505-96;3607509;rafaela.5734@ufj.edu.br;Técnico de Laboratório;SIBI;F;30/06/2014;13617.41;Não;40;23070.758576/2021-75
+Bruno Pereira Santos; 005.468.013-15 ;1497047;bruno.4502@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;17/01/2011;12378.41;Não;20;23070.871088/2016-25
+Lucas Lima Vieira;929.179.196-20;3606987;lucas.783@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;19/02/2008;4249.51;Não;30;23070.833331/2024-26
+Ana Ribeiro Vieira; 360.901.680-92 ;1450529;ana.1355@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;M;23/10/1995;14857.29;Não;40;23070.413927/2020-90
+Gabriela Rocha Lima;732.009.601-32;2558661;gabriela.3228@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;20/11/2004;6402.27;Não;30;23070.881208/2017-49
+Matheus Fernandes Fernandes;880.497.046-45;2158782;matheus.9043@ufj.edu.br;Assistente em Administração;PROPEG;F;23/08/2025;10685.92;Não;20;23070.852344/2019-14
+Karen Rocha Almeida;411.935.391-53;3628851;karen.34@ufj.edu.br;Auxiliar em Administração;ICS;M;16/12/2012;12454.66;Não;40;23070.811045/2020-29
+Carla Soares Costa;680.439.429-19;1058762;carla.545@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;20/03/2019;18740.37;Não;40;23070.929179/2018-87
+Júlia Fernandes Santos;03773120532;3314322;julia.9102@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;16/03/2004;16146.19;Não;40;23070.581038/2023-19
+Thiago Alves Lima;951.405.018-56;1423528;thiago.3987@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;08/02/1995;3706.88;Não;30;23070.419207/2026-94
+Daniel Neuhaus Neuhaus;34810945235;2335157;daniel.5364@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;01/07/2009;18995.50;Não;30;23070.381993/2016-29
+Matheus Moreira Moreira;987.010.932-23;1508171;matheus.5471@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;05/04/2017;18319.88;Não;20;23070.992343/2019-75
+Henrique Ferreira Lima;096.526.121-20;2627427;henrique.6775@ufj.edu.br;Assistente em Administração;ICS;F;31/01/1995;4463.31;Não;20;23070.329901/2026-12
+Daniel Carvalho Almeida;655.673.238-91;3714280;daniel.3158@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;29/02/2008;7576.05;Não;20;23070.283727/2023-12
+Gustavo Lopes Lima;053.890.595-65;1031072;gustavo.4439@ufj.edu.br;Auxiliar em Administração;ICS;M;18/05/2019;7397.23;Não;30;23070.615727/2017-20
+Ana Moreira Soares;741.059.157-97;3401526;ana.8348@ufj.edu.br;Assistente em Administração;PROPEG;M;01/02/1999;13484.38;Não;40;23070.928432/2020-31
+Vinícius Carvalho Lima;52217328409;1593706;vinicius.4343@ufj.edu.br;Técnico de Laboratório;ICBS;F;30/09/2024;6079.97;Não;40;23070.179765/2025-68
+Felipe Martins Costa;342.045.781-28;2024354;felipe.1758@ufj.edu.br;Assistente em Administração;SIBI;F;23/09/2011;7315.57;Não;20;23070.394259/2016-38
+Ana Silva Souza;14644214396;2950235;ana.7843@ufj.edu.br;Analista de Tecnologia da Informação;ICET;M;24/01/2010;15612.02;Não;40;23070.239605/2022-70
+Ana Dias Rodrigues;497.697.998-90;2886931;ana.3021@ufj.edu.br;Técnico de Laboratório;SIBI;M;29/06/1998;4209.13;Não;30;23070.824559/2021-47
+Vinícius Barbosa Martins;763.396.800-11;2857626;vinicius.1864@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;03/02/2009;3906.75;Sim;30;23070.765843/2017-26
+Bruno Souza Oliveira;70422593354;3721877;bruno.2275@ufj.edu.br;Auxiliar em Administração;ICS;M;02/06/2005;7031.72;Não;20;23070.552335/2021-89
+Matheus Lopes Gomes;697.071.198-61;3432866;matheus.5424@ufj.edu.br;Professor do Magistério Superior;ICS;M;01/03/2017;13357.90;Não;20;23070.711212/2015-35
+Pedro Souza Costa;860.264.236-99;1745526;pedro.4963@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;19/01/2021;19162.84;Não;30;23070.584113/2025-80
+Pedro Ribeiro Silva;057.117.844-80;2170602;pedro.814@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;30/10/2017;14445.25;Não;30;23070.342282/2022-87
+Gabriela Martins Martins;044.867.118-23;3197922;gabriela.1255@ufj.edu.br;Professor do Magistério Superior;ICBS;M;05/10/2014;15247.71;Não;30;23070.586172/2019-85
+Nicolas Almeida Soares;527.331.881-51;2332310;nicolas.6815@ufj.edu.br;Assistente em Administração;PROGRAD;F;31/07/2004;18031.66;Não;40;23070.468992/2020-94
+Olívia Barbosa Almeida;079.077.045-88;2415117;olivia.3458@ufj.edu.br;Professor do Magistério Superior;ICS;M;14/10/2003;4973.72;Não;20;23070.258704/2022-32
+Lucas Vieira Ferreira;29856724066;2538171;lucas.6006@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;10/09/1999;12463.28;Não;40;23070.472472/2021-51
+Eduarda Rocha Martins; 243.742.822-46 ;1099283;eduarda.3038@ufj.edu.br;Professor do Magistério Superior;PROGRAD;F;27/02/1995;10949.39;Não;30;23070.144001/2022-30
+Mariana Costa Ferreira;148.760.967-16;1972544;mariana.7204@ufj.edu.br;Assistente em Administração;ICET;F;23/09/2020;7533.84;Não;20;23070.870453/2024-53
+Mariana Neuhaus Barbosa;20506506983;2628513;mariana.1869@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;11/01/2025;9673.51;Não;30;23070.708565/2019-19
+Daniel Neuhaus Silva;208.967.604-30;1245267;daniel.6758@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;07/04/2011;5276.56;Sim;30;23070.430349/2016-87
+Mariana Lopes Vieira;960.586.531-93;2135025;mariana.3480@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;20/03/2017;18709.36;Não;20;23070.182491/2025-15
+Olívia Almeida Ferreira;87499589331;2678617;olivia.7983@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;06/09/1998;12236.77;Não;40;23070.772291/2022-95
+Rafaela Almeida Alves;801.113.052-84;3881653;rafaela.9521@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;17/05/2002;5810.97;Não;30;23070.146384/2019-46
+Thiago Soares Silva;324.489.684-70;2718665;thiago.577@ufj.edu.br;Professor do Magistério Superior;ICBS;M;14/09/1999;10524.32;Não;30;23070.761652/2019-26
+Olívia Vieira Pereira;99702146160;2617021;olivia.580@ufj.edu.br;Técnico de Laboratório;SIBI;F;06/04/1997;5827.50;Não;30;23070.794153/2025-93
+Lucas Lima Gomes;04377029606;2922677;lucas.548@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;20/07/2013;17791.80;Não;20;23070.573016/2017-45
+Mariana Dias Lima;604.851.199-00;1131580;mariana.6638@ufj.edu.br;Técnico de Laboratório;Reitoria;F;08/05/2003;15792.47;Não;20;23070.897454/2016-19
+Pedro Soares Costa;59272916941;2221253;pedro.2297@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;25/01/2006;13379.34;Não;30;23070.446396/2022-59
+Carla Lopes Martins;722.458.836-91;2815668;carla.240@ufj.edu.br;Auxiliar em Administração;Reitoria;F;25/09/2024;8370.05;Não;40;23070.953165/2018-70
+Rafaela Alves Martins;159.266.866-60;3703016;rafaela.8491@ufj.edu.br;Auxiliar em Administração;ICET;M;31/05/2021;10015.18;Não;20;23070.126470/2015-33
+Thiago Rodrigues Lopes;093.604.709-70;1651746;thiago.9190@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;26/11/1998;8032.43;Não;20;23070.943554/2022-46
+Olívia Ferreira Lopes;392.268.949-30;2374592;olivia.4270@ufj.edu.br;Técnico de Laboratório;SIBI;F;25/05/2022;7681.18;Não;20;23070.514418/2026-83
+Rafaela Alves Rodrigues;072.819.598-42;1439633;rafaela.6833@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;27/11/2021;13150.94;Não;30;23070.120355/2024-36
+Henrique Martins Neuhaus;24452275931;2086289;henrique.2239@ufj.edu.br;Técnico de Laboratório;Reitoria;F;05/12/2025;16371.01;Não;20;23070.294373/2017-23
+Thiago Costa Ribeiro;50169932974;2856356;thiago.4165@ufj.edu.br;Professor do Magistério Superior;ICS;M;04/03/2010;18481.45;Sim;20;23070.542586/2015-79
+Mariana Ferreira Gomes;513.396.605-98;2947370;mariana.5313@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;03/09/2008;20228.45;Não;40;23070.198043/2023-20
+Gabriela Rodrigues Dias;;1650299;gabriela.3177@ufj.edu.br;Professor do Magistério Superior;ICS;M;04/12/2012;9262.71;Não;20;23070.912939/2021-37
+Nicolas Vieira Moreira;851.676.559-86;3594858;nicolas.9520@ufj.edu.br;Auxiliar em Administração;SIBI;M;03/04/2021;11413.57;Não;20;23070.244610/2018-58
+Isabela Gomes Vieira;514.370.434-02;1650444;isabela.4872@ufj.edu.br;Professor do Magistério Superior;SIBI;F;13/04/2014;6753.11;Não;30;23070.901059/2019-44
+Eduarda Ferreira Rodrigues;24219738134;3802436;eduarda.9452@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;25/02/2004;4975.18;Não;20;23070.793775/2017-85
+Lucas Fernandes Pereira;508.332.710-40;2251667;lucas.5155@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;F;04/10/2004;9038.72;Não;20;23070.804724/2026-47
+Henrique Oliveira Moreira;191.633.547-05;3634938;henrique.1404@ufj.edu.br;Assistente em Administração;Reitoria;F;30/08/2023;15041.42;Sim;20;23070.439368/2019-23
+Pedro Carvalho Fernandes;220.682.994-02;2430223;pedro.9038@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;M;03/09/2015;5251.43;Não;40;23070.820047/2016-82
+Matheus Rocha Soares;625.499.314-75;2351585;matheus.4086@ufj.edu.br;Assistente em Administração;ICS;F;25/09/2004;20492.26;Sim;20;23070.924906/2018-63
+Olívia Moreira Gomes;161.605.433-69;2898657;olivia.335@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;M;25/01/2016;4486.33;Não;30;23070.607387/2015-63
+Vinícius Ribeiro Pereira;217.894.069-27;2891846;vinicius.2310@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;12/05/1997;8184.19;Não;20;23070.742627/2018-18
+Vinícius Souza Rocha;787.586.474-73;1059868;vinicius.1927@ufj.edu.br;Técnico em Assuntos Educacionais;PROPEG;M;25/01/2006;19663.42;Não;30;23070.442049/2015-43
+Mariana Souza Carvalho;38403972601;2999703;mariana.5519@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;02/06/2021;15012.86;Não;20;23070.370531/2017-55
+Matheus Santos Barbosa;360.385.528-04;3192993;matheus.3058@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;17/09/2022;14773.61;Não;40;23070.326687/2019-35
+Lucas Fernandes Moreira;599.197.763-19;3148517;lucas.5940@ufj.edu.br;Técnico de Laboratório;ICBS;F;26/12/2009;16539.89;Não;30;23070.337588/2022-98
+Nicolas Alves Carvalho;871.171.653-32;3671440;nicolas.5621@ufj.edu.br;Assistente em Administração;PROPEG;F;28/02/2022;8117.55;Não;20;23070.545635/2025-82
+Rafaela Barbosa Costa;294.863.099-14;2936583;rafaela.2475@ufj.edu.br;Assistente em Administração;PROPEG;M;12/06/2000;11486.81;Não;40;23070.413737/2018-20
+João Vieira Moreira;21544096798;2633161;joao.2418@ufj.edu.br;Técnico em Assuntos Educacionais;PROPEG;M;27/09/2006;3626.89;Não;30;23070.266602/2026-95
+Júlia Lopes Rocha;035.476.630-91;2899084;julia.7244@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;14/06/1998;15674.93;Não;20;23070.514429/2026-93
+Lucas Souza Barbosa;072.346.150-32;2140624;lucas.1948@ufj.edu.br;Técnico de Laboratório;ICET;F;12/04/2020;5879.36;Não;20;23070.962899/2020-21
+Beatriz Moreira Alves;029.501.147-50;2076740;beatriz.7313@ufj.edu.br;Auxiliar em Administração;ICET;M;09/08/2011;9118.03;Não;40;23070.296911/2026-89
+Ana Lima Barbosa;757.456.844-88;1572114;ana.6271@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;19/06/2023;13603.95;Não;40;23070.534506/2020-18
+Tatiane Santos Alves;830.824.130-13;1492869;tatiane.6927@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;02/02/2021;3779.39;Não;40;23070.693461/2018-47
+Daniel Lopes Dias;334.307.182-01;1418895;daniel.8715@ufj.edu.br;Professor do Magistério Superior;SIBI;F;17/06/2014;15637.88;Não;20;23070.170284/2023-58
+Olívia Rocha Dias;108.023.883-29;2674017;olivia.9466@ufj.edu.br;Professor do Magistério Superior;ICBS;M;05/03/2015;14554.83;Não;30;23070.543636/2019-44
+Matheus Oliveira Oliveira;354.728.639-53;3372148;matheus.6434@ufj.edu.br;Assistente em Administração;ICET;F;21/05/2005;12541.78;Não;40;23070.250880/2015-38
+Carla Lopes Rocha;145.090.903-58;3609274;carla.5993@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;31/07/2022;9459.83;Não;40;23070.920199/2016-13
+Mariana Moreira Lopes;38276534872;3809533;mariana.869@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;19/07/2012;12901.56;Não;20;23070.346908/2023-56
+Samuel Ribeiro Neuhaus;201.015.444-48;3309251;samuel.5089@ufj.edu.br;Auxiliar em Administração;ICBS;F;12/01/2015;8149.48;Não;40;23070.963637/2026-80
+Olívia Silva Alves;217.759.902-49;2444501;olivia.4124@ufj.edu.br;Auxiliar em Administração;Reitoria;F;02/03/1996;21262.10;Não;20;23070.824709/2019-23
+Gustavo Santos Pereira;281.029.729-04;2432634;gustavo.7350@ufj.edu.br;Assistente em Administração;ICS;F;07/05/2014;7077.50;Não;20;23070.617860/2024-64
+Beatriz Rocha Neuhaus;02251766618;3233622;beatriz.2865@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;29/09/2013;6047.20;Não;20;23070.417608/2020-83
+Júlia Ribeiro Fernandes;95656219291;3507893;julia.5353@ufj.edu.br;Professor do Magistério Superior;PROGRAD;M;15/05/1998;17263.41;Não;20;23070.897970/2022-64
+Gabriela Almeida Fernandes;256.485.864-34;3087546;gabriela.7169@ufj.edu.br;Auxiliar em Administração;PROPEG;M;14/05/2025;12436.58;Não;30;23070.223324/2023-62
+Lucas Santos Martins;964.511.590-69;2312881;lucas.2260@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;03/12/2008;19579.06;Não;30;23070.740004/2022-89
+Lucas Santos Neuhaus;466.063.828-66;2557263;lucas.528@ufj.edu.br;Professor do Magistério Superior;SIBI;F;05/11/2015;9274.56;Não;40;23070.770268/2017-13
+Larissa Barbosa Ferreira;21238029485;2113396;larissa.6272@ufj.edu.br;Técnico de Laboratório;SIBI;F;17/07/2009;21170.38;Não;30;23070.636341/2022-43
+Tatiane Lopes Rocha;12954589345;3290873;tatiane.5140@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;M;09/06/2017;19410.25;Não;40;23070.757787/2024-97
+Vinícius Oliveira Carvalho;359.522.875-81;1332053;vinicius.2135@ufj.edu.br;Auxiliar em Administração;ICET;F;04/08/2019;4706.48;Não;40;23070.579736/2018-18
+Daniel Oliveira Gomes;633.609.891-55;1225647;daniel.5162@ufj.edu.br;Assistente em Administração;PROPEG;M;28/06/2023;19142.40;Não;30;23070.780357/2019-17
+Ana Moreira Ribeiro;583.445.942-00;1373343;ana.279@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;11/01/1999;19651.89;Não;40;23070.526839/2020-44
+Tatiane Santos Almeida;255.054.151-05;3542658;tatiane.798@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;31/01/2015;17423.48;Sim;30;23070.968639/2024-58
+Matheus Silva Dias;694.135.128-41;2101232;matheus.9129@ufj.edu.br;Técnico de Laboratório;PROPEG;M;17/05/2021;18765.65;Não;20;23070.607907/2022-17
+Júlia Carvalho Vieira;226.915.694-38;3508324;julia.478@ufj.edu.br;Professor do Magistério Superior;ICBS;M;19/01/2014;5363.95;Não;40;23070.336260/2020-19
+Matheus Rodrigues Silva;459.691.573-33;3952373;matheus.4284@ufj.edu.br;Assistente em Administração;Reitoria;M;23/06/2023;15548.48;Não;30;23070.475940/2024-75
+Júlia Neuhaus Lima;138.787.018-10;3163696;julia.1461@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;24/03/2016;14591.99;Não;20;23070.318589/2018-22
+Isabela Pereira Ferreira;70712787925;2745919;isabela.3941@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;30/12/2017;16768.44;Não;20;23070.281064/2026-16
+Rafaela Rodrigues Ferreira;448.435.197-82;3159677;rafaela.9214@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;05/05/2016;5116.78;Não;30;23070.248091/2025-53
+Vinícius Vieira Silva;;3650788;vinicius.3063@ufj.edu.br;Assistente em Administração;ICBS;F;03/05/2007;17532.40;Não;40;23070.230445/2023-93
+Henrique Rocha Souza;74340305774;3407418;henrique.2804@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;05/01/2005;7236.33;Não;40;23070.220815/2018-62
+Rafaela Ferreira Ferreira;52979685429;2694686;rafaela.2888@ufj.edu.br;Professor do Magistério Superior;SIBI;M;23/05/1995;15043.59;Não;20;23070.639132/2017-23
+Eduarda Lima Silva;664.536.292-75;1487677;eduarda.4027@ufj.edu.br;Professor do Magistério Superior;ICS;F;04/10/2005;8146.40;Não;30;23070.668085/2026-84
+Karen Silva Vieira;91848994508;2139071;karen.9577@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;F;12/10/2010;8600.12;Não;40;23070.900639/2015-46
+Pedro Lima Gomes;175.639.490-38;2102597;pedro.6305@ufj.edu.br;Professor do Magistério Superior;PROGRAD;M;07/08/2006;8798.07;Não;30;23070.608549/2019-76
+Carla Gomes Neuhaus; 528.886.465-95 ;1072034;carla.9189@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;M;08/09/2005;21642.83;Não;40;23070.408014/2017-19
+Henrique Barbosa Souza;69975483933;1900330;henrique.8000@ufj.edu.br;Técnico de Laboratório;ICBS;M;21/06/2000;21974.10;Não;20;23070.271158/2019-24
+Felipe Costa Silva;834.124.722-47;1962936;felipe.7469@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;M;01/02/1998;14384.78;Não;30;23070.151691/2025-16
+Nicolas Pereira Ferreira;98877335203;1406724;nicolas.20@ufj.edu.br;Assistente em Administração;Reitoria;M;28/05/2011;9771.18;Não;20;23070.535219/2018-30
+Carla Soares Barbosa;51088589901;3163813;carla.1539@ufj.edu.br;Professor do Magistério Superior;ICS;M;19/02/2003;13665.87;Não;40;23070.687502/2018-46
+Eduarda Rocha Silva;339.553.433-24;2190310;eduarda.9247@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;21/09/2000;14883.46;Não;40;23070.807767/2018-33
+João Rodrigues Lima;009.173.163-12;1929248;joao.2201@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;02/07/2024;12799.65;Não;30;23070.902057/2017-49
+Isabela Lopes Soares;90712125728;3598049;isabela.8852@ufj.edu.br;Técnico de Laboratório;ICS;F;28/07/2001;8762.47;Não;40;23070.976667/2025-32
+Pedro Ferreira Lima;95207699199;2491756;pedro.2358@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;F;13/05/2020;11806.73;Não;30;23070.211926/2021-61
+Lucas Santos Souza;005.440.277-87;2635159;lucas.978@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;14/05/1999;10390.29;Não;30;23070.485762/2016-13
+Bruno Silva Alves;685.743.973-77;3301375;bruno.4435@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;04/06/2011;12555.48;Não;20;23070.149763/2017-23
+Felipe Vieira Oliveira;363.725.112-40;3498771;felipe.8550@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;13/05/1997;5930.39;Não;30;23070.125825/2020-14
+Mariana Almeida Dias;25229254661;2412080;mariana.4574@ufj.edu.br;Técnico de Laboratório;Reitoria;F;27/05/2014;14436.30;Não;30;23070.724078/2015-36
+Mariana Costa Pereira;423.724.667-12;2610507;mariana.2069@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;M;25/04/1998;12367.20;Não;40;23070.112444/2019-55
+Beatriz Costa Ferreira;420.596.425-07;2212047;beatriz.9910@ufj.edu.br;Auxiliar em Administração;ICET;M;12/03/2007;7358.82;Não;40;23070.517500/2015-98
+Larissa Alves Gomes;897.311.601-08;2459522;larissa.6237@ufj.edu.br;Técnico em Assuntos Educacionais;PROPEG;F;15/02/1999;4821.49;Não;40;23070.814972/2020-45
+Thiago Ferreira Lima;;2456645;thiago.385@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;15/07/2018;10901.96;Não;40;23070.943680/2023-40
+Karen Soares Moreira;583.645.487-60;2564714;karen.7365@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;18/12/2000;9639.38;Não;20;23070.762749/2024-92
+Bruno Neuhaus Gomes;82756849782;3818124;bruno.8660@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;M;02/08/2016;20601.75;Não;20;23070.159482/2023-23
+Karen Soares Silva;678.945.119-60;1933011;karen.2610@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;F;19/12/2023;16563.91;Não;40;23070.261798/2022-53
+Felipe Alves Almeida;002.959.635-14;1309283;felipe.9176@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;06/06/2011;6874.29;Não;40;23070.853221/2018-58
+Carla Pereira Dias;144.641.972-05;3978140;carla.9256@ufj.edu.br;Professor do Magistério Superior;ICET;F;04/03/2014;12368.27;Não;20;23070.506433/2024-38
+Eduarda Moreira Neuhaus;894.011.713-19;1142030;eduarda.4080@ufj.edu.br;Professor do Magistério Superior;Secretaria Acadêmica;F;24/09/2018;8025.10;Não;40;23070.159846/2023-69
+Pedro Moreira Pereira;169.275.927-25;2298254;pedro.6789@ufj.edu.br;Professor do Magistério Superior;ICET;F;05/12/2012;15108.06;Não;30;23070.593510/2019-16
+Ana Barbosa Moreira;183.256.618-87;1036429;ana.6201@ufj.edu.br;Professor do Magistério Superior;PROPEG;F;10/05/2015;3779.28;Não;20;23070.205104/2015-29
+Beatriz Rodrigues Rodrigues;268.390.510-64;1511263;beatriz.1265@ufj.edu.br;Professor do Magistério Superior;SIBI;F;18/01/2007;16799.34;Não;30;23070.585702/2021-88
+Rafaela Lopes Oliveira;14941163249;3343117;rafaela.2464@ufj.edu.br;Assistente em Administração;ICS;M;17/07/2006;17687.18;Não;40;23070.445355/2023-90
+Mariana Souza Carvalho;117.025.449-74;2637771;mariana.5189@ufj.edu.br;Professor do Magistério Superior;ICBS;M;11/01/2002;20119.95;Não;40;23070.795599/2017-51
+Thiago Lima Rocha;575.950.242-50;2056258;thiago.2276@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;18/01/2003;7315.76;Não;40;23070.435905/2019-74
+Olívia Lopes Souza;320.206.139-99;3674185;olivia.2144@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;03/03/2015;11080.92;Não;30;23070.393679/2019-76
+Felipe Ferreira Soares;807.390.049-13;2813611;felipe.3784@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;M;22/07/2012;19472.30;Não;30;23070.283117/2024-58
+Bruno Rocha Ferreira;964.991.047-60;1515936;bruno.6809@ufj.edu.br;Auxiliar em Administração;PROPEG;M;21/05/2009;15121.05;Não;40;23070.419484/2021-54
+Olívia Almeida Moreira;371.534.278-13;3441140;olivia.3481@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;20/07/2001;20808.39;Não;30;23070.904793/2021-64
+Karen Lima Neuhaus;427.494.645-28;3634070;karen.4517@ufj.edu.br;Técnico em Assuntos Educacionais;ICET;F;19/12/2001;15220.81;Não;20;23070.503435/2021-51
+Beatriz Vieira Gomes;388.232.345-06;2026330;beatriz.3587@ufj.edu.br;Técnico de Laboratório;SIBI;F;10/12/2000;17709.66;Não;40;23070.902347/2021-56
+Beatriz Lopes Dias;920.398.013-08;1976267;beatriz.7656@ufj.edu.br;Professor do Magistério Superior;ICS;M;21/02/2025;11681.72;Sim;20;23070.425799/2016-24
+Carla Ribeiro Neuhaus;162.315.394-82;1673009;carla.9001@ufj.edu.br;Professor do Magistério Superior;PROPEG;M;02/03/2013;9419.69;Não;20;23070.494655/2018-86
+Olívia Rocha Ribeiro;;2842018;olivia.9930@ufj.edu.br;Professor do Magistério Superior;PROPEG;F;22/09/1996;15455.20;Não;20;23070.165138/2015-92
+Tatiane Lima Gomes;02773206584;2665054;tatiane.9281@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;12/03/2023;6585.24;Não;40;23070.651701/2017-58
+Gabriela Ferreira Martins;631.143.107-61;2424827;gabriela.3756@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;25/05/2007;5066.79;Não;20;23070.552852/2026-47
+Eduarda Vieira Pereira;64614383866;1265256;eduarda.6777@ufj.edu.br;Assistente em Administração;ICBS;M;07/12/2008;19569.38;Não;30;23070.788537/2022-43
+Henrique Fernandes Vieira;52897245913;2922033;henrique.9249@ufj.edu.br;Auxiliar em Administração;ICBS;F;28/11/2007;9457.47;Não;20;23070.863451/2025-45
+Eduarda Souza Silva;;2259158;eduarda.9701@ufj.edu.br;Técnico de Laboratório;ICS;F;24/03/2016;11464.94;Não;30;23070.489823/2018-82
+Gustavo Rocha Santos;798.662.692-56;1901579;gustavo.3891@ufj.edu.br;Assistente em Administração;Reitoria;F;16/06/1996;17175.07;Não;20;23070.786140/2020-54
+Gabriela Barbosa Costa;256.377.312-17;2504903;gabriela.2600@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;08/07/2000;7196.78;Não;20;23070.165547/2022-54
+Daniel Lopes Pereira;583.624.921-04;2413070;daniel.1427@ufj.edu.br;Técnico de Laboratório;PROGRAD;M;18/11/2004;13510.70;Não;30;23070.173312/2022-18
+Henrique Costa Dias;358.910.548-84;1730248;henrique.5429@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;28/05/2022;11066.07;Não;40;23070.916573/2018-25
+Nicolas Oliveira Rodrigues;;3514337;nicolas.2323@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;M;14/11/2001;15666.20;Não;30;23070.207897/2020-38
+Mariana Dias Almeida;097.506.699-40;1435543;mariana.2114@ufj.edu.br;Assistente em Administração;SIBI;M;12/05/2020;19363.10;Não;30;23070.399509/2024-40
+Gabriela Souza Oliveira;68540262100;3172219;gabriela.686@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;04/05/2013;7746.64;Não;30;23070.875635/2016-80
+Karen Ferreira Rodrigues;165.613.073-48;3600970;karen.8456@ufj.edu.br;Professor do Magistério Superior;PROGRAD;M;29/07/2025;9104.94;Não;20;23070.131095/2015-69
+Larissa Gomes Costa;777.414.651-20;3103134;larissa.3450@ufj.edu.br;Técnico de Laboratório;Reitoria;F;07/11/2002;19827.37;Não;20;23070.840074/2021-35
+Bruno Costa Almeida;786.607.025-30;1097426;bruno.7489@ufj.edu.br;Técnico de Laboratório;SIBI;F;04/05/2012;13936.00;Não;20;23070.640652/2020-28
+Nicolas Oliveira Santos;965.532.647-08;2137257;nicolas.1767@ufj.edu.br;Professor do Magistério Superior;ICBS;M;18/08/1995;15813.06;Não;20;23070.696434/2021-76
+João Soares Alves; 600.018.208-26 ;3047950;joao.1741@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;29/07/2021;7094.96;Não;40;23070.772068/2017-71
+Carla Vieira Souza;938.198.792-00;1404012;carla.6781@ufj.edu.br;Professor do Magistério Superior;ICS;F;16/11/2015;17003.41;Não;40;23070.108351/2016-75
+Bruno Soares Carvalho;522.624.915-26;1539790;bruno.8502@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;09/02/2013;19573.76;Não;40;23070.184331/2022-72
+Gabriela Oliveira Alves;97493135266;3991347;gabriela.8020@ufj.edu.br;Técnico em Assuntos Educacionais;PROPEG;M;02/09/2022;7693.72;Não;40;23070.487862/2016-21
+Rafaela Rodrigues Costa;651.639.172-69;2966296;rafaela.1576@ufj.edu.br;Assistente em Administração;Reitoria;M;21/09/2002;13165.08;Não;20;23070.401282/2016-39
+Thiago Costa Silva;46074968713;2366351;thiago.7314@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;M;21/02/2009;8786.77;Não;20;23070.220481/2023-72
+Gabriela Barbosa Fernandes;125.588.774-53;1167713;gabriela.5766@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;22/12/1997;6951.95;Não;30;23070.491555/2015-79
+Júlia Dias Carvalho; 699.638.744-28 ;3010410;julia.8070@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;01/06/2002;9449.81;Não;40;23070.976439/2026-91
+Henrique Lima Oliveira;;2546206;henrique.7525@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;M;26/02/2012;9967.00;Não;40;23070.910891/2015-63
+Pedro Rocha Santos;933.677.744-05;1398286;pedro.558@ufj.edu.br;Assistente em Administração;Reitoria;M;21/06/2000;17237.59;Não;40;23070.295045/2026-17
+Ana Alves Dias;409.358.271-88;3036873;ana.3255@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;19/10/2024;3204.53;Não;30;23070.556745/2026-56
+Daniel Soares Lima;879.788.845-11;3099544;daniel.8064@ufj.edu.br;Analista de Tecnologia da Informação;PROPEG;M;22/01/2021;12064.70;Não;40;23070.190810/2022-87
+João Carvalho Oliveira;906.923.951-56;1087036;joao.8839@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;09/08/2012;12884.26;Não;40;23070.735900/2024-77
+João Rodrigues Silva;;1785528;joao.6322@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;19/03/2009;20401.39;Não;20;23070.385822/2017-15
+Gustavo Almeida Carvalho;133.529.495-30;2998110;gustavo.7173@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;11/05/1996;13258.90;Não;40;23070.812728/2024-31
+Beatriz Moreira Vieira;453.868.761-80;1601788;beatriz.9312@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;M;31/10/2001;5157.15;Não;20;23070.451557/2019-90
+Karen Martins Oliveira;315.383.489-00;3458048;karen.5952@ufj.edu.br;Professor do Magistério Superior;ICBS;F;06/06/1996;12876.27;Não;20;23070.426959/2015-13
+Felipe Lima Souza;703.642.373-09;1913222;felipe.1281@ufj.edu.br;Assistente em Administração;ICBS;M;22/10/1997;8554.75;Não;20;23070.940829/2023-83
+Pedro Martins Ferreira;779.429.210-77;1434599;pedro.8120@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;18/08/1998;16462.20;Não;30;23070.903868/2020-12
+Gustavo Lopes Dias;313.240.496-93;1336780;gustavo.6887@ufj.edu.br;Professor do Magistério Superior;SIBI;M;14/09/2002;12147.05;Não;30;23070.154017/2021-50
+Júlia Fernandes Moreira;862.378.577-02;1404873;julia.7597@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;F;31/05/2024;19563.42;Não;30;23070.498127/2026-71
+Ana Dias Lopes;022.796.244-35;2412782;ana.3008@ufj.edu.br;Auxiliar em Administração;PROGRAD;F;02/01/1995;16288.51;Não;40;23070.671577/2022-74
+Larissa Santos Carvalho;465.949.186-21;3276660;larissa.4991@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;05/01/2022;16496.05;Não;20;23070.319697/2026-84
+Eduarda Ferreira Martins;687.037.557-70;3228422;eduarda.6039@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;19/07/2009;7072.91;Não;30;23070.883541/2021-46
+Gabriela Silva Soares;22257504160;1579332;gabriela.2690@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;02/10/2011;16887.49;Não;30;23070.979022/2020-57
+Gustavo Rocha Rocha;149.266.224-08;3060712;gustavo.7192@ufj.edu.br;Professor do Magistério Superior;Reitoria;F;08/07/2025;21368.85;Não;20;23070.163818/2015-28
+Isabela Costa Soares;864.179.399-28;2632176;isabela.7847@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;F;09/01/2006;12603.98;Não;40;23070.567777/2021-80
+Rafaela Alves Fernandes;689.825.817-66;1882454;rafaela.9140@ufj.edu.br;Auxiliar em Administração;ICS;M;21/08/2010;6430.22;Não;30;23070.138949/2022-91
+Vinícius Moreira Rocha;787.352.199-04;3192654;vinicius.420@ufj.edu.br;Auxiliar em Administração;PROGRAD;M;14/05/1996;15670.99;Não;30;23070.285083/2024-88
+Gustavo Ribeiro Santos;722.662.810-46;2885437;gustavo.6631@ufj.edu.br;Técnico de Laboratório;Secretaria Acadêmica;M;17/11/2014;15743.08;Não;40;23070.605571/2016-78
+Carla Barbosa Santos;974.689.933-35;1138416;carla.5933@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;03/12/1996;15704.03;Não;30;23070.247100/2021-25
+Bruno Moreira Pereira;48773651842;3250436;bruno.4495@ufj.edu.br;Professor do Magistério Superior;SIBI;M;21/08/1998;7018.02;Não;20;23070.519657/2018-56
+Pedro Ferreira Lima;398.572.685-01;1144789;pedro.194@ufj.edu.br;Técnico em Assuntos Educacionais;PROGRAD;F;17/10/2017;15318.38;Não;40;23070.912414/2015-13
+Tatiane Barbosa Vieira;669.245.051-98;2121067;tatiane.480@ufj.edu.br;Auxiliar em Administração;Secretaria Acadêmica;F;19/06/2010;16695.87;Não;30;23070.336642/2019-51
+Henrique Martins Gomes;610.779.977-01;1597351;henrique.2459@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;M;30/12/2011;16878.77;Não;30;23070.353712/2018-14
+Ana Rodrigues Lopes;;2930279;ana.5962@ufj.edu.br;Técnico de Laboratório;SIBI;M;07/08/2014;16182.08;Não;40;23070.825488/2015-50
+Daniel Lima Ribeiro;86901681259;1157208;daniel.8168@ufj.edu.br;Professor do Magistério Superior;ICET;F;21/01/2013;14625.43;Não;40;23070.817309/2016-54
+Lucas Soares Ribeiro;392.244.556-03;2420688;lucas.3003@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;F;15/08/2008;17118.28;Não;40;23070.424157/2019-20
+Gabriela Barbosa Vieira;176.993.303-40;3313712;gabriela.1306@ufj.edu.br;Técnico de Laboratório;PROPEG;F;08/08/2016;3251.95;Não;40;23070.900982/2021-86
+Lucas Moreira Oliveira;;2809346;lucas.3428@ufj.edu.br;Professor do Magistério Superior;ICS;F;11/04/2018;19180.30;Não;40;23070.946118/2023-92
+Daniel Oliveira Almeida;069.938.214-94;2316885;daniel.2178@ufj.edu.br;Técnico de Laboratório;SIBI;F;01/09/2017;13949.44;Sim;20;23070.918742/2025-33
+Samuel Gomes Santos;185.056.083-80;1448098;samuel.9364@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;13/10/2006;16332.19;Não;40;23070.653954/2024-63
+Karen Lima Barbosa;184.409.386-75;2481465;karen.5053@ufj.edu.br;Professor do Magistério Superior;ICBS;M;10/10/2023;19044.59;Não;30;23070.365801/2023-68
+João Soares Lopes;66230056097;3451203;joao.5068@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;07/03/2011;3199.75;Não;40;23070.916466/2026-38
+Karen Santos Carvalho;566.050.590-26;3144650;karen.5920@ufj.edu.br;Analista de Tecnologia da Informação;Secretaria Acadêmica;M;17/10/2009;12209.30;Não;20;23070.966207/2022-83
+Júlia Pereira Vieira;94743729939;1174764;julia.3134@ufj.edu.br;Técnico em Assuntos Educacionais;ICS;M;27/10/1995;14257.31;Não;30;23070.543114/2019-73
+Carla Gomes Ferreira;32111902608;3718055;carla.6834@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;15/08/2003;21848.59;Sim;20;23070.920813/2018-41
+Ana Barbosa Fernandes;45237803407;2618485;ana.3563@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;M;08/11/2006;15028.41;Não;30;23070.435429/2021-80
+Mariana Carvalho Fernandes;58000589540;3934132;mariana.3536@ufj.edu.br;Professor do Magistério Superior;PROPEG;M;16/09/2011;19438.01;Não;20;23070.994687/2020-44
+Henrique Dias Fernandes;578.180.779-95;3988122;henrique.4494@ufj.edu.br;Analista de Tecnologia da Informação;ICS;M;18/10/2018;21617.56;Não;20;23070.464435/2025-91
+Thiago Souza Gomes;61995417157;1149038;thiago.71@ufj.edu.br;Assistente em Administração;SIBI;F;28/09/2012;10426.88;Não;30;23070.404605/2020-95
+Karen Pereira Rocha;377.665.995-54;3593269;karen.9832@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;19/08/2007;20532.30;Não;20;23070.941072/2023-23
+Nicolas Ferreira Ferreira;484.918.614-91;2614501;nicolas.2634@ufj.edu.br;Auxiliar em Administração;Reitoria;M;10/10/2004;16534.26;Não;20;23070.791228/2020-36
+Gabriela Oliveira Dias;313.561.170-15;1687256;gabriela.7958@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;F;29/04/2008;8827.63;Sim;40;23070.927032/2018-67
+Felipe Neuhaus Ferreira;91761968289;1713701;felipe.5682@ufj.edu.br;Auxiliar em Administração;PROPEG;M;03/09/2024;6743.55;Não;40;23070.887769/2020-99
+Matheus Dias Lopes; 874.740.739-51 ;2999311;matheus.2491@ufj.edu.br;Analista de Tecnologia da Informação;SIBI;F;06/11/2016;9597.05;Não;30;23070.718419/2024-17
+Mariana Souza Soares;442.511.809-09;2326478;mariana.4281@ufj.edu.br;Assistente em Administração;ICS;F;25/12/2007;4984.94;Não;40;23070.552974/2018-49
+Samuel Lima Silva;61706491433;2283194;samuel.5341@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;M;15/01/2003;3381.34;Não;30;23070.742800/2016-45
+Nicolas Dias Souza;415.733.768-92;2133002;nicolas.128@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;20/03/1998;14956.51;Não;20;23070.748698/2015-72
+Daniel Vieira Ribeiro;145.149.514-55;3442847;daniel.5894@ufj.edu.br;Auxiliar em Administração;Reitoria;M;16/07/2004;10289.55;Não;30;23070.283332/2024-60
+Nicolas Neuhaus Oliveira;808.438.816-90;3268611;nicolas.5104@ufj.edu.br;Técnico em Assuntos Educacionais;Secretaria Acadêmica;F;07/10/2003;15390.66;Não;40;23070.733488/2015-68
+Ana Gomes Neuhaus;445.030.060-29;2097716;ana.5869@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;09/01/2018;12108.76;Não;20;23070.285965/2022-91
+Mariana Pereira Moreira;722.373.695-00;1248514;mariana.4298@ufj.edu.br;Técnico em Assuntos Educacionais;SIBI;F;21/11/2009;14117.62;Não;20;23070.473962/2018-51
+Eduarda Ferreira Carvalho;549.305.397-73;1796221;eduarda.5010@ufj.edu.br;Professor do Magistério Superior;Reitoria;M;27/07/2022;14160.71;Não;30;23070.162113/2025-58
+Bruno Moreira Silva;972.740.514-23;3746116;bruno.3980@ufj.edu.br;Técnico de Laboratório;PROGRAD;F;02/02/1998;14552.20;Não;40;23070.309835/2021-56
+Nicolas Gomes Moreira;25426006270;3265001;nicolas.9433@ufj.edu.br;Técnico em Assuntos Educacionais;Reitoria;M;19/02/2004;9840.00;Não;40;23070.296740/2023-92
+Vinícius Costa Vieira; 892.251.747-64 ;2350906;vinicius.2892@ufj.edu.br;Assistente em Administração;Secretaria Acadêmica;M;10/12/2010;10564.83;Não;20;23070.639925/2023-96
+Vinícius Dias Costa;383.676.657-40;1244224;vinicius.3453@ufj.edu.br;Analista de Tecnologia da Informação;ICET;F;09/07/2002;5424.78;Não;20;23070.775292/2026-76
+Pedro Ribeiro Alves;421.448.354-54;3834919;pedro.5442@ufj.edu.br;Assistente em Administração;Reitoria;M;05/05/2018;21441.10;Não;20;23070.479602/2017-57
+João Alves Santos;353.521.517-00;1820796;joao.4704@ufj.edu.br;Técnico de Laboratório;ICET;M;21/11/2018;16751.39;Não;40;23070.870563/2017-42
+Pedro Souza Ribeiro;561.080.103-63;1084984;pedro.2669@ufj.edu.br;Professor do Magistério Superior;ICBS;F;10/02/2021;9426.77;Não;20;23070.201223/2021-86
+Rafaela Pereira Rodrigues;85414226318;3633641;rafaela.2190@ufj.edu.br;Analista de Tecnologia da Informação;ICBS;F;25/03/2008;8017.56;Não;30;23070.211571/2020-92
+Bruno Lima Costa;96787788070;1329046;bruno.2052@ufj.edu.br;Auxiliar em Administração;ICS;F;05/01/2003;11031.62;Não;20;23070.283388/2026-97
+Mariana Alves Costa;469.033.693-84;1363035;mariana.585@ufj.edu.br;Técnico de Laboratório;ICS;M;04/02/2006;6343.78;Não;20;23070.471203/2019-53
+Karen Rodrigues Almeida;876.260.235-79;2801466;karen.4666@ufj.edu.br;Analista de Tecnologia da Informação;Reitoria;F;04/12/2022;14627.20;Não;30;23070.633546/2024-20
+Vinícius Neuhaus Ribeiro;;3918660;vinicius.9196@ufj.edu.br;Técnico de Laboratório;SIBI;F;16/12/2024;12967.59;Não;40;23070.777463/2016-90
+Tatiane Gomes Fernandes;746.123.190-10;1151485;tatiane.2336@ufj.edu.br;Professor do Magistério Superior;PROPEG;M;27/01/2000;12394.36;Não;40;23070.897469/2021-37
+Olívia Alves Costa;27028996689;2822354;olivia.8228@ufj.edu.br;Auxiliar em Administração;PROPEG;M;14/07/2004;4322.35;Não;20;23070.162256/2026-95
+Júlia Martins Ribeiro;149.473.965-80;3870625;julia.4764@ufj.edu.br;Professor do Magistério Superior;ICET;M;12/11/2010;11340.00;Não;20;23070.314860/2025-17
+Matheus Rodrigues Almeida;608.895.869-34;2893162;matheus.9969@ufj.edu.br;Assistente em Administração;PROGRAD;F;23/06/2006;20130.79;Não;30;23070.694932/2019-52
+Felipe Neuhaus Souza;86062098131;3313394;felipe.739@ufj.edu.br;Professor do Magistério Superior;ICS;M;26/07/2000;18165.39;Não;20;23070.405985/2015-55
+Thiago Santos Fernandes;134.742.963-88;2739133;thiago.4182@ufj.edu.br;Técnico em Assuntos Educacionais;ICBS;M;07/08/2008;11592.46;Não;30;23070.822800/2018-99
+Tatiane Neuhaus Ferreira;39604240862;1350882;tatiane.7440@ufj.edu.br;Analista de Tecnologia da Informação;PROGRAD;F;25/06/2011;15781.21;Não;40;23070.835897/2026-61

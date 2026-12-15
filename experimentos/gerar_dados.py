@@ -11,7 +11,7 @@ Inclui "armadilhas" para testar o motor de detecção:
   - números de processo e valores numéricos comuns.
 
 Uso:
-    python experimentos/gerar_dados.py --linhas 500 --semente 42
+    python experimentos/gerar_dados.py --linhas 1000 --semente 42
 Saída (pasta dados/):
     alunos.csv, servidores.csv e rotulos.json (categoria esperada de cada coluna)
 """
@@ -152,7 +152,7 @@ def gerar_servidores(n, rnd):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--linhas", type=int, default=500)
+    ap.add_argument("--linhas", type=int, default=1000)
     ap.add_argument("--semente", type=int, default=42)
     ap.add_argument("--pasta", default=str(PASTA))
     a = ap.parse_args()

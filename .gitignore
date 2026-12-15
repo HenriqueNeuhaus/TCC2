@@ -5,5 +5,3 @@ logs/
 resultados/
 feedback/
 respostas_questionario/
-dados/*.csv
-dados/rotulos.json

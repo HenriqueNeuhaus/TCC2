@@ -29,11 +29,12 @@ Depois disso, **a internet não é mais necessária**. Para comprovar, desligue 
 ## Como usar
 
 1. Dois cliques em **`iniciar.bat`**. O navegador abre em `http://localhost:8501`.
-2. Envie uma planilha CSV ou Excel. Para testar, gere planilhas fictícias:
+2. Envie uma planilha CSV ou Excel. Para testar, use as planilhas fictícias da pasta `dados\`
+   (`alunos.csv` e `servidores.csv`, com 1.000 linhas cada, as mesmas dos experimentos do Capítulo 5).
+   Para gerá-las de novo:
    ```
-   .venv\Scripts\python experimentos\gerar_dados.py --linhas 500
+   .venv\Scripts\python experimentos\gerar_dados.py --linhas 1000 --semente 42
    ```
-   Elas ficam em `dados\alunos.csv` e `dados\servidores.csv`.
 3. Revise a tabela de colunas detectadas e a ação de cada uma; depois clique em **Aplicar proteção**.
    Em **Finalidade**, escolha:
    - **Análise com IA (uso interno)**: tudo vem marcado para proteção (padrão);
@@ -79,7 +80,7 @@ confira em <https://ollama.com/library>.
 Rode a partir da pasta do projeto, com o ambiente ativado (`.venv\Scripts\activate`):
 
 ```
-python experimentos\gerar_dados.py --linhas 1000          # dados sintéticos rotulados
+python experimentos\gerar_dados.py --linhas 1000 --semente 42   # dados sintéticos rotulados (já incluídos em dados\)
 python experimentos\avaliar_deteccao.py                   # H1: precisão, revocação, F1
 python experimentos\avaliar_codigo.py --modelo qwen2.5-coder:3b --repeticoes 3   # H3: correção do código
 python experimentos\verificar_logs.py                     # H2: procura valores originais nos envios ao LLM

@@ -1,0 +1,1001 @@
+﻿Nome do Aluno;CPF;Matrícula;E-mail;Telefone;Data de Nascimento;CEP;Curso;Situação;Ano de Ingresso;Coeficiente;Cidade;Protocolo
+Larissa Souza Silva;332.181.960-00;20183905;larissa.1545@gmail.com;(64) 98476-9279;02/01/2002;75800-574;Agronomia;Trancado;2026;6,52;Goiânia;94026542351
+Carla Martins Souza;594.078.161-68;20252357;carla.4813@outlook.com;(64) 99813-6925;24/11/2000;75803-721;Medicina;Ativo;2021;8,64;Jataí;31647525534
+Júlia Dias Rocha;28327648357;20269733;julia.5323@discente.ufj.edu.br;(64) 98469-1525;24/02/1989;75806-274;Medicina;Ativo;2023;5,28;Goiânia;67242388496
+Tatiane Martins Ribeiro;28710122613;20258172;tatiane.1050@ufj.edu.br;(64) 98781-8668;26/09/1998;75804-994;Biomedicina;Formado;2018;8,08;Jataí;84514627048
+Beatriz Ferreira Soares;489.325.288-70;20180074;beatriz.9823@hotmail.com;(64) 99000-1319;07/01/1980;75805-899;Psicologia;Ativo;2021;9,27;Jataí;17182278248
+Vinícius Carvalho Alves;346.578.713-74;20209451;vinicius.1059@hotmail.com;(64) 98043-4770;25/05/2001;75803-007;Medicina;Trancado;2018;5,37;Jataí;51834738299
+Pedro Pereira Lopes;311.656.670-45;20268259;pedro.1622@discente.ufj.edu.br;(64) 98824-6559;26/11/1979;75803-196;Agronomia;Ativo;2020;6,53;Mineiros;73178108013
+Felipe Carvalho Lopes;602.606.474-54;20235444;felipe.9115@ufj.edu.br;(64) 98317-4111;23/04/1988;75803-991;Ciência da Computação;Ativo;2026;4,37;Mineiros;00978820812
+Carla Barbosa Oliveira;361.939.909-33;20190745;carla.6878@outlook.com;(64) 99157-9565;11/03/1989;75804-209;Engenharia Florestal;Ativo;2024;4,79;Serranópolis;47510799118
+Gabriela Soares Lima;51354278488;20260173;gabriela.8676@discente.ufj.edu.br;(64) 99367-5905;03/10/2004;75801-961;Direito;Ativo;2019;8,45;Rio Verde;44935348740
+Carla Rocha Carvalho;005.242.786-28;20253519;carla.168@discente.ufj.edu.br;(64) 98154-3442;22/06/1999;75800-854;Engenharia Florestal;Ativo;2020;6,58;Jataí;45053315869
+Gustavo Rodrigues Pereira;260.256.342-03;20194168;gustavo.6277@discente.ufj.edu.br;(64) 99758-8711;23/12/1984;75803-836;Pedagogia;Ativo;2021;5,34;Serranópolis;01429401965
+Gustavo Costa Carvalho;816.934.060-80;20248146;gustavo.8831@gmail.com;(64) 98745-8066;20/02/1978;75805-638;Engenharia Florestal;Ativo;2019;8,32;Mineiros;84656482366
+Matheus Neuhaus Ferreira;468.044.369-38;20259516;matheus.5289@ufj.edu.br;(64) 98904-8244;22/04/2005;75803-523;Pedagogia;Formado;2020;7,95;Mineiros;89513433200
+Henrique Lopes Barbosa;176.936.763-25;20199342;henrique.100@discente.ufj.edu.br;(64) 99594-7965;25/10/1984;75802-823;Biomedicina;Ativo;2026;5,50;Jataí;72788957986
+Samuel Almeida Ferreira;774.348.734-26;20237654;samuel.1279@hotmail.com;(64) 98480-5451;24/01/1990;75805-914;Biomedicina;Ativo;2020;5,39;Serranópolis;23166587603
+Nicolas Martins Vieira;096.705.466-48;20250545;nicolas.8957@outlook.com;(64) 99838-4613;25/11/1996;75803-279;Letras;Ativo;2024;6,02;Serranópolis;62729806990
+Carla Rocha Carvalho;72046537505;20224236;carla.6221@hotmail.com;(64) 99540-7906;26/04/1986;75801-481;Ciência da Computação;Trancado;2018;10,00;Mineiros;31003309232
+Pedro Dias Souza;374.529.912-49;20220768;pedro.1781@outlook.com;(64) 98052-6111;29/10/2000;75806-406;Agronomia;Ativo;2021;4,61;Mineiros;91905865185
+Ana Carvalho Lopes;57262849840;20243372;ana.7626@ufj.edu.br;(64) 99691-5397;16/06/1989;75803-850;Medicina;Ativo;2025;5,46;Goiânia;99650752735
+Thiago Lima Costa;94808313685;20244038;thiago.9106@gmail.com;(64) 99414-8800;22/12/2003;75807-458;Ciência da Computação;Ativo;2021;6,43;Rio Verde;49578856855
+Júlia Almeida Lima; 313.518.233-96 ;20243464;julia.4540@outlook.com;(64) 99556-9595;08/10/2001;75804-102;Agronomia;Ativo;2023;5,08;Jataí;82400842710
+Tatiane Gomes Lopes;520.471.167-83;20189710;tatiane.9463@discente.ufj.edu.br;(64) 98310-3444;31/03/2000;75804-087;Agronomia;Ativo;2024;7,64;Caiapônia;38677496499
+Bruno Barbosa Neuhaus;33412328189;20200517;bruno.53@ufj.edu.br;(64) 98922-8699;24/01/1988;75800-237;Psicologia;Trancado;2025;4,43;Rio Verde;49361832421
+Bruno Ferreira Gomes;947.174.648-50;20250776;bruno.8100@ufj.edu.br;(64) 98164-1653;19/05/1994;75805-618;Psicologia;Ativo;2021;9,77;Caiapônia;90490278742
+Tatiane Carvalho Rocha;175.655.125-16;20233955;tatiane.8127@hotmail.com;(64) 99356-7561;04/09/1999;75800-465;Medicina;Ativo;2023;4,70;Goiânia;80876038597
+Larissa Almeida Santos;82477109359;20200758;larissa.5101@outlook.com;(64) 98028-7684;08/03/1979;75803-861;Medicina;Ativo;2019;7,89;Rio Verde;74846773782
+Mariana Alves Barbosa;214.658.404-19;20219132;mariana.9626@outlook.com;(64) 99351-9022;31/08/1981;75807-551;Pedagogia;Ativo;2026;8,58;Goiânia;75339636057
+Júlia Martins Martins;270.289.517-40;20193069;julia.8627@ufj.edu.br;(64) 98031-3361;23/05/1993;75802-076;Pedagogia;Formado;2022;6,03;Serranópolis;61586578091
+Henrique Rocha Dias;316.117.240-07;20186028;henrique.5324@discente.ufj.edu.br;(64) 98600-6873;25/10/1991;75806-149;Agronomia;Ativo;2020;5,02;Jataí;96937923747
+Isabela Dias Silva;748.217.594-62;20263746;isabela.6961@hotmail.com;(64) 98935-5949;08/12/1983;75806-873;Pedagogia;Ativo;2024;7,43;Caiapônia;44064090974
+Beatriz Pereira Barbosa;339.421.047-92;20184373;beatriz.9505@hotmail.com;(64) 99499-3153;16/01/1979;75804-334;Letras;Ativo;2020;8,72;Mineiros;88424745171
+Eduarda Pereira Dias;685.160.481-79;20239609;eduarda.6048@hotmail.com;(64) 99197-7242;23/08/2003;75805-110;Agronomia;Ativo;2026;5,97;Caiapônia;31746120047
+Daniel Souza Pereira;267.586.926-04;20265841;daniel.1632@ufj.edu.br;(64) 99260-7686;20/07/1987;75800-706;Engenharia Florestal;Ativo;2025;9,70;Mineiros;15850643171
+Matheus Alves Rocha;005.329.318-58;20207152;matheus.9617@gmail.com;(64) 99665-4817;27/09/1989;75802-807;Geografia;Ativo;2020;9,93;Caiapônia;42102053950
+Felipe Lima Santos;68117758903;20194293;felipe.7415@outlook.com;(64) 98453-1710;16/08/2007;75808-308;Pedagogia;Ativo;2018;4,36;Goiânia;66177115921
+Eduarda Lima Barbosa;856.984.789-02;20236387;eduarda.1634@discente.ufj.edu.br;(64) 99746-4522;17/04/1994;75807-909;Agronomia;Ativo;2025;6,39;Serranópolis;15654527111
+Carla Carvalho Souza;528.098.851-09;20233845;carla.5803@ufj.edu.br;(64) 99777-1842;26/11/1987;75809-319;Engenharia Florestal;Ativo;2026;5,28;Serranópolis;73158514936
+Samuel Barbosa Barbosa;809.402.445-35;20226009;samuel.110@gmail.com;(64) 99781-3347;27/05/2000;75806-071;Direito;Trancado;2018;4,55;Caiapônia;36675254599
+Carla Santos Rodrigues;90147679788;20234287;carla.4485@gmail.com;(64) 99546-9394;08/02/1980;75805-440;Medicina;Ativo;2025;7,16;Mineiros;03690034324
+João Costa Souza;;20236446;joao.2888@gmail.com;(64) 98778-9725;25/07/2006;75803-512;Biomedicina;Formado;2023;4,43;Serranópolis;06071596966
+João Souza Martins;;20222568;joao.2825@outlook.com;(64) 98942-6928;14/12/1978;75806-864;Medicina;Ativo;2024;7,14;Goiânia;45352181883
+Beatriz Ribeiro Ribeiro;231.243.292-79;20265918;beatriz.1244@gmail.com;(64) 99948-9095;24/10/1995;75809-778;Geografia;Ativo;2023;9,19;Serranópolis;52717744905
+Rafaela Oliveira Gomes;005.411.998-70;20230394;rafaela.7591@outlook.com;(64) 99135-1672;05/03/1995;75809-667;Agronomia;Ativo;2025;7,01;Jataí;71518203778
+Rafaela Barbosa Ferreira;466.590.515-03;20192387;rafaela.9151@ufj.edu.br;(64) 98581-5128;19/06/2007;75809-894;Direito;Ativo;2020;9,50;Mineiros;62914865281
+Larissa Dias Carvalho;054.235.733-00;20198030;larissa.2548@discente.ufj.edu.br;(64) 98605-2657;09/10/1997;75808-855;Biomedicina;Ativo;2023;9,26;Caiapônia;29622292706
+Lucas Dias Neuhaus;79473834721;20205430;lucas.6036@outlook.com;(64) 98902-8564;22/08/1987;75806-514;Biomedicina;Ativo;2020;8,90;Caiapônia;24075818141
+Beatriz Ferreira Lima;826.137.506-42;20186980;beatriz.6505@outlook.com;(64) 98765-4862;27/04/1992;75801-383;Agronomia;Ativo;2019;9,04;Serranópolis;52204727790
+Carla Silva Lima;28986143437;20195970;carla.792@gmail.com;(64) 98859-8489;26/10/1977;75801-856;Pedagogia;Ativo;2018;7,79;Caiapônia;32460953962
+Matheus Dias Oliveira;518.888.806-86;20241621;matheus.723@ufj.edu.br;(64) 98764-5155;24/09/1975;75805-807;Medicina;Ativo;2019;8,63;Serranópolis;52058527722
+Carla Moreira Almeida;30305486861;20242049;carla.4160@discente.ufj.edu.br;(64) 99542-4131;01/11/1987;75805-882;Ciência da Computação;Formado;2023;5,64;Mineiros;66765277584
+Thiago Oliveira Neuhaus;692.845.115-77;20266628;thiago.4853@hotmail.com;(64) 98913-7981;23/06/1982;75807-359;Pedagogia;Ativo;2023;7,69;Goiânia;40165820297
+Bruno Rodrigues Oliveira;55690927570;20228760;bruno.7283@discente.ufj.edu.br;(64) 99175-3255;01/10/1998;75805-407;Engenharia Florestal;Ativo;2021;9,76;Jataí;27868144739
+João Moreira Lopes;21727155149;20252089;joao.8892@hotmail.com;(64) 99825-5914;24/01/1982;75802-812;Engenharia Florestal;Ativo;2019;9,91;Rio Verde;37058957829
+Carla Oliveira Gomes;786.691.251-37;20238979;carla.7642@outlook.com;(64) 98705-3102;24/09/1999;75809-186;Direito;Ativo;2018;8,99;Caiapônia;24225358414
+Gabriela Rocha Fernandes;49818299221;20202439;gabriela.9924@hotmail.com;(64) 99725-1674;09/04/1976;75801-046;Geografia;Ativo;2021;8,60;Goiânia;90784473647
+Carla Moreira Santos;67735925506;20225268;carla.6542@gmail.com;(64) 99557-7070;06/02/1998;75808-108;Engenharia Florestal;Ativo;2019;5,60;Rio Verde;21046963259
+Gustavo Costa Alves;787.747.016-90;20246249;gustavo.7501@gmail.com;(64) 98440-6781;08/03/1977;75800-288;Pedagogia;Ativo;2025;5,71;Jataí;16245650609
+Samuel Alves Ribeiro;168.784.991-94;20196864;samuel.1594@ufj.edu.br;(64) 98764-6555;09/01/2000;75805-773;Direito;Ativo;2026;6,41;Jataí;00257872982
+Karen Barbosa Costa;94958887946;20219294;karen.7790@discente.ufj.edu.br;(64) 98754-6427;23/03/2005;75801-426;Geografia;Ativo;2018;7,58;Mineiros;99309728962
+Matheus Pereira Santos;130.756.263-92;20233788;matheus.8231@outlook.com;(64) 99885-8726;18/08/2007;75800-722;Direito;Ativo;2026;5,95;Serranópolis;78652785854
+Vinícius Lopes Alves;484.344.375-11;20242888;vinicius.5724@outlook.com;(64) 99912-5480;29/11/1987;75801-587;Biomedicina;Ativo;2024;8,91;Rio Verde;40415747338
+Isabela Fernandes Moreira;19933083341;20186880;isabela.1651@ufj.edu.br;(64) 98676-8739;06/07/1979;75802-005;Biomedicina;Desligado;2020;6,44;Goiânia;73454019380
+Felipe Carvalho Ferreira;067.240.049-93;20259007;felipe.1768@hotmail.com;(64) 98582-8444;08/10/2003;75808-536;Pedagogia;Formado;2020;9,11;Goiânia;43152742054
+Tatiane Dias Alves;66851612216;20242580;tatiane.5311@gmail.com;(64) 98013-5272;16/03/1992;75803-457;Psicologia;Desligado;2022;7,49;Caiapônia;04530174268
+Júlia Gomes Moreira;45933272701;20259395;julia.6131@ufj.edu.br;(64) 99437-9998;14/02/1996;75808-821;Agronomia;Trancado;2019;7,15;Caiapônia;51910883982
+Felipe Costa Soares;397.187.072-47;20247272;felipe.6816@ufj.edu.br;(64) 99154-1945;25/01/2000;75807-688;Psicologia;Trancado;2024;5,53;Jataí;39106518017
+Bruno Gomes Carvalho;26567661844;20197431;bruno.5707@discente.ufj.edu.br;(64) 98365-9802;18/08/1992;75808-130;Agronomia;Formado;2018;9,87;Goiânia;86863375243
+Gustavo Souza Santos;690.331.190-48;20238515;gustavo.9804@discente.ufj.edu.br;(64) 98501-1724;16/01/1993;75807-239;Biomedicina;Ativo;2018;4,84;Mineiros;39599534283
+Nicolas Gomes Lima;92687056804;20221777;nicolas.6831@ufj.edu.br;(64) 98305-5913;20/11/1991;75802-772;Biomedicina;Ativo;2021;5,80;Serranópolis;27086688263
+Isabela Alves Costa;751.830.469-48;20259026;isabela.657@discente.ufj.edu.br;(64) 98385-4555;03/07/1996;75803-890;Engenharia Florestal;Ativo;2018;5,27;Rio Verde;17393638546
+Olívia Fernandes Rocha;458.771.753-35;20228589;olivia.5136@ufj.edu.br;(64) 98093-4625;18/07/1981;75800-267;Biomedicina;Desligado;2024;5,77;Rio Verde;53693785477
+Olívia Ferreira Neuhaus;228.728.080-43;20189742;olivia.804@discente.ufj.edu.br;(64) 98844-3252;17/04/2003;75803-069;Direito;Ativo;2026;6,74;Jataí;99770088600
+Rafaela Neuhaus Lima;408.621.182-39;20211584;rafaela.3154@outlook.com;(64) 99078-5135;25/11/1990;75804-814;Letras;Ativo;2024;6,75;Rio Verde;34101666870
+Larissa Silva Moreira;76591803394;20254289;larissa.7800@hotmail.com;(64) 98095-2218;13/09/2005;75804-920;Biomedicina;Ativo;2018;5,08;Mineiros;03926142939
+Mariana Dias Fernandes;218.501.631-89;20224642;mariana.9925@outlook.com;(64) 99955-7499;22/08/1989;75800-649;Psicologia;Formado;2025;6,94;Mineiros;86629619431
+Carla Lima Rodrigues;265.511.047-11;20227175;carla.4429@discente.ufj.edu.br;(64) 98271-2430;29/05/1983;75806-459;Biomedicina;Ativo;2024;4,62;Jataí;58199560466
+Beatriz Oliveira Neuhaus;398.262.244-13;20215180;beatriz.8089@gmail.com;(64) 98129-3739;01/07/1994;75804-431;Psicologia;Ativo;2019;6,17;Rio Verde;79937124065
+Vinícius Martins Costa;692.459.375-50;20203283;vinicius.6534@hotmail.com;(64) 98596-9044;31/10/2000;75803-333;Letras;Ativo;2024;6,19;Caiapônia;39828073741
+Thiago Carvalho Dias;434.266.179-94;20242814;thiago.9549@ufj.edu.br;(64) 99094-9300;10/01/2006;75806-556;Ciência da Computação;Formado;2023;8,21;Caiapônia;91135290965
+Thiago Carvalho Souza;;20213913;thiago.3647@outlook.com;(64) 99529-9499;12/01/2000;75809-704;Geografia;Ativo;2023;6,35;Serranópolis;98250714611
+Gustavo Rodrigues Ribeiro; 738.757.177-59 ;20221800;gustavo.1110@hotmail.com;(64) 98091-2885;06/01/1976;75805-663;Medicina;Ativo;2020;9,58;Serranópolis;38282586736
+Larissa Ferreira Ferreira;660.937.966-12;20180583;larissa.3529@gmail.com;(64) 98570-2025;24/11/2000;75801-818;Biomedicina;Ativo;2023;5,18;Jataí;47859696915
+Lucas Almeida Barbosa;49912513460;20195328;lucas.3009@hotmail.com;(64) 99420-3316;30/11/1997;75806-428;Geografia;Ativo;2024;6,54;Goiânia;82827422579
+Bruno Ribeiro Silva;368.876.767-53;20244054;bruno.2750@discente.ufj.edu.br;(64) 99157-1505;22/11/1984;75804-033;Psicologia;Ativo;2022;5,01;Goiânia;97881914858
+Beatriz Santos Neuhaus;361.340.745-00;20191401;beatriz.7203@discente.ufj.edu.br;(64) 99588-4882;31/05/1984;75809-705;Engenharia Florestal;Formado;2024;5,00;Rio Verde;33095849825
+Júlia Gomes Gomes;812.604.223-05;20199168;julia.5287@gmail.com;(64) 99559-7434;15/12/1996;75802-591;Psicologia;Ativo;2024;6,71;Serranópolis;16845775901
+Gustavo Almeida Rocha;518.636.374-00;20222318;gustavo.4656@hotmail.com;(64) 99120-3139;24/05/2000;75807-807;Engenharia Florestal;Formado;2018;4,28;Serranópolis;70127706324
+Felipe Lima Oliveira;415.206.436-67;20265915;felipe.1504@discente.ufj.edu.br;(64) 98002-4496;22/05/1996;75801-135;Geografia;Ativo;2025;4,06;Serranópolis;51627136111
+Karen Ribeiro Gomes;22189092787;20226030;karen.3500@gmail.com;(64) 99883-7745;20/08/2002;75807-880;Agronomia;Ativo;2019;4,84;Jataí;96565234138
+Vinícius Barbosa Neuhaus;043.898.364-55;20264694;vinicius.904@gmail.com;(64) 99013-7322;22/01/1980;75803-511;Geografia;Ativo;2018;9,92;Mineiros;26965827109
+Carla Silva Lima;06848666173;20263956;carla.8801@outlook.com;(64) 99261-3501;13/06/1987;75801-317;Medicina;Ativo;2021;9,85;Rio Verde;85691463031
+Nicolas Souza Almeida;042.102.027-03;20225443;nicolas.8578@outlook.com;(64) 99603-5247;28/06/1982;75805-129;Psicologia;Trancado;2019;8,63;Jataí;56481491778
+Lucas Santos Lopes;252.419.138-90;20180336;lucas.731@discente.ufj.edu.br;(64) 98500-1753;29/02/1996;75805-392;Direito;Ativo;2018;7,32;Serranópolis;63536541951
+Rafaela Dias Santos;80617445117;20252494;rafaela.7493@discente.ufj.edu.br;(64) 98755-4287;30/01/1988;75809-803;Psicologia;Trancado;2021;6,78;Caiapônia;73832060385
+Larissa Moreira Silva;064.138.367-33;20187850;larissa.2342@hotmail.com;(64) 98190-1719;20/05/1985;75808-422;Engenharia Florestal;Ativo;2019;7,48;Caiapônia;26199062344
+Karen Martins Moreira;557.431.329-41;20194283;karen.2556@discente.ufj.edu.br;(64) 98336-8365;27/11/1995;75805-416;Medicina;Ativo;2021;6,71;Goiânia;41124903521
+Júlia Pereira Ribeiro;044.206.788-79;20212748;julia.1561@ufj.edu.br;(64) 98208-3290;12/06/1980;75800-063;Agronomia;Ativo;2024;6,23;Serranópolis;19941013721
+Thiago Costa Souza;70296670693;20269550;thiago.7000@gmail.com;(64) 98724-4517;25/05/1983;75804-286;Pedagogia;Formado;2018;7,68;Caiapônia;34768701462
+Nicolas Alves Rocha;838.065.787-02;20225093;nicolas.9277@outlook.com;(64) 98658-7363;17/02/1987;75802-026;Engenharia Florestal;Ativo;2018;9,37;Mineiros;07859321334
+Samuel Neuhaus Santos;396.522.395-00;20227026;samuel.9702@discente.ufj.edu.br;(64) 99440-6761;18/06/2000;75809-145;Geografia;Desligado;2025;7,25;Rio Verde;70103930870
+Karen Barbosa Alves;525.002.921-34;20248982;karen.5988@discente.ufj.edu.br;(64) 98765-7481;15/04/2001;75801-344;Psicologia;Ativo;2020;8,39;Goiânia;75289539264
+Gustavo Moreira Gomes;09690295942;20208953;gustavo.9275@discente.ufj.edu.br;(64) 99918-9129;23/04/1981;75805-763;Medicina;Ativo;2023;5,01;Jataí;57043315410
+Bruno Martins Almeida;267.658.617-34;20255766;bruno.3705@gmail.com;(64) 98924-2207;01/07/1976;75804-020;Engenharia Florestal;Ativo;2019;4,45;Rio Verde;62181599706
+Larissa Ferreira Barbosa;201.533.688-53;20214768;larissa.4622@hotmail.com;(64) 98486-2571;24/03/1977;75806-585;Biomedicina;Formado;2020;4,33;Jataí;61497310324
+Carla Lopes Souza; 677.418.625-45 ;20229996;carla.6062@gmail.com;(64) 98912-1731;23/10/1986;75807-476;Psicologia;Ativo;2022;7,39;Rio Verde;11586938068
+Nicolas Fernandes Dias;793.741.608-46;20254870;nicolas.8477@outlook.com;(64) 99387-3415;24/05/1980;75807-177;Direito;Desligado;2021;4,76;Goiânia;16329451168
+Mariana Fernandes Costa;870.998.616-20;20199613;mariana.2438@outlook.com;(64) 99204-2641;27/09/1979;75809-798;Medicina;Formado;2026;9,28;Goiânia;46799702462
+Vinícius Barbosa Dias;065.307.450-68;20224284;vinicius.4975@hotmail.com;(64) 98574-9054;25/03/2006;75801-995;Agronomia;Ativo;2025;8,64;Mineiros;46913736785
+Bruno Soares Ferreira;86289023330;20187553;bruno.4097@discente.ufj.edu.br;(64) 98934-1828;02/03/1991;75803-280;Engenharia Florestal;Formado;2026;6,38;Jataí;03579727985
+Lucas Ferreira Lima;140.602.933-50;20264853;lucas.3698@gmail.com;(64) 98551-7709;09/01/1998;75800-885;Ciência da Computação;Ativo;2020;7,88;Caiapônia;03494466574
+Gabriela Almeida Gomes;969.108.589-56;20259829;gabriela.4641@hotmail.com;(64) 99401-2771;10/08/1996;75801-344;Psicologia;Ativo;2022;5,57;Serranópolis;43283096520
+Larissa Lopes Gomes;66609935335;20269957;larissa.8769@ufj.edu.br;(64) 99856-6873;03/10/1997;75804-865;Direito;Formado;2026;5,09;Jataí;72482513534
+Nicolas Costa Ribeiro;47170999153;20241894;nicolas.3197@outlook.com;(64) 98245-7253;07/10/1998;75804-423;Ciência da Computação;Formado;2020;4,82;Rio Verde;56972521752
+Karen Rocha Santos;;20215851;karen.3440@gmail.com;(64) 99180-3595;17/12/1996;75801-132;Geografia;Ativo;2024;6,42;Goiânia;60083505830
+Matheus Silva Rocha;354.216.894-76;20201891;matheus.1079@discente.ufj.edu.br;(64) 98610-5764;14/06/1995;75808-610;Biomedicina;Ativo;2020;6,06;Goiânia;53260332309
+Rafaela Ferreira Souza;064.890.901-80;20265664;rafaela.333@discente.ufj.edu.br;(64) 99412-2897;11/09/1993;75807-389;Medicina;Ativo;2025;8,21;Rio Verde;04618499261
+Rafaela Neuhaus Barbosa;11739348397;20226913;rafaela.6723@hotmail.com;(64) 98328-1645;03/08/1999;75807-932;Agronomia;Ativo;2025;5,98;Jataí;01197218114
+Larissa Pereira Almeida;447.012.045-60;20268705;larissa.5133@ufj.edu.br;(64) 99512-2898;06/04/1979;75800-009;Direito;Ativo;2020;5,97;Goiânia;94155216674
+Mariana Moreira Lopes;212.021.697-59;20254572;mariana.7188@gmail.com;(64) 99251-7221;01/02/1991;75809-029;Direito;Ativo;2025;4,68;Goiânia;70145089935
+Rafaela Soares Moreira;163.756.289-62;20187152;rafaela.200@gmail.com;(64) 99035-8688;29/03/1997;75802-076;Pedagogia;Ativo;2023;9,82;Jataí;83866317797
+Carla Lopes Almeida; 701.660.880-80 ;20191913;carla.9909@outlook.com;(64) 99305-5990;20/10/1997;75808-211;Pedagogia;Desligado;2023;8,95;Rio Verde;75899757113
+Ana Costa Ribeiro;488.510.272-34;20233636;ana.1762@hotmail.com;(64) 99251-4209;31/05/1983;75801-952;Letras;Ativo;2021;8,30;Jataí;60917798270
+Rafaela Neuhaus Santos;697.829.221-45;20230778;rafaela.9849@outlook.com;(64) 99807-6273;12/08/1997;75806-428;Geografia;Formado;2021;5,64;Mineiros;47226984858
+Larissa Alves Alves;45228851569;20253699;larissa.7880@outlook.com;(64) 99168-7839;30/03/2005;75808-292;Letras;Formado;2026;4,64;Goiânia;20034244204
+Gabriela Fernandes Santos;719.838.638-58;20217701;gabriela.779@ufj.edu.br;(64) 98793-7825;25/09/2005;75805-989;Biomedicina;Ativo;2022;5,22;Goiânia;35989334721
+Felipe Ferreira Neuhaus;606.484.229-68;20213425;felipe.102@hotmail.com;(64) 98955-3536;16/10/1976;75802-950;Engenharia Florestal;Ativo;2022;6,94;Caiapônia;85158328182
+Nicolas Fernandes Fernandes;533.555.439-85;20249533;nicolas.7790@outlook.com;(64) 99686-1144;23/02/1980;75805-456;Agronomia;Formado;2021;9,75;Serranópolis;56164840858
+Thiago Soares Almeida;435.811.288-96;20180960;thiago.1082@gmail.com;(64) 99372-4492;29/09/2005;75806-855;Medicina;Ativo;2024;7,88;Jataí;20750110248
+Carla Vieira Pereira;667.665.061-48;20250101;carla.106@outlook.com;(64) 98129-1745;10/06/2006;75801-366;Biomedicina;Ativo;2022;7,64;Mineiros;42450882100
+Tatiane Barbosa Martins;143.536.822-37;20204116;tatiane.3627@outlook.com;(64) 99709-5140;19/09/1983;75801-185;Geografia;Formado;2026;6,77;Caiapônia;14141397552
+Matheus Rocha Pereira;91357759479;20256568;matheus.2506@outlook.com;(64) 99160-6971;10/03/1989;75806-172;Ciência da Computação;Ativo;2021;8,27;Serranópolis;64525777547
+Samuel Souza Ferreira;142.834.110-27;20246476;samuel.521@outlook.com;(64) 99185-7637;20/06/2001;75803-928;Ciência da Computação;Ativo;2026;9,36;Caiapônia;72563942788
+Carla Martins Ribeiro;392.827.229-29;20254162;carla.2405@ufj.edu.br;(64) 99923-6878;24/10/1976;75803-779;Pedagogia;Ativo;2022;6,22;Jataí;38567700518
+Larissa Lima Neuhaus;89266591866;20212975;larissa.6175@gmail.com;(64) 99057-7649;30/10/1990;75805-498;Pedagogia;Formado;2018;7,01;Rio Verde;72318432225
+Vinícius Moreira Souza;651.777.392-44;20264837;vinicius.6742@discente.ufj.edu.br;(64) 98499-1706;26/09/1980;75809-606;Direito;Ativo;2026;4,24;Caiapônia;20242869904
+Carla Alves Almeida;772.369.292-71;20261685;carla.8379@hotmail.com;(64) 98343-6614;05/05/1995;75809-604;Medicina;Ativo;2024;4,79;Jataí;38862912799
+Bruno Fernandes Soares;172.980.686-44;20228546;bruno.721@outlook.com;(64) 98878-4759;17/08/1996;75806-358;Geografia;Formado;2019;6,55;Mineiros;73149864300
+Tatiane Soares Souza;635.651.269-57;20213244;tatiane.4291@outlook.com;(64) 98867-6990;13/06/2002;75804-696;Letras;Trancado;2024;7,31;Caiapônia;72588744956
+Gustavo Rodrigues Dias;37213865820;20260481;gustavo.862@gmail.com;(64) 98796-1086;01/02/1979;75802-482;Geografia;Ativo;2019;5,58;Mineiros;77038430988
+Júlia Pereira Barbosa;05302146525;20267773;julia.6484@ufj.edu.br;(64) 99200-4281;23/03/1998;75800-754;Medicina;Formado;2026;5,71;Caiapônia;95543937690
+Isabela Ferreira Carvalho;818.451.848-07;20255352;isabela.4108@ufj.edu.br;(64) 99978-7178;05/04/2000;75807-788;Agronomia;Trancado;2025;8,09;Caiapônia;07141633565
+Rafaela Fernandes Silva;434.165.182-09;20242463;rafaela.5152@hotmail.com;(64) 98447-5408;14/03/1983;75803-510;Agronomia;Ativo;2021;9,24;Rio Verde;33395211179
+Ana Fernandes Santos;595.794.728-82;20216735;ana.6528@gmail.com;(64) 99536-3101;06/06/1977;75808-818;Letras;Ativo;2026;4,20;Mineiros;62718750036
+Tatiane Souza Costa;428.434.795-09;20227962;tatiane.3023@ufj.edu.br;(64) 98868-4449;19/10/1993;75805-373;Letras;Ativo;2020;7,43;Caiapônia;31438663227
+Thiago Silva Ferreira;288.574.489-83;20186253;thiago.6537@discente.ufj.edu.br;(64) 99414-3676;10/09/1977;75803-833;Psicologia;Ativo;2019;6,70;Mineiros;45588450615
+Matheus Barbosa Alves;824.558.771-08;20229947;matheus.4704@ufj.edu.br;(64) 99293-3373;08/07/1982;75805-431;Geografia;Ativo;2019;4,47;Mineiros;35544964759
+Rafaela Almeida Carvalho;02341326129;20192524;rafaela.1055@ufj.edu.br;(64) 99123-1881;07/03/1976;75806-536;Medicina;Ativo;2020;4,51;Goiânia;43347228200
+Matheus Ribeiro Costa;784.872.829-38;20258326;matheus.7490@outlook.com;(64) 98890-9576;13/09/2003;75808-317;Engenharia Florestal;Ativo;2021;8,83;Goiânia;45642400825
+João Lopes Fernandes;;20244478;joao.7826@hotmail.com;(64) 98018-8052;21/02/1988;75809-236;Ciência da Computação;Ativo;2021;6,47;Caiapônia;66326634163
+Rafaela Barbosa Moreira;484.631.224-00;20194464;rafaela.7470@outlook.com;(64) 98927-5458;03/06/2006;75809-503;Agronomia;Ativo;2020;4,30;Caiapônia;02144270312
+Ana Lopes Alves;475.705.120-49;20214931;ana.6439@discente.ufj.edu.br;(64) 99112-8702;23/02/1983;75803-917;Psicologia;Formado;2018;4,73;Serranópolis;36730371837
+Mariana Dias Gomes;208.814.743-80;20227241;mariana.863@gmail.com;(64) 99993-2850;02/08/1985;75806-332;Ciência da Computação;Ativo;2022;7,51;Goiânia;30097925132
+Pedro Oliveira Dias;005.281.273-14;20221515;pedro.9158@hotmail.com;(64) 99649-8187;21/11/2007;75803-021;Letras;Ativo;2020;5,50;Jataí;77848739285
+Karen Neuhaus Almeida;98218274464;20250989;karen.6024@ufj.edu.br;(64) 98001-9289;02/01/1992;75802-904;Ciência da Computação;Ativo;2023;8,66;Rio Verde;51863878294
+Karen Carvalho Rocha; 181.022.031-96 ;20243618;karen.3149@discente.ufj.edu.br;(64) 98065-7366;06/07/2004;75807-538;Geografia;Trancado;2022;4,29;Rio Verde;91037170586
+Lucas Moreira Santos;480.141.381-12;20193267;lucas.3794@outlook.com;(64) 98789-4104;31/08/1983;75808-672;Agronomia;Ativo;2020;7,35;Caiapônia;61957612286
+Rafaela Costa Dias;97558556619;20222395;rafaela.9978@gmail.com;(64) 99153-9939;05/08/1984;75806-784;Biomedicina;Formado;2022;6,16;Goiânia;76004908240
+João Pereira Alves;048.889.921-42;20184946;joao.7552@hotmail.com;(64) 98319-3267;20/11/1986;75805-910;Geografia;Ativo;2022;8,87;Jataí;96931572791
+Vinícius Rocha Gomes;96105566123;20209716;vinicius.9878@discente.ufj.edu.br;(64) 99298-7266;05/06/1977;75804-536;Ciência da Computação;Ativo;2020;5,96;Serranópolis;32067998136
+João Martins Rodrigues;17908641601;20245774;joao.7128@gmail.com;(64) 99560-3209;28/07/1996;75808-202;Pedagogia;Ativo;2021;7,37;Serranópolis;83314659116
+Nicolas Ribeiro Ribeiro;59042597941;20199112;nicolas.7226@discente.ufj.edu.br;(64) 99892-4825;16/12/1983;75805-159;Medicina;Ativo;2018;5,46;Caiapônia;24051477053
+Gustavo Fernandes Alves;84879206911;20266969;gustavo.8641@discente.ufj.edu.br;(64) 98523-3790;11/09/1977;75804-205;Geografia;Ativo;2025;7,93;Jataí;16451046368
+Júlia Souza Costa;981.238.780-36;20185210;julia.4063@outlook.com;(64) 98624-6465;23/12/1996;75806-762;Direito;Ativo;2023;6,13;Mineiros;38404608432
+Karen Martins Dias;68936392603;20220944;karen.9928@hotmail.com;(64) 98919-9883;28/11/1980;75803-668;Direito;Ativo;2021;9,18;Mineiros;82629251881
+Felipe Costa Rodrigues;566.474.231-33;20197241;felipe.3036@discente.ufj.edu.br;(64) 99561-5372;02/03/2002;75809-627;Agronomia;Ativo;2021;8,12;Mineiros;17289752677
+Eduarda Ferreira Alves;60463331214;20237577;eduarda.8037@hotmail.com;(64) 99775-8496;26/01/1986;75806-414;Ciência da Computação;Ativo;2024;8,32;Goiânia;99988081770
+Henrique Soares Fernandes;086.803.476-20;20219918;henrique.4694@ufj.edu.br;(64) 98340-7921;16/03/1988;75809-941;Ciência da Computação;Ativo;2020;6,78;Serranópolis;71812982665
+Olívia Silva Ferreira;371.452.111-90;20238903;olivia.5956@discente.ufj.edu.br;(64) 99072-7292;10/08/2007;75808-626;Direito;Ativo;2024;4,26;Rio Verde;59222206447
+João Rocha Ferreira;23094077714;20251237;joao.104@outlook.com;(64) 99807-9084;02/09/1985;75803-602;Pedagogia;Ativo;2025;4,48;Caiapônia;03849830220
+Larissa Ribeiro Santos;09945101609;20203363;larissa.2653@hotmail.com;(64) 99251-3906;05/06/1995;75809-368;Ciência da Computação;Ativo;2022;5,94;Goiânia;16814721458
+Nicolas Soares Alves;901.981.794-99;20235974;nicolas.9985@hotmail.com;(64) 98531-9608;19/10/2000;75809-362;Direito;Ativo;2025;7,12;Serranópolis;77293430107
+Larissa Souza Neuhaus;966.055.830-94;20263967;larissa.3306@hotmail.com;(64) 98521-2111;21/10/1988;75804-518;Biomedicina;Ativo;2018;4,68;Mineiros;56990235577
+Thiago Santos Rocha;27857608408;20254048;thiago.5179@outlook.com;(64) 99097-1306;05/05/1984;75809-701;Engenharia Florestal;Formado;2023;4,40;Rio Verde;40568299629
+Daniel Gomes Moreira;046.173.574-16;20208329;daniel.8613@hotmail.com;(64) 98358-2838;15/10/1991;75800-796;Agronomia;Formado;2025;7,04;Goiânia;82357845218
+Matheus Rodrigues Alves;768.104.091-90;20223684;matheus.7659@discente.ufj.edu.br;(64) 98211-9529;23/07/2004;75804-023;Geografia;Trancado;2021;5,93;Rio Verde;44857142241
+Ana Barbosa Fernandes;385.854.249-07;20212089;ana.2816@discente.ufj.edu.br;(64) 98637-6549;01/04/1999;75807-051;Direito;Ativo;2018;4,64;Jataí;16629979545
+Gabriela Moreira Dias;179.217.174-97;20269715;gabriela.7635@ufj.edu.br;(64) 98474-4666;12/06/1981;75809-264;Engenharia Florestal;Ativo;2023;8,73;Mineiros;77017157724
+Beatriz Ribeiro Barbosa;816.158.148-76;20240420;beatriz.6576@outlook.com;(64) 98846-4908;07/11/2002;75803-561;Direito;Desligado;2024;4,40;Rio Verde;96695832197
+Daniel Vieira Barbosa;817.246.191-79;20269850;daniel.9781@ufj.edu.br;(64) 98670-9098;07/12/2003;75800-092;Agronomia;Formado;2018;8,54;Serranópolis;27846997335
+João Vieira Dias; 651.909.862-09 ;20218559;joao.1032@hotmail.com;(64) 99845-9992;20/05/1977;75800-720;Biomedicina;Formado;2023;4,66;Mineiros;03696566668
+Gabriela Dias Ferreira;386.562.422-70;20181520;gabriela.1185@discente.ufj.edu.br;(64) 98294-8974;06/07/2004;75806-998;Direito;Ativo;2024;9,16;Serranópolis;96927868765
+Henrique Ferreira Carvalho;973.846.895-70;20184385;henrique.630@outlook.com;(64) 98989-7038;29/01/1980;75809-493;Medicina;Ativo;2026;9,90;Mineiros;78189137189
+João Barbosa Santos;807.787.956-08;20226257;joao.4837@hotmail.com;(64) 98343-1578;06/03/2006;75809-767;Psicologia;Trancado;2022;4,37;Goiânia;92904904712
+Rafaela Oliveira Lima;94440192920;20199809;rafaela.7327@hotmail.com;(64) 99654-3873;20/09/1986;75803-496;Direito;Formado;2018;6,06;Jataí;29276637239
+Gustavo Ribeiro Santos;102.767.478-01;20210626;gustavo.6232@ufj.edu.br;(64) 98971-5302;06/07/1981;75808-891;Letras;Ativo;2025;6,29;Mineiros;80185694544
+Thiago Souza Lima;673.938.525-43;20251776;thiago.183@discente.ufj.edu.br;(64) 99703-2113;15/07/1975;75806-100;Biomedicina;Ativo;2025;6,11;Serranópolis;44300910939
+Larissa Souza Moreira;192.692.124-08;20218609;larissa.7660@discente.ufj.edu.br;(64) 99308-8429;26/05/1987;75806-708;Engenharia Florestal;Ativo;2019;5,66;Jataí;66504427173
+Vinícius Martins Ferreira;128.639.174-12;20193538;vinicius.581@discente.ufj.edu.br;(64) 98144-5105;01/01/1995;75800-918;Pedagogia;Ativo;2018;9,60;Serranópolis;64256908776
+Mariana Neuhaus Oliveira;067.198.554-09;20232509;mariana.914@discente.ufj.edu.br;(64) 98748-9759;03/04/1990;75801-861;Pedagogia;Trancado;2022;7,89;Rio Verde;80634615717
+Gustavo Alves Rodrigues;09376184700;20249984;gustavo.7371@discente.ufj.edu.br;(64) 98075-6558;07/07/1977;75805-806;Ciência da Computação;Ativo;2021;8,84;Serranópolis;87829310270
+Pedro Barbosa Santos;20204179289;20257469;pedro.1057@discente.ufj.edu.br;(64) 98233-9145;09/09/2001;75809-225;Medicina;Formado;2024;6,02;Serranópolis;65198253092
+Karen Oliveira Souza;62582739049;20197481;karen.1647@outlook.com;(64) 98770-3584;14/09/1975;75807-082;Ciência da Computação;Ativo;2019;8,24;Caiapônia;46723248763
+Felipe Barbosa Moreira;27914560820;20210885;felipe.3154@discente.ufj.edu.br;(64) 99085-2567;06/10/2002;75805-883;Biomedicina;Ativo;2025;8,62;Serranópolis;34031277220
+Bruno Rocha Ribeiro;64597010831;20203053;bruno.2599@discente.ufj.edu.br;(64) 98993-9436;16/03/1980;75801-916;Agronomia;Trancado;2023;6,51;Serranópolis;53153136363
+Carla Lopes Vieira;623.972.652-49;20239996;carla.3191@hotmail.com;(64) 99997-5418;27/01/1984;75805-130;Ciência da Computação;Ativo;2018;5,68;Jataí;77625349292
+Tatiane Fernandes Pereira;87397740669;20212329;tatiane.4070@hotmail.com;(64) 98889-4643;18/07/2001;75802-935;Geografia;Formado;2024;9,88;Jataí;78068671773
+Carla Fernandes Silva;632.543.107-30;20267691;carla.5004@gmail.com;(64) 99440-8524;02/08/2000;75809-024;Pedagogia;Ativo;2020;9,25;Goiânia;25701658046
+Beatriz Lima Moreira;893.195.085-34;20186758;beatriz.1828@ufj.edu.br;(64) 98748-8624;09/10/2002;75800-374;Engenharia Florestal;Ativo;2026;8,23;Caiapônia;32538179335
+Lucas Lima Soares;401.557.788-46;20196083;lucas.7713@outlook.com;(64) 99389-9730;10/02/1988;75807-635;Engenharia Florestal;Formado;2019;5,13;Goiânia;11624112412
+Pedro Rodrigues Alves;046.827.567-37;20264500;pedro.361@hotmail.com;(64) 98387-2031;28/12/1975;75803-854;Biomedicina;Ativo;2024;7,47;Serranópolis;57988774924
+Felipe Lima Pereira;402.547.292-90;20250165;felipe.4683@gmail.com;(64) 99993-3873;06/10/2006;75802-165;Agronomia;Ativo;2023;7,45;Goiânia;45238055257
+Samuel Ferreira Fernandes; 067.275.208-52 ;20246507;samuel.5437@hotmail.com;(64) 98970-5748;25/09/2000;75802-818;Geografia;Trancado;2025;6,03;Jataí;70281406937
+Lucas Oliveira Costa;39834301804;20238387;lucas.1441@outlook.com;(64) 98807-4185;31/12/1996;75805-617;Geografia;Ativo;2018;9,45;Mineiros;62656504554
+Olívia Fernandes Oliveira;76742662905;20258372;olivia.1420@gmail.com;(64) 98425-5968;16/04/1996;75808-343;Medicina;Desligado;2024;4,53;Goiânia;46287923264
+Samuel Lopes Santos;494.787.300-02;20200188;samuel.4313@hotmail.com;(64) 99957-8742;27/07/1980;75804-427;Direito;Ativo;2021;4,17;Mineiros;71959796471
+Lucas Soares Neuhaus;429.025.725-90;20201405;lucas.876@hotmail.com;(64) 98739-7873;17/07/2003;75805-049;Psicologia;Ativo;2019;7,08;Serranópolis;21928554451
+Samuel Vieira Ribeiro;028.457.652-23;20193424;samuel.3579@gmail.com;(64) 99030-4622;15/06/1983;75808-628;Biomedicina;Formado;2026;8,21;Jataí;67112075452
+Olívia Barbosa Soares;524.013.223-29;20220295;olivia.2063@gmail.com;(64) 98266-2287;21/01/1994;75801-079;Ciência da Computação;Trancado;2024;4,26;Jataí;08907140140
+Beatriz Souza Souza;393.250.124-13;20255989;beatriz.5708@hotmail.com;(64) 98328-9202;06/09/2007;75809-247;Biomedicina;Ativo;2019;8,92;Jataí;83342801387
+Lucas Moreira Vieira;12566383669;20194790;lucas.5159@discente.ufj.edu.br;(64) 98954-2807;25/04/1998;75802-507;Engenharia Florestal;Trancado;2026;8,33;Jataí;57164794738
+Nicolas Gomes Carvalho;17520716708;20248506;nicolas.1402@discente.ufj.edu.br;(64) 98293-7468;20/12/1992;75809-104;Direito;Ativo;2021;6,03;Caiapônia;61367499465
+Pedro Dias Barbosa;784.271.147-02;20245178;pedro.3791@gmail.com;(64) 98060-2631;15/05/1977;75801-510;Ciência da Computação;Desligado;2024;7,63;Mineiros;24991187734
+Matheus Lopes Lopes;858.800.616-20;20238997;matheus.5163@ufj.edu.br;(64) 98906-8531;12/08/1976;75800-181;Biomedicina;Ativo;2022;9,31;Rio Verde;76246719788
+Tatiane Lopes Lopes;280.647.969-03;20268668;tatiane.5789@hotmail.com;(64) 98656-2006;06/04/1976;75809-046;Direito;Formado;2023;8,86;Caiapônia;05616556503
+Henrique Pereira Rocha; 114.152.085-06 ;20184899;henrique.7561@ufj.edu.br;(64) 99163-9433;22/11/1993;75804-020;Pedagogia;Ativo;2023;6,27;Goiânia;59171357852
+Vinícius Gomes Ribeiro;371.834.404-19;20255172;vinicius.6596@gmail.com;(64) 99279-2506;12/03/2007;75809-097;Geografia;Ativo;2019;7,40;Caiapônia;76351484685
+Gabriela Carvalho Martins;87820829796;20207912;gabriela.7666@hotmail.com;(64) 99919-9728;24/07/2002;75806-957;Geografia;Trancado;2018;7,13;Mineiros;72324665136
+Isabela Gomes Rocha;93631230303;20220703;isabela.7614@ufj.edu.br;(64) 99146-8145;06/12/1993;75800-206;Direito;Ativo;2018;5,55;Mineiros;82070015941
+Nicolas Ribeiro Dias;162.319.818-60;20267060;nicolas.9519@outlook.com;(64) 98515-9133;18/01/1979;75803-614;Medicina;Trancado;2023;5,98;Caiapônia;63632123476
+Isabela Vieira Santos;515.867.342-02;20227578;isabela.7796@hotmail.com;(64) 99682-6049;12/12/1975;75809-035;Ciência da Computação;Ativo;2021;5,52;Goiânia;45183760644
+Carla Pereira Gomes;27560417779;20234127;carla.5461@ufj.edu.br;(64) 99795-2644;12/03/1982;75804-518;Medicina;Ativo;2026;8,43;Goiânia;00272063459
+Carla Souza Ferreira;29657724210;20257728;carla.5377@hotmail.com;(64) 98406-2382;05/08/1993;75805-186;Letras;Formado;2021;4,12;Jataí;89317342069
+Nicolas Barbosa Lima;52910867773;20195533;nicolas.3687@gmail.com;(64) 98390-5361;01/12/1987;75807-391;Direito;Ativo;2021;7,60;Mineiros;36262044397
+Henrique Ribeiro Vieira;710.725.636-06;20235481;henrique.9794@hotmail.com;(64) 98149-2561;26/12/1999;75800-053;Engenharia Florestal;Desligado;2025;9,45;Caiapônia;90048964652
+Samuel Santos Vieira;28757215855;20236744;samuel.2333@hotmail.com;(64) 98239-6132;24/12/1976;75802-511;Psicologia;Trancado;2024;5,70;Mineiros;94856257287
+Bruno Alves Rodrigues;20742761762;20185346;bruno.7243@hotmail.com;(64) 99452-8949;14/07/1995;75807-115;Direito;Ativo;2019;5,22;Mineiros;22849939089
+Felipe Carvalho Oliveira;71504165942;20193902;felipe.5310@gmail.com;(64) 98059-2328;24/08/1995;75807-464;Psicologia;Ativo;2018;5,98;Jataí;97592304501
+Samuel Barbosa Martins;42361032651;20232742;samuel.4678@gmail.com;(64) 98246-5891;07/01/1997;75806-753;Psicologia;Formado;2020;6,15;Jataí;58377674996
+Carla Carvalho Ribeiro;661.085.732-60;20244922;carla.8648@outlook.com;(64) 98171-5762;02/01/1996;75806-081;Pedagogia;Ativo;2020;8,11;Mineiros;38649081081
+Rafaela Carvalho Carvalho;94549180102;20266714;rafaela.7593@gmail.com;(64) 99610-3985;17/08/1992;75800-085;Letras;Formado;2022;5,88;Serranópolis;77945232194
+Matheus Souza Carvalho;061.027.769-33;20243795;matheus.4971@outlook.com;(64) 99665-6910;24/12/2005;75806-823;Psicologia;Ativo;2020;4,08;Jataí;03037236831
+João Almeida Rodrigues;012.277.707-74;20256706;joao.3985@gmail.com;(64) 98603-7418;14/04/1977;75805-008;Medicina;Ativo;2024;9,88;Goiânia;99840767899
+Matheus Lopes Pereira;806.958.146-80;20242041;matheus.1925@ufj.edu.br;(64) 99275-6681;10/02/1995;75806-021;Direito;Ativo;2021;6,82;Goiânia;38395972466
+Matheus Rocha Neuhaus;729.341.722-52;20206146;matheus.2571@outlook.com;(64) 99007-2653;29/08/1993;75807-310;Agronomia;Ativo;2018;10,00;Mineiros;45228015619
+Henrique Souza Fernandes;45508428909;20267750;henrique.1716@discente.ufj.edu.br;(64) 99897-8173;04/07/1995;75801-998;Medicina;Formado;2019;8,94;Jataí;81213524787
+Gustavo Souza Rodrigues;521.376.037-64;20224737;gustavo.4708@outlook.com;(64) 98350-2396;07/12/1986;75805-732;Letras;Ativo;2021;4,91;Caiapônia;63266678507
+Eduarda Silva Moreira;115.562.606-01;20184861;eduarda.2483@outlook.com;(64) 98118-9516;07/04/1988;75806-411;Biomedicina;Formado;2023;9,46;Jataí;48926738997
+Júlia Ribeiro Rocha;341.085.628-52;20250882;julia.4661@gmail.com;(64) 98190-9383;02/10/1999;75804-533;Engenharia Florestal;Trancado;2020;4,14;Caiapônia;94346810548
+Lucas Souza Santos;174.907.539-37;20254133;lucas.8747@outlook.com;(64) 98478-6739;03/06/1988;75804-682;Geografia;Ativo;2024;7,12;Rio Verde;15893571266
+Carla Oliveira Santos;273.715.869-99;20253265;carla.8512@ufj.edu.br;(64) 99785-5320;18/03/2001;75807-651;Letras;Desligado;2025;8,39;Goiânia;22827728813
+Olívia Lopes Santos;851.961.159-19;20217957;olivia.669@outlook.com;(64) 98313-2929;31/08/1991;75804-383;Psicologia;Ativo;2018;8,75;Rio Verde;96044327018
+Lucas Oliveira Santos;949.756.792-80;20198156;lucas.8280@ufj.edu.br;(64) 99559-8371;05/12/2004;75807-152;Engenharia Florestal;Ativo;2024;6,32;Goiânia;58074120948
+Larissa Souza Rocha;398.909.837-37;20245881;larissa.315@discente.ufj.edu.br;(64) 99348-9713;23/01/1983;75800-281;Agronomia;Ativo;2025;4,51;Caiapônia;95690705626
+Ana Soares Costa;111.824.224-62;20191747;ana.2536@hotmail.com;(64) 99950-7672;10/06/2005;75802-060;Geografia;Desligado;2020;4,16;Jataí;46152654610
+Gabriela Pereira Barbosa;788.614.057-54;20252498;gabriela.6679@discente.ufj.edu.br;(64) 98991-1473;12/04/1993;75803-935;Ciência da Computação;Ativo;2019;5,48;Caiapônia;24967183258
+Felipe Pereira Fernandes;870.079.420-16;20187887;felipe.7910@hotmail.com;(64) 99224-5110;03/07/2005;75806-359;Agronomia;Ativo;2026;5,69;Rio Verde;89141612846
+Gabriela Barbosa Soares;554.743.553-86;20240266;gabriela.9832@hotmail.com;(64) 98032-3190;31/12/2003;75800-623;Pedagogia;Ativo;2018;8,04;Goiânia;87681180715
+Mariana Barbosa Ribeiro;017.537.030-34;20216848;mariana.5872@gmail.com;(64) 98184-5967;14/03/2007;75803-239;Pedagogia;Desligado;2018;5,68;Serranópolis;93036149872
+Samuel Alves Dias;992.192.124-04;20254698;samuel.3744@outlook.com;(64) 99492-5494;10/08/1983;75800-993;Biomedicina;Ativo;2026;9,30;Jataí;60566418775
+Rafaela Santos Neuhaus;46875063565;20190722;rafaela.9378@discente.ufj.edu.br;(64) 99510-4696;06/12/2005;75806-980;Medicina;Formado;2021;4,99;Mineiros;11076095431
+Pedro Pereira Costa;583.199.717-05;20255882;pedro.2055@discente.ufj.edu.br;(64) 99995-1994;30/06/1976;75806-320;Medicina;Formado;2018;9,51;Goiânia;04961108046
+Mariana Souza Barbosa;399.076.769-00;20261163;mariana.1669@hotmail.com;(64) 99333-1425;15/05/1995;75808-336;Geografia;Ativo;2019;4,07;Serranópolis;19392845679
+Olívia Ferreira Pereira;00249685442;20256502;olivia.8876@gmail.com;(64) 98301-8692;05/11/1988;75809-351;Psicologia;Ativo;2018;7,11;Serranópolis;20388065333
+Thiago Oliveira Costa;77959959420;20234879;thiago.5394@gmail.com;(64) 98214-8443;22/11/1976;75807-224;Ciência da Computação;Ativo;2021;6,80;Rio Verde;37563620501
+Lucas Silva Fernandes;47395003373;20217237;lucas.2863@gmail.com;(64) 99813-5292;31/03/2007;75802-347;Biomedicina;Ativo;2021;4,13;Mineiros;10261534735
+Thiago Ribeiro Dias;89611223390;20249803;thiago.6206@hotmail.com;(64) 98651-8037;15/07/2003;75803-943;Ciência da Computação;Trancado;2021;9,13;Mineiros;25304289731
+Thiago Lopes Dias;286.857.872-11;20222182;thiago.6135@outlook.com;(64) 99422-8918;07/02/2007;75807-485;Psicologia;Ativo;2018;5,24;Rio Verde;73634669254
+Samuel Oliveira Rodrigues;478.539.078-69;20261412;samuel.5521@ufj.edu.br;(64) 98923-8660;27/05/1994;75806-376;Pedagogia;Ativo;2024;4,15;Goiânia;34151488814
+Henrique Souza Souza;08353544407;20204987;henrique.9906@gmail.com;(64) 99751-9898;18/09/1986;75800-788;Psicologia;Ativo;2023;8,70;Goiânia;69078263337
+Henrique Soares Vieira;775.153.663-20;20237498;henrique.7382@outlook.com;(64) 98061-7139;26/03/1981;75809-894;Direito;Ativo;2018;7,00;Serranópolis;55366684590
+Tatiane Santos Rodrigues;59999663613;20188350;tatiane.8767@ufj.edu.br;(64) 98385-8778;15/11/1979;75805-583;Pedagogia;Ativo;2022;4,56;Jataí;82097023164
+Gabriela Pereira Gomes;170.580.256-73;20231262;gabriela.2582@discente.ufj.edu.br;(64) 98264-9789;08/10/1993;75807-760;Medicina;Ativo;2021;4,78;Rio Verde;46729949387
+Isabela Alves Silva;716.938.597-00;20240319;isabela.7590@outlook.com;(64) 98080-2492;01/12/1987;75807-355;Psicologia;Ativo;2020;6,49;Rio Verde;96762916032
+Isabela Rocha Fernandes;13768151174;20246112;isabela.5351@ufj.edu.br;(64) 98923-3700;04/05/1986;75803-518;Ciência da Computação;Ativo;2019;7,83;Serranópolis;76563600412
+Karen Dias Neuhaus;711.837.274-96;20201150;karen.2804@discente.ufj.edu.br;(64) 99243-2646;13/12/1982;75804-127;Biomedicina;Trancado;2020;4,47;Jataí;42752308370
+Larissa Soares Rocha;164.709.006-74;20206442;larissa.4101@hotmail.com;(64) 99861-4908;21/12/1983;75801-016;Letras;Ativo;2018;6,02;Rio Verde;13122068155
+Samuel Rocha Alves;866.133.155-24;20202756;samuel.255@ufj.edu.br;(64) 99339-6181;16/07/1975;75806-217;Pedagogia;Ativo;2022;7,90;Mineiros;01364971892
+Isabela Souza Barbosa; 625.257.150-47 ;20259761;isabela.9595@ufj.edu.br;(64) 98783-9372;26/09/2003;75803-515;Geografia;Trancado;2018;5,40;Caiapônia;14363910257
+João Alves Rodrigues;039.752.450-18;20248271;joao.6807@hotmail.com;(64) 99537-1388;10/04/1985;75805-350;Agronomia;Ativo;2018;9,44;Serranópolis;33968527017
+Carla Alves Santos;232.129.833-29;20246509;carla.1290@ufj.edu.br;(64) 99484-8652;21/12/1988;75802-738;Agronomia;Ativo;2020;7,64;Mineiros;49734715662
+Pedro Almeida Carvalho;627.066.149-86;20250411;pedro.2513@outlook.com;(64) 99488-3878;17/07/1986;75806-474;Psicologia;Ativo;2024;7,37;Goiânia;15273230085
+Pedro Martins Carvalho;567.491.601-23;20230439;pedro.9276@gmail.com;(64) 98397-8148;14/06/1986;75805-521;Pedagogia;Ativo;2023;8,18;Serranópolis;66337050249
+Olívia Dias Rodrigues;99201166966;20190531;olivia.8505@gmail.com;(64) 99794-7929;09/06/1982;75806-258;Psicologia;Ativo;2026;7,95;Goiânia;94611952436
+Júlia Gomes Silva;701.168.646-05;20202365;julia.2900@hotmail.com;(64) 98381-3200;19/11/1983;75807-186;Biomedicina;Desligado;2025;7,40;Rio Verde;23023467912
+Carla Gomes Oliveira;415.093.771-07;20181246;carla.1010@hotmail.com;(64) 99539-1118;04/11/2004;75809-808;Ciência da Computação;Ativo;2026;8,75;Goiânia;98477596555
+Karen Pereira Ribeiro;690.551.076-97;20198201;karen.430@outlook.com;(64) 98251-9693;15/07/1987;75803-377;Pedagogia;Ativo;2025;7,09;Serranópolis;30505057397
+Mariana Neuhaus Barbosa;567.164.932-39;20248164;mariana.9379@outlook.com;(64) 98065-3094;03/05/1997;75801-308;Biomedicina;Desligado;2025;5,01;Goiânia;17833321160
+Felipe Costa Martins;347.128.715-98;20209334;felipe.9446@outlook.com;(64) 98132-6623;29/11/1991;75806-669;Biomedicina;Desligado;2024;8,85;Rio Verde;41411159319
+Lucas Rodrigues Costa;904.098.366-64;20221896;lucas.5990@gmail.com;(64) 99064-4639;13/10/1979;75806-009;Biomedicina;Formado;2023;4,87;Mineiros;37729420954
+Rafaela Moreira Souza;97374605293;20207605;rafaela.3697@discente.ufj.edu.br;(64) 99890-3933;13/11/1996;75806-306;Direito;Desligado;2026;6,35;Goiânia;75661844386
+Daniel Rodrigues Costa;904.729.277-44;20218152;daniel.2382@gmail.com;(64) 98446-4205;26/12/2007;75800-370;Geografia;Ativo;2020;6,26;Goiânia;20157201859
+Nicolas Rodrigues Rocha;301.367.492-08;20265563;nicolas.6160@discente.ufj.edu.br;(64) 99592-8596;03/03/2004;75806-281;Pedagogia;Ativo;2019;4,70;Jataí;78309997419
+Felipe Martins Lopes;649.215.182-89;20233127;felipe.333@ufj.edu.br;(64) 99138-9788;11/10/1998;75807-065;Biomedicina;Formado;2026;8,28;Serranópolis;13129208751
+Bruno Rodrigues Vieira;21840118431;20227652;bruno.8929@gmail.com;(64) 98866-1001;20/02/1986;75804-047;Biomedicina;Formado;2022;7,95;Goiânia;29758598831
+Matheus Santos Pereira;24329839555;20216358;matheus.2115@outlook.com;(64) 98864-2218;31/08/1999;75804-266;Letras;Ativo;2020;6,40;Jataí;46283143598
+Vinícius Ferreira Carvalho;566.093.141-36;20249660;vinicius.1812@outlook.com;(64) 98833-2080;10/10/1989;75801-371;Engenharia Florestal;Trancado;2020;9,21;Rio Verde;40163611284
+Tatiane Lopes Souza;948.491.025-49;20231060;tatiane.2970@hotmail.com;(64) 99650-9711;30/09/1999;75809-903;Letras;Ativo;2020;5,55;Serranópolis;82226940539
+Nicolas Moreira Almeida;57844683406;20263313;nicolas.1434@hotmail.com;(64) 98832-6123;16/01/1979;75801-078;Agronomia;Desligado;2020;7,45;Jataí;48706827788
+Júlia Souza Martins;;20204927;julia.129@ufj.edu.br;(64) 99438-9754;24/06/1990;75803-756;Biomedicina;Ativo;2018;7,64;Rio Verde;83215285067
+Mariana Ferreira Ribeiro;538.144.744-22;20207926;mariana.46@outlook.com;(64) 98806-4562;03/09/1988;75808-845;Ciência da Computação;Desligado;2025;4,34;Jataí;97545105265
+Ana Souza Carvalho;188.261.702-90;20266066;ana.4108@gmail.com;(64) 98963-7477;16/10/1991;75804-373;Letras;Formado;2026;8,87;Jataí;77225605313
+João Santos Rodrigues;502.374.167-27;20252105;joao.8129@gmail.com;(64) 98665-7551;06/07/1997;75806-134;Medicina;Desligado;2018;4,76;Mineiros;80305690674
+João Lopes Oliveira;392.823.414-53;20212421;joao.7041@gmail.com;(64) 98970-2688;14/06/2006;75808-625;Direito;Ativo;2020;5,38;Rio Verde;60432609310
+Mariana Carvalho Soares; 335.670.860-06 ;20219883;mariana.1813@hotmail.com;(64) 98744-5596;30/09/1990;75806-252;Engenharia Florestal;Formado;2020;4,25;Jataí;53474916247
+Lucas Costa Gomes;08255598987;20228705;lucas.3913@hotmail.com;(64) 98430-7292;30/11/1978;75801-133;Geografia;Ativo;2021;5,16;Goiânia;11895473820
+Eduarda Alves Carvalho;485.571.617-00;20234919;eduarda.8591@outlook.com;(64) 99619-1358;28/06/1982;75809-280;Direito;Ativo;2018;8,77;Serranópolis;36788127868
+Beatriz Martins Martins;320.293.908-44;20239695;beatriz.8264@outlook.com;(64) 98530-5971;18/11/1984;75804-725;Psicologia;Ativo;2020;5,34;Caiapônia;34024240338
+Daniel Silva Rocha;955.184.269-33;20218652;daniel.5328@discente.ufj.edu.br;(64) 99281-1170;12/12/1990;75803-748;Psicologia;Ativo;2018;7,22;Caiapônia;16498373543
+Tatiane Rocha Martins;36527172796;20204251;tatiane.2895@gmail.com;(64) 99166-9036;21/09/2007;75802-663;Psicologia;Ativo;2020;9,31;Goiânia;93121637618
+Eduarda Neuhaus Silva;660.100.231-30;20215082;eduarda.2346@outlook.com;(64) 98027-1153;09/10/1979;75808-753;Engenharia Florestal;Formado;2019;5,21;Goiânia;97245723084
+Larissa Fernandes Souza;;20185836;larissa.1694@outlook.com;(64) 98607-2680;12/12/1997;75806-145;Ciência da Computação;Formado;2018;5,36;Goiânia;25436172131
+João Ribeiro Oliveira;151.092.268-73;20223888;joao.9834@gmail.com;(64) 99391-7967;27/09/1981;75804-639;Psicologia;Ativo;2019;5,63;Goiânia;54102252677
+Carla Souza Vieira;421.522.655-48;20244776;carla.6954@ufj.edu.br;(64) 99420-7782;28/12/2001;75805-141;Agronomia;Ativo;2026;6,98;Caiapônia;78836196893
+Júlia Oliveira Pereira;305.872.105-67;20227298;julia.2293@hotmail.com;(64) 98942-3361;27/09/1999;75806-248;Agronomia;Formado;2018;8,48;Jataí;26065019179
+Felipe Silva Rodrigues;131.096.227-85;20198364;felipe.8651@hotmail.com;(64) 98962-7742;31/05/2007;75805-454;Ciência da Computação;Ativo;2020;4,36;Serranópolis;09282066784
+Tatiane Soares Gomes;624.186.236-70;20261139;tatiane.927@gmail.com;(64) 98803-4009;02/02/2000;75809-861;Medicina;Formado;2025;6,86;Serranópolis;66205634111
+Lucas Barbosa Costa;;20216989;lucas.2676@outlook.com;(64) 98218-2070;03/07/1984;75809-011;Psicologia;Ativo;2021;7,83;Jataí;34199097005
+Carla Gomes Silva;468.356.521-87;20223426;carla.6682@outlook.com;(64) 98206-9227;26/09/1981;75800-601;Letras;Ativo;2018;5,74;Rio Verde;71133228898
+Beatriz Costa Almeida;545.960.633-03;20260004;beatriz.9953@discente.ufj.edu.br;(64) 99962-3496;06/06/2000;75807-099;Ciência da Computação;Ativo;2022;7,28;Jataí;71752421495
+Lucas Oliveira Oliveira;74747219706;20185189;lucas.5965@hotmail.com;(64) 98821-7701;18/10/2002;75802-451;Engenharia Florestal;Ativo;2023;6,24;Serranópolis;68740903802
+Daniel Gomes Martins;61367157757;20264211;daniel.8777@ufj.edu.br;(64) 98223-2406;01/02/1983;75801-939;Letras;Trancado;2021;6,41;Jataí;55973714708
+Eduarda Lopes Rodrigues;590.960.567-44;20207973;eduarda.896@gmail.com;(64) 99777-1375;01/09/2005;75806-276;Psicologia;Ativo;2019;4,85;Mineiros;61476834201
+Nicolas Costa Gomes;56778265965;20231005;nicolas.172@outlook.com;(64) 99603-4253;28/06/1978;75809-631;Direito;Ativo;2023;4,09;Goiânia;27516480727
+Larissa Vieira Souza;36829635373;20205055;larissa.9460@discente.ufj.edu.br;(64) 98758-6960;23/09/1975;75804-918;Psicologia;Ativo;2019;8,20;Serranópolis;76655868512
+Olívia Carvalho Ribeiro;92866464966;20193005;olivia.1445@discente.ufj.edu.br;(64) 98183-1269;23/08/2002;75806-106;Pedagogia;Trancado;2026;4,60;Goiânia;89046337861
+Gabriela Lopes Souza;766.053.844-66;20266334;gabriela.4343@hotmail.com;(64) 99717-7794;15/03/2005;75803-004;Letras;Ativo;2018;4,92;Mineiros;89552963863
+Vinícius Rocha Martins;962.626.582-54;20237331;vinicius.3794@discente.ufj.edu.br;(64) 99454-3069;14/08/1997;75801-646;Geografia;Formado;2022;9,02;Rio Verde;53110609209
+Júlia Fernandes Oliveira;027.523.343-03;20250178;julia.4028@ufj.edu.br;(64) 99577-5267;28/07/2004;75800-281;Medicina;Desligado;2018;7,83;Caiapônia;11791124421
+Carla Lopes Ribeiro;361.706.171-01;20207563;carla.6889@ufj.edu.br;(64) 99822-6137;03/06/2003;75807-827;Direito;Ativo;2018;9,42;Serranópolis;99015579980
+Felipe Soares Neuhaus;13908088232;20208351;felipe.5988@discente.ufj.edu.br;(64) 99840-4554;28/04/1976;75805-141;Agronomia;Ativo;2020;5,61;Goiânia;31584776863
+Isabela Ferreira Alves;461.994.237-55;20236815;isabela.7319@ufj.edu.br;(64) 99221-5451;19/04/1989;75809-110;Geografia;Ativo;2021;7,40;Mineiros;17208496498
+Lucas Martins Silva;56253135554;20199010;lucas.5161@discente.ufj.edu.br;(64) 98019-6219;15/11/2005;75800-734;Engenharia Florestal;Ativo;2023;9,39;Caiapônia;16493831849
+Thiago Dias Oliveira;665.533.077-76;20186133;thiago.4506@ufj.edu.br;(64) 98244-3033;24/04/1995;75802-615;Engenharia Florestal;Ativo;2021;7,46;Mineiros;09074260880
+Karen Rocha Silva;16445561896;20221048;karen.8100@outlook.com;(64) 98096-7444;21/05/1988;75807-505;Medicina;Formado;2019;4,18;Jataí;02156321358
+Ana Moreira Santos;01041459602;20215377;ana.2800@gmail.com;(64) 99194-8548;18/05/1980;75802-326;Direito;Trancado;2024;7,82;Serranópolis;18839774573
+Carla Lima Gomes;583.311.703-85;20181720;carla.3551@ufj.edu.br;(64) 99676-7308;06/06/1983;75807-107;Engenharia Florestal;Ativo;2026;7,08;Mineiros;47281235679
+Rafaela Alves Martins;46249127135;20194444;rafaela.3951@discente.ufj.edu.br;(64) 99831-8550;23/05/1983;75804-029;Pedagogia;Ativo;2025;6,11;Jataí;81563268685
+Bruno Almeida Lima;066.343.629-04;20216166;bruno.8686@outlook.com;(64) 99010-9497;13/06/1994;75801-697;Ciência da Computação;Ativo;2019;5,32;Jataí;09431814396
+Mariana Martins Souza;47323549477;20180407;mariana.1554@gmail.com;(64) 99030-8811;11/09/1988;75803-174;Engenharia Florestal;Ativo;2020;5,12;Goiânia;20765024120
+Vinícius Ribeiro Lopes;737.100.943-64;20248848;vinicius.8253@gmail.com;(64) 99546-3401;19/03/1979;75801-311;Engenharia Florestal;Ativo;2023;9,94;Mineiros;74570545897
+Daniel Lima Dias;026.325.703-79;20255705;daniel.7066@hotmail.com;(64) 98422-2462;11/09/1983;75806-654;Medicina;Desligado;2026;9,40;Goiânia;82455696443
+Bruno Vieira Soares;916.795.410-30;20245395;bruno.2420@ufj.edu.br;(64) 99394-3461;20/06/1998;75804-638;Biomedicina;Ativo;2022;6,92;Jataí;40703491074
+Ana Carvalho Ribeiro;004.254.882-92;20191272;ana.4444@gmail.com;(64) 99501-4223;19/05/1994;75809-940;Medicina;Ativo;2018;6,84;Mineiros;36661449429
+Nicolas Dias Costa;234.268.344-80;20191219;nicolas.4881@outlook.com;(64) 99898-8555;26/06/1999;75802-384;Letras;Ativo;2026;6,65;Mineiros;85756766708
+Ana Carvalho Oliveira;943.985.298-45;20254130;ana.4816@discente.ufj.edu.br;(64) 99546-7433;25/08/1980;75806-686;Ciência da Computação;Ativo;2026;6,76;Jataí;10415914975
+Bruno Souza Neuhaus;803.828.723-12;20268562;bruno.2545@hotmail.com;(64) 99286-6093;05/04/2007;75800-824;Pedagogia;Ativo;2021;4,69;Jataí;29181331708
+Olívia Martins Santos;467.238.497-79;20266266;olivia.2028@ufj.edu.br;(64) 98299-1354;16/04/1983;75802-838;Agronomia;Ativo;2026;5,20;Goiânia;44197546617
+Nicolas Carvalho Rodrigues;;20239910;nicolas.1978@outlook.com;(64) 98797-1180;15/01/2001;75804-034;Geografia;Ativo;2023;9,78;Goiânia;74025883586
+Rafaela Oliveira Ferreira;595.724.461-93;20264559;rafaela.7935@ufj.edu.br;(64) 99971-8729;06/03/2002;75802-589;Biomedicina;Trancado;2026;5,56;Serranópolis;59959961002
+Henrique Souza Dias;75331266100;20188116;henrique.4113@discente.ufj.edu.br;(64) 98076-2194;22/10/1994;75805-621;Ciência da Computação;Formado;2023;4,65;Goiânia;62983347743
+Gabriela Neuhaus Ferreira;831.901.302-05;20180686;gabriela.5901@ufj.edu.br;(64) 99163-9955;25/03/1978;75805-189;Biomedicina;Ativo;2021;7,42;Goiânia;85598217661
+Tatiane Oliveira Rodrigues;411.730.985-42;20182954;tatiane.3680@hotmail.com;(64) 99888-5118;06/07/1992;75805-069;Direito;Desligado;2019;7,21;Rio Verde;89846908197
+Isabela Rocha Silva;64350238590;20266944;isabela.1031@gmail.com;(64) 99010-2194;17/04/2000;75809-719;Ciência da Computação;Ativo;2019;9,70;Caiapônia;91872401078
+Henrique Rocha Ribeiro;430.003.896-10;20269383;henrique.306@outlook.com;(64) 98987-1854;13/05/1992;75806-712;Direito;Ativo;2024;7,30;Jataí;71955356033
+Carla Vieira Silva;89003010200;20237482;carla.2968@hotmail.com;(64) 98089-6146;07/09/1990;75809-670;Agronomia;Desligado;2020;7,64;Goiânia;11148375374
+Lucas Fernandes Gomes;384.588.105-49;20233848;lucas.7976@hotmail.com;(64) 98160-4335;24/02/1981;75808-236;Psicologia;Trancado;2021;4,74;Serranópolis;20377107044
+Tatiane Martins Gomes;104.967.066-32;20238198;tatiane.737@gmail.com;(64) 98421-7214;10/04/1983;75806-545;Ciência da Computação;Ativo;2018;7,25;Mineiros;09549305966
+Thiago Neuhaus Neuhaus;186.487.699-90;20248014;thiago.4271@gmail.com;(64) 99966-7247;18/12/1995;75803-135;Ciência da Computação;Ativo;2022;4,51;Rio Verde;84596094544
+Thiago Rocha Barbosa;;20220225;thiago.9323@hotmail.com;(64) 99712-5333;08/01/1983;75807-473;Ciência da Computação;Ativo;2025;4,22;Mineiros;78360914985
+Carla Almeida Ferreira;44723229000;20210496;carla.1885@discente.ufj.edu.br;(64) 98377-9302;02/10/1994;75809-324;Ciência da Computação;Ativo;2021;4,36;Serranópolis;44058093511
+Rafaela Almeida Souza;335.956.164-30;20198753;rafaela.414@hotmail.com;(64) 99243-6902;10/01/1990;75806-918;Engenharia Florestal;Ativo;2022;7,73;Rio Verde;50429019358
+Júlia Neuhaus Soares;536.902.611-47;20209436;julia.9273@outlook.com;(64) 99176-9982;04/12/2007;75806-551;Medicina;Formado;2026;8,79;Caiapônia;78875439435
+Henrique Ribeiro Pereira;137.651.588-10;20190019;henrique.5945@ufj.edu.br;(64) 99239-4774;20/02/1995;75806-235;Geografia;Formado;2020;9,55;Rio Verde;69294455116
+Nicolas Soares Rodrigues;327.021.648-38;20241585;nicolas.1664@gmail.com;(64) 99780-1558;09/05/1994;75800-706;Direito;Desligado;2020;7,09;Caiapônia;66526834155
+Tatiane Barbosa Barbosa;01576764710;20197643;tatiane.3015@outlook.com;(64) 99876-9345;04/10/1978;75802-917;Ciência da Computação;Ativo;2023;8,04;Goiânia;65728941347
+Karen Santos Vieira;898.645.652-49;20198769;karen.697@gmail.com;(64) 98881-9505;25/06/1987;75809-900;Geografia;Ativo;2023;5,71;Jataí;44773244913
+Matheus Lima Rodrigues;88209088327;20180873;matheus.8011@discente.ufj.edu.br;(64) 98756-4328;23/08/1987;75809-436;Pedagogia;Ativo;2025;5,77;Jataí;17674124151
+Gustavo Pereira Neuhaus;28547815031;20236803;gustavo.1655@outlook.com;(64) 98650-4119;15/01/2000;75800-971;Ciência da Computação;Ativo;2024;9,23;Rio Verde;34727274231
+Rafaela Neuhaus Neuhaus;61789320658;20214481;rafaela.6240@outlook.com;(64) 98480-6713;20/09/1996;75808-672;Direito;Formado;2021;9,25;Serranópolis;77695874131
+Beatriz Gomes Carvalho;536.127.515-81;20232178;beatriz.2108@ufj.edu.br;(64) 99720-9014;17/12/2001;75806-703;Agronomia;Ativo;2022;7,04;Goiânia;08545667664
+Bruno Lima Lopes;504.763.928-29;20207027;bruno.1817@outlook.com;(64) 99250-6401;18/10/1980;75809-552;Ciência da Computação;Desligado;2018;8,81;Jataí;55810835832
+Samuel Martins Moreira;25563830039;20182625;samuel.8637@discente.ufj.edu.br;(64) 99027-7519;01/10/1996;75800-160;Psicologia;Ativo;2021;7,79;Serranópolis;30416624111
+Rafaela Neuhaus Moreira;600.892.196-86;20205465;rafaela.9933@hotmail.com;(64) 99607-6303;26/01/1994;75808-761;Ciência da Computação;Ativo;2025;5,22;Mineiros;97646136847
+João Moreira Fernandes;607.658.173-57;20255743;joao.417@ufj.edu.br;(64) 99579-4802;21/01/1995;75805-488;Geografia;Ativo;2022;5,99;Serranópolis;11823793126
+Vinícius Lopes Soares;930.746.452-96;20184785;vinicius.5276@outlook.com;(64) 99226-7660;02/04/1975;75804-706;Agronomia;Trancado;2025;7,27;Mineiros;35778811616
+Eduarda Silva Ferreira;123.710.672-96;20262072;eduarda.8604@ufj.edu.br;(64) 98286-9963;03/10/1993;75806-009;Psicologia;Ativo;2022;8,32;Serranópolis;48595922483
+Thiago Barbosa Moreira;947.735.228-44;20242111;thiago.170@hotmail.com;(64) 98852-3936;29/09/1981;75807-068;Ciência da Computação;Ativo;2021;5,20;Jataí;87510979215
+Larissa Fernandes Pereira;034.469.459-38;20232857;larissa.4183@outlook.com;(64) 99108-4319;23/06/1978;75809-156;Medicina;Trancado;2022;5,07;Caiapônia;12896599949
+Matheus Lopes Alves;33192227087;20222380;matheus.1284@discente.ufj.edu.br;(64) 98280-9383;21/09/1994;75806-680;Pedagogia;Ativo;2026;8,56;Rio Verde;86667548581
+Vinícius Alves Ferreira;426.877.418-17;20237070;vinicius.5714@gmail.com;(64) 98051-6991;28/11/1995;75805-745;Letras;Ativo;2026;9,26;Rio Verde;65203758309
+João Costa Souza;480.940.476-58;20185756;joao.4155@hotmail.com;(64) 99280-1937;31/08/2000;75800-883;Pedagogia;Desligado;2025;6,94;Goiânia;81050922216
+Daniel Santos Almeida;051.843.905-45;20268079;daniel.5195@gmail.com;(64) 99854-7000;28/02/1998;75800-963;Letras;Ativo;2018;4,39;Caiapônia;24127049386
+Felipe Rocha Neuhaus;044.851.579-20;20191284;felipe.9286@ufj.edu.br;(64) 98180-2904;23/01/1979;75802-747;Medicina;Ativo;2018;8,60;Jataí;35713432406
+Júlia Gomes Ferreira;95633432479;20213994;julia.7212@hotmail.com;(64) 98189-9026;06/12/1990;75809-372;Engenharia Florestal;Trancado;2026;6,70;Serranópolis;20962893654
+Gabriela Costa Moreira;841.834.374-58;20184121;gabriela.1899@outlook.com;(64) 99348-4054;25/04/1996;75802-478;Geografia;Ativo;2024;7,95;Jataí;51502675512
+Lucas Gomes Ferreira;207.979.966-56;20242072;lucas.4000@hotmail.com;(64) 99481-7114;15/12/2001;75805-494;Letras;Ativo;2021;8,58;Caiapônia;16649690282
+João Barbosa Moreira;392.250.142-79;20225364;joao.7525@ufj.edu.br;(64) 98338-8546;14/01/1975;75802-205;Direito;Ativo;2019;5,11;Rio Verde;61328507251
+Pedro Fernandes Dias;376.731.625-04;20197501;pedro.6561@hotmail.com;(64) 99839-5639;08/04/2005;75806-611;Letras;Ativo;2023;6,93;Serranópolis;90392355580
+Vinícius Barbosa Martins;327.303.461-04;20224510;vinicius.6302@gmail.com;(64) 98871-3469;13/10/1987;75804-396;Pedagogia;Ativo;2024;5,08;Goiânia;81715160252
+Tatiane Soares Martins;076.604.641-91;20259119;tatiane.7387@outlook.com;(64) 98763-8758;09/12/2006;75805-864;Biomedicina;Desligado;2019;8,71;Goiânia;86120594389
+Gustavo Almeida Carvalho;40177509589;20213072;gustavo.6984@hotmail.com;(64) 99382-5852;21/01/1976;75808-273;Direito;Ativo;2024;4,11;Mineiros;40915086321
+Samuel Souza Rodrigues;764.579.389-90;20240085;samuel.675@discente.ufj.edu.br;(64) 98668-7107;19/09/1976;75802-623;Medicina;Ativo;2019;6,03;Serranópolis;46602416139
+Isabela Gomes Barbosa;305.973.642-14;20216287;isabela.8227@discente.ufj.edu.br;(64) 99238-7531;17/02/1983;75804-279;Ciência da Computação;Ativo;2018;8,69;Serranópolis;24479513305
+Henrique Oliveira Barbosa;97969586783;20253093;henrique.215@hotmail.com;(64) 98697-6237;15/07/1990;75807-155;Pedagogia;Formado;2025;5,26;Serranópolis;26460917851
+Gabriela Neuhaus Soares;457.702.992-82;20261823;gabriela.5771@outlook.com;(64) 98883-7805;19/01/1976;75804-569;Pedagogia;Desligado;2024;9,53;Rio Verde;69116331942
+Felipe Neuhaus Martins;536.945.515-57;20245838;felipe.8785@outlook.com;(64) 98803-4688;13/02/1993;75807-774;Pedagogia;Ativo;2025;4,94;Rio Verde;64085721696
+Nicolas Carvalho Alves;932.998.199-25;20233578;nicolas.384@hotmail.com;(64) 99248-5095;20/06/1982;75809-640;Pedagogia;Ativo;2023;4,14;Caiapônia;68832753273
+Karen Rodrigues Gomes;03977397370;20203183;karen.7569@outlook.com;(64) 99313-2821;04/02/2002;75805-893;Direito;Ativo;2019;4,04;Jataí;68761648198
+Júlia Silva Almeida;046.056.876-02;20196260;julia.1707@gmail.com;(64) 99734-5300;03/01/2001;75801-739;Direito;Ativo;2023;4,85;Rio Verde;73415177345
+João Moreira Almeida;749.490.228-73;20217805;joao.435@gmail.com;(64) 99802-7076;12/04/2000;75805-730;Psicologia;Ativo;2020;7,41;Mineiros;77422294643
+Ana Alves Vieira; 904.588.679-00 ;20202335;ana.5649@gmail.com;(64) 99202-9209;05/02/1989;75808-383;Letras;Formado;2025;7,89;Caiapônia;72760153433
+Eduarda Lima Barbosa;135.779.083-00;20206546;eduarda.5966@discente.ufj.edu.br;(64) 98816-2619;12/10/1989;75808-068;Psicologia;Ativo;2026;9,08;Caiapônia;10798334233
+Júlia Moreira Almeida;94841312803;20219683;julia.1007@gmail.com;(64) 98466-4996;09/04/2001;75809-488;Pedagogia;Ativo;2018;5,91;Serranópolis;13717173189
+Gabriela Barbosa Lopes;09617399750;20180064;gabriela.4134@ufj.edu.br;(64) 99231-5435;04/02/1997;75802-336;Biomedicina;Ativo;2022;9,71;Mineiros;48354884712
+Pedro Silva Costa;877.221.641-70;20238090;pedro.5620@outlook.com;(64) 99684-3992;07/09/1983;75801-781;Agronomia;Ativo;2026;5,83;Caiapônia;71493925236
+Thiago Ferreira Ferreira;258.796.434-25;20241863;thiago.4984@hotmail.com;(64) 98296-6017;20/12/1989;75805-849;Engenharia Florestal;Ativo;2024;7,38;Goiânia;06065274033
+Matheus Moreira Lima;50566588390;20208177;matheus.8250@ufj.edu.br;(64) 99753-5488;17/10/1979;75801-248;Direito;Ativo;2025;9,65;Caiapônia;70673499601
+Bruno Rocha Costa;57417215670;20199893;bruno.2474@outlook.com;(64) 98612-4276;15/03/2000;75801-448;Agronomia;Ativo;2026;8,58;Mineiros;88402155732
+Karen Almeida Pereira;534.490.216-64;20236011;karen.6503@ufj.edu.br;(64) 99634-1786;14/09/1998;75800-934;Biomedicina;Ativo;2024;9,97;Caiapônia;58749511918
+Beatriz Souza Fernandes;81979316406;20241042;beatriz.7403@gmail.com;(64) 99332-6413;11/04/1978;75802-663;Geografia;Ativo;2026;8,69;Serranópolis;60694096003
+Karen Carvalho Rodrigues;39587395980;20200002;karen.3104@gmail.com;(64) 98422-6054;23/02/1983;75801-026;Biomedicina;Ativo;2018;8,68;Caiapônia;51553334264
+Henrique Alves Ribeiro;;20237624;henrique.2027@ufj.edu.br;(64) 98052-8273;10/05/1984;75806-050;Pedagogia;Ativo;2021;5,23;Goiânia;91128981231
+Pedro Neuhaus Barbosa;563.318.574-94;20246680;pedro.1844@ufj.edu.br;(64) 98033-1118;18/01/1992;75806-409;Medicina;Ativo;2022;9,02;Goiânia;43167045023
+Felipe Vieira Silva;22700934539;20260944;felipe.6807@gmail.com;(64) 98858-3824;01/11/1982;75808-988;Direito;Trancado;2020;6,19;Jataí;20734654950
+Thiago Silva Costa;;20241669;thiago.570@gmail.com;(64) 99871-7679;31/01/1977;75808-386;Geografia;Trancado;2020;4,95;Jataí;53161177687
+Eduarda Barbosa Rocha;;20242422;eduarda.7702@hotmail.com;(64) 98262-6290;11/06/2004;75808-374;Geografia;Ativo;2019;6,87;Serranópolis;93238223116
+João Barbosa Souza;42457988900;20214960;joao.2167@hotmail.com;(64) 98864-7140;29/08/2004;75802-593;Ciência da Computação;Trancado;2024;7,79;Rio Verde;20203265097
+Pedro Ribeiro Alves;967.379.487-15;20195442;pedro.4586@outlook.com;(64) 99892-6527;16/02/1990;75802-261;Engenharia Florestal;Formado;2025;8,63;Goiânia;15841560821
+Henrique Almeida Souza;42547681846;20203935;henrique.6523@outlook.com;(64) 98399-3321;12/07/2005;75803-794;Ciência da Computação;Ativo;2023;7,15;Rio Verde;98808583825
+Felipe Souza Dias;93289634000;20232543;felipe.4867@ufj.edu.br;(64) 99845-9548;23/11/1993;75807-479;Engenharia Florestal;Ativo;2022;4,00;Mineiros;84399106227
+Felipe Pereira Martins;669.335.134-40;20198407;felipe.6587@discente.ufj.edu.br;(64) 99486-3487;26/03/1984;75807-145;Psicologia;Trancado;2018;7,82;Caiapônia;48197374189
+Olívia Rodrigues Oliveira;540.641.769-01;20202079;olivia.7993@hotmail.com;(64) 98460-9566;16/08/1979;75801-749;Geografia;Desligado;2023;5,45;Serranópolis;76601444856
+Matheus Lima Ribeiro;17397396470;20193626;matheus.8003@outlook.com;(64) 99242-7157;18/03/2002;75808-891;Letras;Ativo;2019;7,54;Serranópolis;19113599660
+Lucas Rocha Almeida;980.660.392-39;20183164;lucas.5399@discente.ufj.edu.br;(64) 98598-7752;09/04/1976;75807-869;Psicologia;Ativo;2023;6,11;Rio Verde;47057423885
+Gustavo Martins Ribeiro;271.559.835-19;20220086;gustavo.1669@discente.ufj.edu.br;(64) 99309-7652;13/01/1989;75809-509;Direito;Trancado;2021;5,59;Serranópolis;75575225013
+Tatiane Gomes Soares;848.826.913-70;20192237;tatiane.1493@outlook.com;(64) 99873-7629;25/10/1986;75802-733;Engenharia Florestal;Ativo;2024;4,80;Goiânia;14991537038
+Eduarda Dias Lima;;20209421;eduarda.3597@gmail.com;(64) 99792-4700;02/10/1994;75803-148;Ciência da Computação;Ativo;2018;9,15;Goiânia;76889362896
+Larissa Vieira Martins;546.553.585-72;20190097;larissa.2213@hotmail.com;(64) 99761-5045;23/02/1999;75809-131;Medicina;Desligado;2026;8,25;Caiapônia;51935837490
+Olívia Barbosa Almeida;612.087.805-06;20242472;olivia.2432@discente.ufj.edu.br;(64) 99396-6806;07/12/1977;75804-583;Psicologia;Desligado;2018;8,28;Goiânia;62637484539
+Thiago Soares Carvalho;89509059145;20189307;thiago.1052@outlook.com;(64) 98847-3641;11/11/2007;75803-254;Geografia;Trancado;2020;9,01;Jataí;71511696667
+Eduarda Costa Ferreira;52647124680;20206293;eduarda.3723@hotmail.com;(64) 99325-2336;28/03/1990;75807-769;Medicina;Ativo;2018;9,28;Jataí;80512080056
+João Silva Vieira;123.972.835-22;20192709;joao.2544@outlook.com;(64) 98766-3898;08/10/1994;75802-519;Direito;Formado;2025;4,18;Jataí;81441529821
+Pedro Alves Barbosa;95786718140;20224347;pedro.4044@hotmail.com;(64) 98289-4923;05/01/1997;75803-813;Letras;Ativo;2018;9,50;Goiânia;91815899886
+Beatriz Fernandes Rocha;52734666600;20190798;beatriz.8045@discente.ufj.edu.br;(64) 99006-2709;03/06/1989;75808-495;Geografia;Ativo;2025;9,95;Mineiros;08031499825
+Gustavo Santos Fernandes;;20219707;gustavo.6316@gmail.com;(64) 98720-9810;09/05/1977;75806-756;Biomedicina;Ativo;2020;7,05;Serranópolis;03172351373
+Tatiane Rocha Barbosa;;20230002;tatiane.3385@discente.ufj.edu.br;(64) 99892-5758;19/03/1975;75803-675;Engenharia Florestal;Desligado;2024;8,96;Mineiros;60229394694
+Gabriela Rocha Neuhaus;606.664.374-67;20258660;gabriela.180@ufj.edu.br;(64) 98085-8358;12/10/1980;75803-072;Medicina;Ativo;2025;4,40;Caiapônia;52464844941
+Beatriz Souza Martins;318.732.807-50;20242759;beatriz.1801@discente.ufj.edu.br;(64) 98468-1623;29/05/1992;75802-085;Medicina;Ativo;2023;6,63;Rio Verde;79083350902
+Karen Lima Ferreira;306.624.813-56;20204112;karen.3194@hotmail.com;(64) 99347-8190;19/02/1976;75807-071;Agronomia;Ativo;2022;7,34;Rio Verde;85011688092
+Gustavo Costa Ribeiro;13060906955;20195681;gustavo.3688@discente.ufj.edu.br;(64) 99154-9938;26/04/1978;75800-664;Pedagogia;Desligado;2024;5,69;Caiapônia;67379457727
+Samuel Ribeiro Pereira;26425064285;20185577;samuel.7545@ufj.edu.br;(64) 99455-9871;07/03/1985;75806-128;Engenharia Florestal;Ativo;2024;6,53;Goiânia;77767555628
+Gabriela Pereira Alves;939.578.654-09;20207985;gabriela.6446@gmail.com;(64) 98963-2780;08/05/1999;75807-307;Geografia;Ativo;2021;5,30;Caiapônia;26862703692
+Isabela Neuhaus Dias;269.326.573-84;20197112;isabela.7983@hotmail.com;(64) 99250-9693;26/12/2007;75800-692;Medicina;Formado;2019;4,13;Jataí;51553234159
+Karen Vieira Almeida;244.182.226-85;20195524;karen.8731@outlook.com;(64) 98839-3593;12/03/2000;75808-643;Pedagogia;Ativo;2022;8,14;Rio Verde;12710267672
+Beatriz Silva Vieira;579.927.079-74;20225066;beatriz.5576@discente.ufj.edu.br;(64) 99815-7061;02/02/1978;75802-138;Geografia;Ativo;2024;9,50;Jataí;35415970996
+Felipe Ribeiro Lima;48075203429;20214486;felipe.7365@ufj.edu.br;(64) 98691-1662;29/03/1987;75807-675;Medicina;Ativo;2018;4,78;Caiapônia;09046376604
+Júlia Martins Costa;866.525.483-80;20244071;julia.4624@hotmail.com;(64) 98170-8370;18/02/2005;75801-824;Engenharia Florestal;Formado;2019;4,14;Rio Verde;13125129311
+Ana Neuhaus Silva;591.297.519-34;20195987;ana.930@gmail.com;(64) 98408-2329;29/04/1983;75801-735;Medicina;Ativo;2021;5,26;Serranópolis;16583737927
+João Neuhaus Dias;072.801.234-06;20198860;joao.8890@outlook.com;(64) 99992-4102;26/05/2006;75801-719;Medicina;Ativo;2023;8,54;Rio Verde;26949684364
+Lucas Neuhaus Pereira;442.101.750-72;20261244;lucas.7056@discente.ufj.edu.br;(64) 99380-8306;16/07/1975;75801-326;Geografia;Trancado;2023;8,19;Caiapônia;19457575747
+Karen Fernandes Neuhaus;92056775662;20240768;karen.7618@ufj.edu.br;(64) 98312-3327;18/04/1992;75806-972;Ciência da Computação;Formado;2023;6,29;Serranópolis;26506229231
+Ana Martins Lopes;53076248405;20209850;ana.3122@ufj.edu.br;(64) 99242-9177;01/06/1994;75806-970;Direito;Ativo;2018;6,12;Jataí;15794238736
+Pedro Silva Gomes;549.691.928-20;20216948;pedro.5598@hotmail.com;(64) 99652-3099;30/07/1991;75809-993;Pedagogia;Ativo;2025;6,22;Rio Verde;35357485953
+Eduarda Costa Rocha;399.337.970-50;20221085;eduarda.8381@discente.ufj.edu.br;(64) 98786-3430;22/12/2002;75805-083;Biomedicina;Ativo;2022;4,40;Goiânia;34250733055
+Vinícius Lopes Fernandes;45759833901;20259309;vinicius.1982@hotmail.com;(64) 99502-1992;29/12/2007;75803-536;Biomedicina;Ativo;2024;6,54;Jataí;44324006157
+Beatriz Rodrigues Almeida;829.751.474-90;20205923;beatriz.9947@ufj.edu.br;(64) 98583-3668;22/04/2001;75802-330;Ciência da Computação;Ativo;2023;7,32;Mineiros;25680656259
+Beatriz Santos Rocha;99080271152;20198338;beatriz.2493@discente.ufj.edu.br;(64) 99070-3676;08/01/2007;75803-094;Engenharia Florestal;Desligado;2023;4,49;Mineiros;17680866281
+Gabriela Almeida Ferreira;43308003732;20185556;gabriela.701@gmail.com;(64) 99553-4811;05/11/1981;75802-512;Engenharia Florestal;Ativo;2024;4,12;Mineiros;70681039033
+Tatiane Lopes Silva;195.826.328-10;20180963;tatiane.4620@hotmail.com;(64) 99139-7132;01/12/1997;75806-163;Agronomia;Trancado;2022;6,01;Mineiros;46147079863
+Felipe Souza Santos;133.943.945-02;20240788;felipe.900@gmail.com;(64) 99160-5134;22/09/1984;75808-024;Psicologia;Ativo;2020;9,16;Rio Verde;76576927789
+João Dias Pereira;10090040422;20238334;joao.6259@outlook.com;(64) 99968-3613;13/05/1979;75800-376;Agronomia;Ativo;2024;8,45;Mineiros;14604014247
+Thiago Alves Souza;072.011.379-21;20253065;thiago.4485@hotmail.com;(64) 98046-8859;02/11/1977;75802-220;Medicina;Ativo;2024;4,18;Goiânia;67620901447
+Gabriela Lima Silva;337.009.687-01;20210345;gabriela.784@hotmail.com;(64) 98745-2448;29/10/2001;75805-467;Pedagogia;Ativo;2023;7,95;Mineiros;88255629657
+Lucas Gomes Rodrigues;786.561.942-16;20223621;lucas.5886@ufj.edu.br;(64) 98923-9834;08/07/2005;75802-911;Ciência da Computação;Ativo;2020;7,59;Caiapônia;29236161880
+Rafaela Souza Vieira;;20252148;rafaela.2708@gmail.com;(64) 99400-6486;10/12/1996;75801-333;Engenharia Florestal;Ativo;2024;7,14;Goiânia;39561372308
+Thiago Souza Lopes;14364381365;20183080;thiago.275@discente.ufj.edu.br;(64) 98605-2983;15/04/1984;75802-847;Medicina;Ativo;2025;9,71;Goiânia;56094565346
+Vinícius Vieira Lopes;907.075.504-16;20242075;vinicius.6297@outlook.com;(64) 99576-2605;17/12/1993;75809-635;Engenharia Florestal;Desligado;2025;9,97;Goiânia;07174811317
+Mariana Neuhaus Costa;70548739633;20192445;mariana.178@gmail.com;(64) 99215-1462;17/09/1997;75807-070;Biomedicina;Ativo;2022;8,18;Goiânia;80491872742
+Bruno Gomes Barbosa;121.377.306-77;20265704;bruno.2903@ufj.edu.br;(64) 98089-5952;12/03/1983;75803-348;Geografia;Formado;2021;8,28;Serranópolis;11222990775
+Thiago Moreira Carvalho;;20248835;thiago.6044@outlook.com;(64) 98217-7858;31/03/1996;75800-285;Letras;Ativo;2024;4,40;Jataí;45768321021
+Tatiane Ferreira Dias;85847129688;20195184;tatiane.9179@discente.ufj.edu.br;(64) 98475-4316;11/08/1981;75804-136;Letras;Ativo;2018;7,06;Jataí;18498042537
+Thiago Alves Alves;773.126.881-01;20199151;thiago.2090@outlook.com;(64) 98297-2114;05/06/1996;75808-074;Geografia;Ativo;2024;9,04;Mineiros;34606056035
+Mariana Almeida Barbosa;327.986.239-60;20248322;mariana.4722@ufj.edu.br;(64) 99583-2229;31/05/1994;75809-031;Letras;Ativo;2019;8,23;Rio Verde;05464754895
+João Lopes Soares;989.992.751-16;20244182;joao.5620@outlook.com;(64) 99058-2031;15/04/1986;75804-956;Psicologia;Formado;2026;5,37;Mineiros;39354358644
+Vinícius Carvalho Dias;924.358.853-26;20240645;vinicius.9541@outlook.com;(64) 98355-2920;03/07/2007;75804-653;Agronomia;Ativo;2023;5,10;Serranópolis;75367497852
+Isabela Barbosa Oliveira;68601347711;20252174;isabela.9571@hotmail.com;(64) 99046-7889;08/12/1983;75804-052;Letras;Ativo;2025;7,57;Goiânia;66512215001
+Isabela Souza Fernandes;216.309.001-92;20224250;isabela.4551@hotmail.com;(64) 98880-4943;04/05/1985;75803-633;Geografia;Ativo;2022;9,57;Mineiros;32089532638
+Vinícius Silva Ferreira;94711363343;20240228;vinicius.9997@gmail.com;(64) 99826-3843;19/11/1984;75804-109;Ciência da Computação;Ativo;2022;6,61;Caiapônia;67331167726
+Vinícius Martins Silva;437.685.507-37;20246526;vinicius.6365@ufj.edu.br;(64) 99242-4366;24/09/1991;75802-720;Medicina;Ativo;2024;5,01;Goiânia;33556434369
+Pedro Silva Dias;317.069.556-85;20182686;pedro.8053@ufj.edu.br;(64) 99483-8296;10/01/1994;75801-447;Psicologia;Ativo;2022;6,20;Mineiros;72239898306
+Lucas Santos Pereira;21980418470;20239388;lucas.2451@hotmail.com;(64) 98290-8141;30/06/1987;75802-234;Letras;Ativo;2026;4,40;Jataí;90924876230
+Thiago Alves Barbosa;114.281.785-70;20203451;thiago.2512@outlook.com;(64) 99909-4060;07/01/1986;75800-333;Direito;Trancado;2026;8,88;Caiapônia;80622072239
+Lucas Vieira Lima;721.329.016-94;20197813;lucas.19@hotmail.com;(64) 98943-9665;23/12/1996;75806-563;Biomedicina;Trancado;2026;6,80;Serranópolis;85996486287
+Eduarda Santos Alves;54196664563;20183129;eduarda.5163@ufj.edu.br;(64) 98406-1262;01/09/1984;75806-793;Direito;Ativo;2020;7,89;Mineiros;63203747677
+Lucas Alves Almeida;03214505742;20230666;lucas.7110@discente.ufj.edu.br;(64) 99225-5816;30/11/1990;75808-564;Pedagogia;Ativo;2025;4,41;Mineiros;34820128400
+Rafaela Alves Rocha;076.597.595-58;20217345;rafaela.6038@discente.ufj.edu.br;(64) 99640-9470;08/04/2001;75801-904;Pedagogia;Trancado;2024;8,58;Jataí;89812657422
+Beatriz Alves Oliveira;463.004.023-47;20234837;beatriz.9337@gmail.com;(64) 98855-3484;24/02/1994;75808-581;Psicologia;Desligado;2021;4,00;Jataí;20471372711
+Matheus Almeida Costa;574.988.558-52;20200394;matheus.9672@outlook.com;(64) 99397-5570;21/08/2001;75803-231;Ciência da Computação;Ativo;2022;5,97;Caiapônia;47609441283
+Thiago Pereira Pereira;218.856.669-69;20223412;thiago.4910@discente.ufj.edu.br;(64) 98496-3661;13/12/2002;75807-971;Medicina;Trancado;2018;6,61;Goiânia;26705514377
+Mariana Vieira Alves;343.925.295-76;20257784;mariana.6184@discente.ufj.edu.br;(64) 98206-2345;10/09/1978;75800-153;Biomedicina;Ativo;2019;9,61;Serranópolis;20072024559
+Carla Santos Ferreira;510.910.903-60;20202273;carla.6413@ufj.edu.br;(64) 98220-5379;13/08/2001;75804-630;Biomedicina;Ativo;2022;4,83;Goiânia;94281793406
+Karen Dias Ferreira;758.446.634-62;20267327;karen.5361@gmail.com;(64) 98492-8557;02/09/1981;75802-037;Medicina;Ativo;2019;4,89;Goiânia;22145593766
+Daniel Rocha Dias;894.370.526-38;20205098;daniel.5663@discente.ufj.edu.br;(64) 98100-1514;24/04/1986;75806-191;Pedagogia;Ativo;2024;8,70;Mineiros;72565920246
+Carla Lopes Costa;23897432692;20185039;carla.161@hotmail.com;(64) 99456-6619;01/08/2002;75805-345;Ciência da Computação;Ativo;2026;5,21;Rio Verde;58486899936
+Beatriz Neuhaus Santos;984.870.450-73;20233390;beatriz.9665@discente.ufj.edu.br;(64) 98971-7836;17/10/1995;75809-585;Agronomia;Formado;2021;6,70;Mineiros;03946408303
+Olívia Pereira Martins;;20186260;olivia.1256@hotmail.com;(64) 99096-9954;11/09/1993;75800-513;Psicologia;Trancado;2018;6,98;Caiapônia;38841368528
+Larissa Alves Silva;153.701.242-80;20266174;larissa.4799@hotmail.com;(64) 98851-3651;16/02/1994;75803-746;Direito;Ativo;2022;5,86;Caiapônia;81121031421
+Beatriz Almeida Costa;87817941505;20192062;beatriz.5797@gmail.com;(64) 98794-4101;18/06/1999;75804-742;Ciência da Computação;Formado;2019;9,95;Rio Verde;25288375056
+Thiago Carvalho Souza;632.397.913-66;20266117;thiago.8109@outlook.com;(64) 99578-8501;16/05/1992;75805-657;Engenharia Florestal;Ativo;2018;4,22;Rio Verde;09505560571
+Eduarda Souza Barbosa;192.778.851-06;20261912;eduarda.542@hotmail.com;(64) 98503-6112;03/02/1999;75806-300;Ciência da Computação;Formado;2018;9,63;Serranópolis;24624561851
+Pedro Gomes Neuhaus;00452128994;20258583;pedro.1650@hotmail.com;(64) 98232-2559;07/11/1986;75805-325;Medicina;Ativo;2021;7,49;Jataí;30448818984
+Samuel Dias Gomes;60461540223;20189010;samuel.1555@outlook.com;(64) 98008-2750;24/05/1996;75800-480;Engenharia Florestal;Ativo;2019;5,59;Caiapônia;83152291073
+Gustavo Moreira Rodrigues;83608493743;20251770;gustavo.3907@discente.ufj.edu.br;(64) 98880-4457;05/07/2002;75806-197;Biomedicina;Ativo;2020;6,43;Caiapônia;69443916497
+Ana Souza Martins;429.291.320-00;20210258;ana.4105@discente.ufj.edu.br;(64) 99497-2182;07/09/2005;75806-136;Agronomia;Ativo;2019;7,45;Serranópolis;31061537221
+Lucas Costa Carvalho;847.323.653-02;20267275;lucas.3987@ufj.edu.br;(64) 99001-5487;16/08/1994;75800-258;Ciência da Computação;Ativo;2020;4,37;Jataí;78436142442
+Nicolas Silva Lopes;819.754.373-90;20216125;nicolas.7822@ufj.edu.br;(64) 98552-3628;19/07/1996;75803-448;Direito;Ativo;2021;7,87;Goiânia;38821458414
+Matheus Soares Gomes;019.134.438-92;20260425;matheus.9421@outlook.com;(64) 99887-3997;24/02/2003;75807-541;Ciência da Computação;Ativo;2018;5,96;Serranópolis;86950732146
+Isabela Moreira Lima;699.951.679-05;20205725;isabela.4022@hotmail.com;(64) 98093-6507;04/01/1991;75807-777;Agronomia;Ativo;2025;5,37;Caiapônia;01192360376
+Samuel Neuhaus Oliveira;87233351066;20213614;samuel.201@outlook.com;(64) 98837-2970;31/07/1987;75809-911;Pedagogia;Formado;2019;6,04;Rio Verde;91149830748
+Felipe Dias Moreira;736.511.893-84;20255454;felipe.4559@discente.ufj.edu.br;(64) 98874-6717;04/01/1991;75807-569;Direito;Ativo;2019;9,88;Caiapônia;04322302333
+Eduarda Gomes Almeida;73920135482;20236599;eduarda.2531@discente.ufj.edu.br;(64) 99707-3606;01/04/1996;75806-007;Direito;Ativo;2026;5,05;Goiânia;11231261632
+Isabela Moreira Soares;899.572.989-92;20208257;isabela.7367@ufj.edu.br;(64) 98352-8292;11/07/1987;75805-266;Geografia;Ativo;2018;5,18;Mineiros;68719120381
+Samuel Lopes Martins;920.828.323-25;20186652;samuel.8339@outlook.com;(64) 99113-2215;31/10/1985;75808-565;Medicina;Ativo;2026;4,56;Mineiros;58220673231
+Rafaela Rodrigues Barbosa;681.572.450-60;20184339;rafaela.198@discente.ufj.edu.br;(64) 99587-1396;09/06/2007;75800-085;Engenharia Florestal;Ativo;2019;4,50;Rio Verde;71785090255
+Mariana Dias Souza;844.421.829-49;20267574;mariana.9453@outlook.com;(64) 98976-5705;11/01/1997;75808-932;Medicina;Ativo;2022;7,01;Jataí;56708670090
+Ana Dias Lima;655.158.482-92;20233108;ana.6198@outlook.com;(64) 98251-4863;11/07/1993;75802-816;Psicologia;Ativo;2023;6,22;Jataí;54296080706
+Gabriela Pereira Carvalho;987.950.982-08;20196484;gabriela.1067@discente.ufj.edu.br;(64) 98548-1769;28/06/1980;75806-258;Biomedicina;Ativo;2026;9,49;Serranópolis;04428773836
+Júlia Alves Soares;643.212.694-07;20202396;julia.8557@outlook.com;(64) 99321-6038;14/04/1993;75804-162;Ciência da Computação;Ativo;2024;8,54;Rio Verde;58631441706
+João Rocha Martins;54026355870;20269546;joao.3073@hotmail.com;(64) 98392-1381;29/12/2004;75801-481;Letras;Ativo;2022;9,18;Caiapônia;98803153888
+Felipe Lima Costa;279.050.404-02;20211302;felipe.3362@gmail.com;(64) 98427-6817;19/09/1983;75808-263;Geografia;Ativo;2019;6,37;Rio Verde;21119787180
+Vinícius Alves Pereira;373.265.306-45;20184555;vinicius.1268@discente.ufj.edu.br;(64) 99880-9272;12/04/1997;75805-398;Medicina;Ativo;2026;9,15;Caiapônia;80023009156
+Daniel Fernandes Rodrigues;803.657.744-56;20258128;daniel.1971@ufj.edu.br;(64) 99877-1050;10/11/2002;75803-401;Engenharia Florestal;Ativo;2023;4,80;Jataí;14911894184
+Henrique Pereira Martins;509.263.223-20;20259504;henrique.9872@outlook.com;(64) 98302-2204;09/10/1985;75807-281;Engenharia Florestal;Ativo;2019;4,55;Jataí;42886050537
+Mariana Carvalho Carvalho;081.126.003-84;20187259;mariana.8533@gmail.com;(64) 98739-7399;05/11/1992;75809-090;Ciência da Computação;Ativo;2025;4,44;Serranópolis;31234550688
+Felipe Carvalho Vieira;76829384478;20185287;felipe.1907@gmail.com;(64) 98622-1081;04/09/1998;75807-798;Agronomia;Ativo;2021;6,86;Serranópolis;88260335910
+Daniel Dias Ribeiro;090.859.914-55;20217455;daniel.9415@gmail.com;(64) 99914-1258;21/01/2007;75807-261;Geografia;Formado;2024;8,54;Serranópolis;99699648997
+Carla Soares Gomes;59693259106;20218588;carla.358@outlook.com;(64) 99817-6072;18/07/2000;75809-811;Agronomia;Desligado;2021;4,65;Rio Verde;42669806908
+Pedro Rodrigues Martins;760.723.483-78;20248156;pedro.9950@gmail.com;(64) 98667-6927;01/03/2004;75803-920;Biomedicina;Ativo;2026;8,54;Mineiros;05612996508
+Thiago Rodrigues Martins;582.641.869-98;20229584;thiago.5657@ufj.edu.br;(64) 99290-2192;19/09/1984;75800-575;Pedagogia;Formado;2019;8,03;Serranópolis;23859514346
+Samuel Rodrigues Pereira;484.002.730-79;20180853;samuel.8429@ufj.edu.br;(64) 99229-7400;18/06/1992;75801-056;Medicina;Formado;2024;7,02;Jataí;13950016809
+Larissa Lima Oliveira;91507628340;20256344;larissa.7273@ufj.edu.br;(64) 99284-3353;04/04/1977;75805-225;Psicologia;Ativo;2025;6,64;Caiapônia;46207266292
+Lucas Silva Fernandes;776.029.914-19;20182979;lucas.6519@outlook.com;(64) 99381-9741;15/10/1986;75801-993;Agronomia;Ativo;2025;5,39;Rio Verde;55235617817
+Ana Alves Ferreira;192.061.363-30;20247278;ana.5216@gmail.com;(64) 98957-9122;01/07/1999;75809-999;Engenharia Florestal;Ativo;2021;5,31;Jataí;84449029502
+Mariana Gomes Soares;16440373439;20193318;mariana.6536@ufj.edu.br;(64) 99094-2774;11/05/1981;75807-758;Pedagogia;Ativo;2020;9,49;Jataí;02179821348
+Nicolas Ferreira Vieira;797.363.831-80;20247541;nicolas.2913@outlook.com;(64) 99395-6217;27/04/1993;75800-346;Agronomia;Ativo;2025;9,76;Jataí;79866177067
+Henrique Martins Soares;205.068.212-34;20203651;henrique.3678@hotmail.com;(64) 98671-3608;13/11/1978;75806-695;Engenharia Florestal;Ativo;2023;7,23;Goiânia;14692182192
+Karen Vieira Martins;908.984.369-82;20259817;karen.8887@hotmail.com;(64) 99604-9957;22/09/1975;75802-129;Ciência da Computação;Formado;2018;9,71;Serranópolis;38694842495
+Gustavo Barbosa Soares;114.578.870-02;20265830;gustavo.7241@discente.ufj.edu.br;(64) 98731-3933;21/07/1985;75808-411;Pedagogia;Ativo;2021;7,24;Serranópolis;20974619177
+Vinícius Fernandes Lopes;299.687.225-88;20247648;vinicius.9460@gmail.com;(64) 99011-1625;09/11/2003;75808-325;Biomedicina;Ativo;2020;8,09;Rio Verde;50405669579
+Bruno Silva Dias;48255442820;20231534;bruno.7557@outlook.com;(64) 98807-4213;18/04/1981;75805-846;Geografia;Ativo;2021;7,80;Rio Verde;89463389156
+Felipe Lima Oliveira;528.572.562-30;20255424;felipe.2825@ufj.edu.br;(64) 99937-4631;27/02/2006;75803-351;Biomedicina;Ativo;2023;4,61;Caiapônia;18655078468
+Karen Silva Barbosa; 744.303.491-18 ;20268529;karen.8403@outlook.com;(64) 98152-2854;02/08/1996;75809-495;Direito;Ativo;2026;9,00;Mineiros;93401536415
+João Almeida Souza; 531.325.936-99 ;20242371;joao.8603@discente.ufj.edu.br;(64) 98487-7983;25/01/1995;75805-046;Ciência da Computação;Desligado;2022;9,72;Rio Verde;14105276981
+Júlia Vieira Soares;092.704.523-01;20247404;julia.8640@outlook.com;(64) 99754-6706;15/01/1993;75802-911;Direito;Desligado;2026;8,85;Goiânia;60598678744
+Felipe Rodrigues Lopes;854.859.655-47;20260432;felipe.4729@gmail.com;(64) 99028-3111;29/08/1988;75809-932;Medicina;Desligado;2024;9,91;Jataí;20002453931
+Henrique Rodrigues Rocha;155.130.557-75;20184428;henrique.8558@gmail.com;(64) 99297-7974;03/12/1999;75802-698;Medicina;Ativo;2022;9,11;Caiapônia;96699727367
+Larissa Almeida Neuhaus;620.258.254-55;20207413;larissa.1150@outlook.com;(64) 98447-3832;27/09/2006;75808-827;Medicina;Trancado;2021;9,02;Rio Verde;39204910601
+Rafaela Pereira Carvalho;23875082702;20232956;rafaela.8508@discente.ufj.edu.br;(64) 99362-8471;09/12/1982;75802-921;Engenharia Florestal;Ativo;2023;5,56;Mineiros;84726290529
+Carla Soares Dias;683.160.827-21;20195850;carla.7690@gmail.com;(64) 98129-8490;02/11/2005;75803-203;Pedagogia;Formado;2021;9,55;Serranópolis;92052229993
+Gustavo Carvalho Ferreira;659.143.882-36;20210992;gustavo.2738@hotmail.com;(64) 99337-6958;06/07/2006;75803-808;Geografia;Formado;2026;5,22;Caiapônia;44617773264
+Henrique Silva Vieira;497.912.799-18;20237513;henrique.54@gmail.com;(64) 99169-3856;29/09/1994;75801-165;Ciência da Computação;Ativo;2025;8,56;Goiânia;13752988322
+Ana Dias Souza;56083200423;20252641;ana.8020@outlook.com;(64) 99660-8628;07/04/1998;75808-518;Geografia;Ativo;2021;8,16;Serranópolis;58523860030
+Isabela Gomes Pereira;199.517.152-22;20207531;isabela.9357@discente.ufj.edu.br;(64) 98046-3444;03/11/2003;75809-171;Geografia;Trancado;2018;4,55;Rio Verde;74830930967
+Carla Alves Dias;191.260.221-09;20207164;carla.2588@discente.ufj.edu.br;(64) 99775-8542;25/05/1993;75807-770;Direito;Ativo;2019;4,70;Goiânia;61220190725
+Matheus Neuhaus Soares;339.304.936-40;20229844;matheus.5536@gmail.com;(64) 99098-1219;14/08/2004;75802-466;Psicologia;Trancado;2019;4,90;Mineiros;21140868250
+Tatiane Dias Costa;294.620.935-04;20225871;tatiane.6244@discente.ufj.edu.br;(64) 99659-1020;17/08/1984;75809-610;Engenharia Florestal;Ativo;2025;8,94;Jataí;37124365858
+Lucas Martins Gomes;230.412.027-00;20187053;lucas.6931@discente.ufj.edu.br;(64) 98741-3653;02/07/1996;75803-570;Pedagogia;Ativo;2020;7,59;Jataí;71669063224
+Rafaela Rocha Souza;420.340.301-41;20182209;rafaela.5960@ufj.edu.br;(64) 99959-9132;26/04/2000;75807-377;Letras;Formado;2022;7,74;Mineiros;79554623471
+Eduarda Lima Almeida;108.018.103-29;20183492;eduarda.6769@outlook.com;(64) 98470-2644;26/02/1995;75806-282;Medicina;Ativo;2024;7,10;Caiapônia;08157129015
+Júlia Santos Almeida;80671307363;20223534;julia.1315@discente.ufj.edu.br;(64) 99665-5714;14/03/1991;75808-976;Psicologia;Ativo;2021;8,81;Rio Verde;13009625885
+Olívia Carvalho Moreira;470.318.053-76;20267955;olivia.3292@outlook.com;(64) 98824-3565;18/09/1994;75804-858;Letras;Formado;2024;8,94;Jataí;59183270004
+Mariana Carvalho Carvalho;59011079779;20267364;mariana.7667@discente.ufj.edu.br;(64) 99871-5133;03/09/1976;75800-766;Psicologia;Ativo;2026;8,61;Caiapônia;19490531520
+Isabela Barbosa Barbosa;949.769.873-96;20264938;isabela.1076@gmail.com;(64) 98948-8192;25/09/2005;75801-833;Letras;Ativo;2026;8,50;Jataí;66123740779
+Isabela Pereira Pereira;562.389.949-83;20254509;isabela.1876@outlook.com;(64) 98913-1240;02/01/1978;75804-169;Letras;Formado;2020;4,16;Goiânia;08782116020
+Larissa Dias Rocha;81359989889;20256639;larissa.7359@gmail.com;(64) 99837-2834;30/09/1978;75807-985;Ciência da Computação;Trancado;2026;7,02;Caiapônia;48018644822
+Beatriz Souza Almeida;588.397.857-60;20181511;beatriz.8842@gmail.com;(64) 98126-1420;22/08/1986;75808-047;Letras;Ativo;2025;8,00;Rio Verde;36914961128
+Pedro Dias Vieira;29688276936;20267854;pedro.7827@discente.ufj.edu.br;(64) 98547-1706;31/05/2001;75805-234;Medicina;Ativo;2019;8,74;Goiânia;15607832748
+Samuel Pereira Costa;517.962.409-66;20235264;samuel.4647@outlook.com;(64) 98770-7287;12/07/1999;75803-737;Psicologia;Desligado;2024;4,15;Goiânia;84217028516
+Eduarda Ferreira Ribeiro;364.882.089-34;20209098;eduarda.4366@outlook.com;(64) 98819-9727;02/04/2006;75808-233;Geografia;Ativo;2024;4,82;Mineiros;67287991609
+Carla Oliveira Gomes;19359236179;20210493;carla.3505@ufj.edu.br;(64) 99473-7678;07/01/1975;75805-191;Agronomia;Ativo;2022;5,93;Caiapônia;16502544724
+Daniel Barbosa Souza;034.409.661-00;20241609;daniel.7943@discente.ufj.edu.br;(64) 99581-9450;08/09/1980;75804-608;Biomedicina;Ativo;2026;7,78;Caiapônia;80678214174
+Nicolas Soares Souza;592.664.869-65;20266922;nicolas.8831@outlook.com;(64) 99648-5079;08/05/2006;75809-405;Geografia;Ativo;2022;9,58;Goiânia;94155945011
+Vinícius Rodrigues Neuhaus;207.536.051-04;20189225;vinicius.7783@discente.ufj.edu.br;(64) 98865-2013;09/03/1985;75809-550;Biomedicina;Formado;2021;6,53;Rio Verde;62189455906
+Pedro Silva Santos;;20265991;pedro.9388@hotmail.com;(64) 99652-3226;26/05/1988;75808-994;Geografia;Ativo;2018;5,76;Goiânia;64896676056
+Isabela Ferreira Silva;456.577.580-80;20254869;isabela.7392@hotmail.com;(64) 99572-6225;25/11/1984;75803-800;Biomedicina;Formado;2018;6,55;Rio Verde;54662265401
+Mariana Rocha Costa;530.062.212-57;20199943;mariana.4828@gmail.com;(64) 99972-8404;17/03/1994;75807-710;Pedagogia;Ativo;2020;8,58;Caiapônia;16011241158
+Isabela Fernandes Soares;008.017.986-04;20243071;isabela.8112@outlook.com;(64) 98261-4209;20/07/1978;75802-591;Geografia;Formado;2023;6,66;Jataí;47264261212
+Bruno Alves Soares;75365968042;20240450;bruno.9088@hotmail.com;(64) 99994-3765;13/07/1991;75804-970;Biomedicina;Ativo;2020;4,74;Caiapônia;38545400644
+Larissa Ribeiro Gomes;523.112.327-70;20217416;larissa.8812@outlook.com;(64) 99567-9048;07/08/2005;75809-751;Medicina;Ativo;2024;8,58;Rio Verde;42720388621
+Pedro Ribeiro Moreira;;20251159;pedro.1005@discente.ufj.edu.br;(64) 99242-7341;28/01/1986;75800-261;Engenharia Florestal;Trancado;2021;4,20;Caiapônia;35882493534
+Ana Santos Moreira;181.677.848-60;20188776;ana.6972@hotmail.com;(64) 98352-5568;26/05/1986;75804-938;Engenharia Florestal;Ativo;2024;4,32;Caiapônia;38517993781
+Ana Rocha Dias;539.128.788-03;20266647;ana.4195@outlook.com;(64) 99505-7324;27/11/2002;75809-593;Letras;Desligado;2026;7,09;Rio Verde;90457927147
+Matheus Rodrigues Lima;019.864.242-35;20206703;matheus.9131@gmail.com;(64) 99213-8365;20/04/1982;75808-241;Agronomia;Ativo;2019;4,91;Jataí;87062932880
+Júlia Vieira Fernandes;221.010.232-45;20180276;julia.276@discente.ufj.edu.br;(64) 99416-9552;24/04/1992;75807-444;Letras;Ativo;2018;7,05;Serranópolis;98761081435
+Mariana Oliveira Gomes;38453198012;20243253;mariana.4537@ufj.edu.br;(64) 99603-3265;30/09/1983;75805-316;Letras;Formado;2023;8,99;Jataí;00307620545
+Gustavo Vieira Martins;150.066.664-55;20192062;gustavo.1219@discente.ufj.edu.br;(64) 99853-7438;22/08/1991;75804-888;Medicina;Trancado;2021;9,92;Jataí;78516994970
+Rafaela Barbosa Silva;836.683.482-43;20229534;rafaela.8763@outlook.com;(64) 99156-7639;23/02/1982;75806-621;Pedagogia;Formado;2026;5,40;Goiânia;88891787915
+Ana Ribeiro Vieira;571.976.093-80;20196581;ana.374@discente.ufj.edu.br;(64) 98271-8071;21/06/2006;75805-465;Biomedicina;Ativo;2020;6,28;Mineiros;18095217558
+Karen Souza Almeida;412.746.921-80;20192657;karen.8887@outlook.com;(64) 98296-5592;14/02/1979;75809-729;Geografia;Ativo;2020;6,61;Rio Verde;22975891704
+Gustavo Neuhaus Ribeiro;21854570552;20237031;gustavo.8296@gmail.com;(64) 98005-3318;31/08/1980;75805-508;Ciência da Computação;Trancado;2018;9,63;Jataí;16356407232
+Isabela Lopes Ferreira;895.400.178-58;20265452;isabela.8475@gmail.com;(64) 98329-5289;02/03/2007;75807-246;Medicina;Ativo;2024;4,43;Caiapônia;50710580119
+Lucas Silva Barbosa;71152610597;20209807;lucas.7228@discente.ufj.edu.br;(64) 99681-3230;15/12/1983;75800-033;Pedagogia;Ativo;2024;7,56;Serranópolis;00741894854
+Henrique Rocha Rodrigues;876.989.365-97;20197236;henrique.9761@hotmail.com;(64) 98571-8736;08/03/1980;75806-856;Medicina;Desligado;2026;9,55;Goiânia;34813104502
+Lucas Fernandes Dias;321.743.574-53;20248684;lucas.3974@hotmail.com;(64) 99784-3480;14/11/1993;75808-061;Letras;Formado;2026;6,61;Serranópolis;67398344883
+Samuel Gomes Ferreira; 364.628.055-79 ;20186956;samuel.7309@ufj.edu.br;(64) 99898-5533;11/08/2006;75800-402;Engenharia Florestal;Ativo;2023;6,11;Mineiros;62392090855
+Daniel Santos Lopes;409.131.117-24;20246520;daniel.6365@discente.ufj.edu.br;(64) 99230-1312;20/05/1981;75805-824;Psicologia;Trancado;2025;8,09;Jataí;22069535412
+Ana Oliveira Dias;75950026055;20190346;ana.5244@discente.ufj.edu.br;(64) 98690-4515;10/04/2007;75802-928;Engenharia Florestal;Desligado;2022;6,64;Caiapônia;50740717327
+Vinícius Fernandes Santos;950.310.064-04;20268806;vinicius.3552@hotmail.com;(64) 99582-1199;13/02/1984;75809-121;Ciência da Computação;Ativo;2020;9,63;Rio Verde;60894118491
+Henrique Rocha Costa;928.553.595-03;20199203;henrique.758@hotmail.com;(64) 98794-2157;28/06/1976;75800-417;Pedagogia;Ativo;2018;7,86;Goiânia;96801867740
+Beatriz Moreira Pereira;842.339.449-27;20229147;beatriz.3696@discente.ufj.edu.br;(64) 98005-7432;05/01/1997;75807-386;Direito;Ativo;2018;5,31;Serranópolis;50173654262
+João Souza Almeida;290.292.334-19;20223388;joao.1570@discente.ufj.edu.br;(64) 98031-1523;17/08/2000;75800-658;Letras;Formado;2018;6,14;Jataí;88684302116
+Mariana Almeida Pereira;904.575.988-83;20239132;mariana.5306@outlook.com;(64) 99762-4048;08/12/1978;75802-607;Geografia;Trancado;2022;5,00;Jataí;33620275582
+Carla Lima Almeida;092.071.152-98;20209576;carla.9033@discente.ufj.edu.br;(64) 98370-4097;09/05/1994;75802-101;Geografia;Trancado;2020;4,41;Caiapônia;18970591611
+Rafaela Carvalho Alves;588.195.977-99;20201951;rafaela.1553@ufj.edu.br;(64) 99138-9466;29/12/1976;75800-768;Engenharia Florestal;Formado;2025;7,21;Serranópolis;93186928972
+Thiago Soares Lima;401.822.720-52;20187074;thiago.2920@outlook.com;(64) 98437-5825;27/01/1999;75802-640;Agronomia;Ativo;2020;4,35;Jataí;44743281165
+Tatiane Barbosa Moreira;02020304236;20208707;tatiane.2159@gmail.com;(64) 99468-8191;04/05/1997;75805-870;Direito;Ativo;2019;5,46;Serranópolis;30281650646
+Gabriela Silva Dias;059.377.756-51;20256619;gabriela.1582@outlook.com;(64) 99100-4674;03/12/1980;75801-700;Ciência da Computação;Ativo;2019;6,49;Serranópolis;17469029831
+Thiago Silva Lima;84196622917;20190637;thiago.3336@discente.ufj.edu.br;(64) 98859-8976;18/08/1975;75808-057;Engenharia Florestal;Ativo;2023;9,81;Goiânia;67063621986
+Lucas Ribeiro Santos; 444.076.634-05 ;20259253;lucas.3099@gmail.com;(64) 99162-7829;03/06/1990;75800-309;Geografia;Ativo;2025;5,14;Rio Verde;62611424362
+Gustavo Costa Rocha;542.188.087-75;20257872;gustavo.1617@outlook.com;(64) 99905-7677;13/08/1981;75803-741;Psicologia;Formado;2019;7,95;Caiapônia;64338532472
+Lucas Dias Santos;333.430.311-00;20227951;lucas.8677@ufj.edu.br;(64) 98830-1458;09/10/1991;75804-378;Pedagogia;Trancado;2024;9,50;Caiapônia;47576945353
+Nicolas Ribeiro Vieira;466.986.163-89;20216746;nicolas.2082@discente.ufj.edu.br;(64) 98362-6623;23/10/1987;75805-022;Biomedicina;Ativo;2018;7,44;Caiapônia;48152692559
+Mariana Martins Gomes;213.074.235-15;20257136;mariana.1954@hotmail.com;(64) 98371-7304;30/06/1980;75804-053;Psicologia;Ativo;2021;5,49;Rio Verde;61454307963
+Matheus Almeida Pereira;00817852247;20195761;matheus.1310@hotmail.com;(64) 99494-9994;13/01/1995;75801-938;Biomedicina;Ativo;2020;5,25;Serranópolis;42687447017
+Gabriela Rocha Ferreira;086.523.777-82;20197308;gabriela.9468@ufj.edu.br;(64) 98819-6307;30/03/1993;75803-199;Pedagogia;Ativo;2022;9,47;Serranópolis;05278105580
+Bruno Silva Rodrigues;221.425.731-42;20235760;bruno.443@outlook.com;(64) 98616-4714;24/09/2000;75801-787;Agronomia;Trancado;2026;8,84;Serranópolis;17203136955
+Júlia Rodrigues Soares;209.297.352-50;20228959;julia.5781@gmail.com;(64) 99862-4844;27/08/1981;75802-154;Pedagogia;Ativo;2021;9,36;Caiapônia;92045735323
+Nicolas Carvalho Oliveira;076.108.708-70;20204567;nicolas.6384@outlook.com;(64) 99019-2979;06/09/1997;75802-849;Agronomia;Ativo;2019;4,08;Jataí;26158388217
+Matheus Rocha Carvalho;484.673.574-52;20197173;matheus.2388@gmail.com;(64) 99986-4550;27/12/2005;75802-145;Direito;Formado;2026;4,10;Jataí;94425892225
+Mariana Santos Martins;95350637312;20188738;mariana.1889@outlook.com;(64) 98113-5449;19/10/1992;75807-282;Medicina;Formado;2018;6,91;Mineiros;38418520136
+Felipe Martins Dias;46397561518;20216287;felipe.7811@discente.ufj.edu.br;(64) 98740-6217;12/04/1986;75809-074;Direito;Desligado;2019;6,21;Goiânia;41195564091
+Tatiane Neuhaus Martins;395.787.520-08;20242542;tatiane.18@gmail.com;(64) 98037-5155;27/07/1982;75806-999;Direito;Ativo;2019;7,74;Serranópolis;71212413936
+Vinícius Martins Almeida;760.987.312-84;20235884;vinicius.8047@ufj.edu.br;(64) 98473-2309;01/01/2002;75802-135;Pedagogia;Ativo;2018;6,76;Mineiros;98897865339
+Júlia Moreira Gomes;91654308919;20263484;julia.5496@gmail.com;(64) 98477-3042;29/06/1981;75800-162;Medicina;Ativo;2023;9,05;Mineiros;76449747000
+Eduarda Carvalho Fernandes;448.676.497-83;20257736;eduarda.7385@hotmail.com;(64) 99812-2458;30/10/1993;75803-394;Engenharia Florestal;Ativo;2018;5,54;Mineiros;00635537309
+Gustavo Martins Lima;927.711.952-75;20254620;gustavo.6238@gmail.com;(64) 98657-4373;22/03/1977;75805-607;Pedagogia;Trancado;2020;6,21;Jataí;28276364315
+Vinícius Gomes Soares;895.965.466-35;20212507;vinicius.4901@hotmail.com;(64) 99543-5288;08/02/1988;75803-314;Psicologia;Formado;2022;7,67;Goiânia;99939344974
+Henrique Vieira Lima;408.822.309-80;20223016;henrique.8210@ufj.edu.br;(64) 98262-8815;16/06/2007;75803-589;Biomedicina;Ativo;2026;7,50;Mineiros;13210972021
+Pedro Santos Lopes; 853.465.579-03 ;20197289;pedro.2068@discente.ufj.edu.br;(64) 98500-1166;04/12/1976;75804-284;Geografia;Ativo;2022;6,29;Jataí;29390025121
+Gabriela Neuhaus Almeida;658.963.595-19;20262313;gabriela.7732@discente.ufj.edu.br;(64) 99137-8049;16/07/1978;75809-624;Agronomia;Desligado;2022;8,23;Caiapônia;85034236220
+Henrique Alves Gomes;246.310.437-68;20255949;henrique.6820@outlook.com;(64) 99518-7492;27/03/1999;75800-033;Biomedicina;Formado;2023;8,26;Rio Verde;94690217741
+Olívia Lima Alves;435.023.850-68;20201413;olivia.2663@outlook.com;(64) 99248-5592;08/12/1993;75806-346;Direito;Ativo;2023;8,38;Rio Verde;33282930202
+Karen Martins Vieira;330.303.346-35;20241400;karen.7234@discente.ufj.edu.br;(64) 99503-3012;25/01/2005;75806-802;Pedagogia;Ativo;2018;6,63;Goiânia;27995530245
+Gabriela Santos Oliveira;239.847.230-24;20208414;gabriela.4447@gmail.com;(64) 98095-3081;26/03/1999;75804-469;Medicina;Desligado;2018;4,55;Serranópolis;22240507648
+Olívia Neuhaus Souza;775.461.992-04;20214564;olivia.829@ufj.edu.br;(64) 98736-9873;14/03/1985;75808-893;Pedagogia;Ativo;2025;7,77;Mineiros;81225909566
+Beatriz Fernandes Gomes;823.733.791-39;20204419;beatriz.1643@gmail.com;(64) 98173-2408;11/02/1977;75801-543;Pedagogia;Desligado;2018;5,41;Mineiros;86901707403
+Vinícius Rodrigues Ribeiro;99452951796;20193372;vinicius.2838@gmail.com;(64) 98291-9064;24/05/1992;75804-255;Agronomia;Ativo;2020;4,98;Mineiros;42216265496
+Gabriela Alves Neuhaus;833.444.704-34;20245824;gabriela.8506@ufj.edu.br;(64) 99041-6416;12/07/1975;75804-475;Ciência da Computação;Formado;2018;9,16;Caiapônia;68519537749
+Júlia Ferreira Martins;329.563.427-03;20245274;julia.7778@hotmail.com;(64) 99627-3793;06/03/1982;75805-580;Direito;Ativo;2019;9,31;Mineiros;81292059229
+João Souza Oliveira; 630.295.596-37 ;20210486;joao.7151@gmail.com;(64) 98948-3525;20/12/2003;75806-176;Geografia;Trancado;2020;4,26;Goiânia;15498085133
+Gustavo Souza Pereira;004.983.211-50;20203170;gustavo.2497@discente.ufj.edu.br;(64) 99945-3832;03/06/1978;75805-767;Psicologia;Ativo;2019;8,27;Caiapônia;26868764019
+Daniel Soares Costa;80644200677;20203286;daniel.9349@outlook.com;(64) 99875-9156;02/11/1994;75808-491;Agronomia;Formado;2026;5,96;Serranópolis;66464196234
+Matheus Ferreira Souza;622.132.041-01;20185960;matheus.4668@gmail.com;(64) 99252-5144;10/11/1998;75803-814;Medicina;Ativo;2025;9,63;Caiapônia;11797269999
+Isabela Vieira Moreira;283.180.036-67;20235344;isabela.6724@discente.ufj.edu.br;(64) 99510-3754;05/09/2006;75800-063;Ciência da Computação;Ativo;2021;8,49;Caiapônia;53863105052
+Isabela Pereira Soares;805.826.929-89;20260145;isabela.1033@discente.ufj.edu.br;(64) 98923-7522;14/12/1998;75806-167;Pedagogia;Trancado;2021;9,15;Rio Verde;83896337618
+Karen Rocha Souza;862.671.368-17;20219938;karen.1790@discente.ufj.edu.br;(64) 99993-2218;08/07/1983;75802-679;Biomedicina;Formado;2021;9,40;Serranópolis;92188352791
+Rafaela Lopes Costa;067.761.065-33;20256284;rafaela.2746@discente.ufj.edu.br;(64) 99300-9818;12/06/1998;75801-876;Psicologia;Ativo;2019;7,73;Goiânia;97617815969
+Samuel Rocha Pereira;457.202.665-34;20232330;samuel.8756@ufj.edu.br;(64) 99564-3798;09/06/2002;75805-588;Medicina;Ativo;2025;5,22;Caiapônia;89925539460
+Beatriz Almeida Neuhaus;29907472905;20234002;beatriz.6941@outlook.com;(64) 98623-2031;23/08/1994;75809-633;Letras;Ativo;2026;4,02;Caiapônia;74748599464
+Carla Soares Alves;841.673.478-06;20262564;carla.5635@gmail.com;(64) 98816-9788;02/12/1998;75801-389;Psicologia;Trancado;2026;4,17;Mineiros;50928605210
+Felipe Martins Rodrigues;066.489.008-30;20203480;felipe.4442@outlook.com;(64) 99707-5139;31/01/1991;75808-106;Agronomia;Ativo;2026;7,44;Rio Verde;05748839974
+Gustavo Souza Fernandes;302.750.003-11;20186019;gustavo.5661@ufj.edu.br;(64) 99556-7607;27/07/1979;75809-909;Geografia;Ativo;2021;4,10;Mineiros;64184937846
+Olívia Vieira Santos;701.872.600-01;20194810;olivia.3353@ufj.edu.br;(64) 98762-3013;18/02/1977;75803-277;Psicologia;Ativo;2022;4,79;Caiapônia;06745686524
+Bruno Martins Rodrigues;215.599.672-18;20221343;bruno.6980@gmail.com;(64) 98377-3962;08/08/1980;75809-008;Engenharia Florestal;Ativo;2022;6,64;Jataí;47476484559
+Henrique Barbosa Carvalho; 138.350.712-03 ;20217679;henrique.5466@hotmail.com;(64) 98446-2665;16/06/1982;75809-057;Ciência da Computação;Trancado;2024;4,77;Rio Verde;11732772648
+Larissa Fernandes Neuhaus;58558522960;20267633;larissa.5011@gmail.com;(64) 99395-6673;11/04/1981;75805-103;Letras;Ativo;2026;5,97;Mineiros;91710508054
+Vinícius Oliveira Lima;447.353.524-06;20237456;vinicius.8675@hotmail.com;(64) 98229-8557;05/05/1980;75805-594;Psicologia;Trancado;2025;5,20;Mineiros;93053788033
+Daniel Soares Alves;133.892.608-03;20242185;daniel.8300@outlook.com;(64) 99821-3868;23/12/1999;75801-361;Direito;Ativo;2025;5,18;Mineiros;86251521746
+Karen Dias Alves;378.018.915-11;20235686;karen.7847@gmail.com;(64) 98599-5574;11/02/1992;75807-089;Pedagogia;Ativo;2024;9,60;Caiapônia;69143362999
+Isabela Martins Rocha;450.999.900-37;20194701;isabela.800@outlook.com;(64) 99219-6575;08/07/1996;75803-591;Ciência da Computação;Ativo;2021;9,00;Serranópolis;52118968442
+Larissa Gomes Martins;88499795765;20202373;larissa.9202@hotmail.com;(64) 99687-9032;27/09/1989;75809-356;Biomedicina;Ativo;2026;8,45;Caiapônia;02217978912
+João Soares Fernandes;97170598450;20214431;joao.5395@discente.ufj.edu.br;(64) 99617-5356;30/03/1984;75806-508;Direito;Ativo;2024;9,89;Jataí;12303885681
+Beatriz Oliveira Vieira;78145900948;20266073;beatriz.9395@gmail.com;(64) 99706-2726;22/12/1994;75807-590;Ciência da Computação;Ativo;2020;7,36;Goiânia;69335158807
+Gustavo Silva Dias; 260.119.391-39 ;20181367;gustavo.4083@outlook.com;(64) 98257-8771;15/10/1988;75802-661;Engenharia Florestal;Ativo;2021;8,34;Jataí;90858181045
+Bruno Rodrigues Gomes;73615873645;20232698;bruno.2301@ufj.edu.br;(64) 98161-4555;17/12/2005;75805-521;Geografia;Ativo;2021;5,25;Rio Verde;90058561547
+Matheus Pereira Oliveira;663.979.255-95;20195163;matheus.1669@ufj.edu.br;(64) 98594-5032;16/08/1992;75809-043;Direito;Formado;2021;6,83;Rio Verde;70289666053
+João Ferreira Soares;44161019700;20222379;joao.3364@hotmail.com;(64) 99096-5908;16/05/1993;75804-043;Engenharia Florestal;Desligado;2018;5,13;Caiapônia;80273042763
+Nicolas Rodrigues Soares;444.718.939-98;20221548;nicolas.3473@discente.ufj.edu.br;(64) 99178-7746;18/10/2000;75800-428;Pedagogia;Ativo;2018;7,42;Rio Verde;88498745513
+Beatriz Costa Fernandes;727.174.306-52;20252456;beatriz.9184@discente.ufj.edu.br;(64) 99615-2731;19/03/1992;75804-794;Ciência da Computação;Ativo;2021;7,54;Caiapônia;18738775833
+Gabriela Martins Gomes;704.130.909-65;20194774;gabriela.5729@gmail.com;(64) 99049-7867;15/01/1976;75802-558;Direito;Ativo;2023;5,59;Rio Verde;04123190577
+Eduarda Silva Lima;100.794.193-64;20200913;eduarda.4445@hotmail.com;(64) 99599-4935;16/09/1999;75801-060;Geografia;Ativo;2022;4,59;Serranópolis;22487098726
+Isabela Vieira Carvalho;25174224006;20214736;isabela.3515@gmail.com;(64) 98858-2633;03/11/1979;75808-848;Geografia;Ativo;2021;5,83;Caiapônia;61630702867
+Júlia Rocha Ferreira;20095366229;20189185;julia.9369@hotmail.com;(64) 98402-7705;23/05/1999;75809-031;Ciência da Computação;Ativo;2025;7,63;Jataí;01732590073
+Vinícius Almeida Oliveira;07221138621;20254235;vinicius.685@outlook.com;(64) 98967-2238;20/05/2004;75806-507;Direito;Ativo;2018;8,83;Mineiros;54617192817
+Ana Almeida Lima; 602.344.225-05 ;20198903;ana.1531@ufj.edu.br;(64) 98031-3360;10/05/1990;75802-219;Geografia;Ativo;2019;4,85;Serranópolis;09447726903
+Matheus Ferreira Carvalho;551.327.617-80;20258994;matheus.4926@outlook.com;(64) 98049-3194;16/02/1987;75805-847;Engenharia Florestal;Ativo;2023;4,67;Jataí;21191589126
+Samuel Martins Moreira;98647868650;20196633;samuel.3514@ufj.edu.br;(64) 98776-1963;08/06/1975;75808-538;Psicologia;Ativo;2022;4,14;Serranópolis;37819190749
+Tatiane Rodrigues Oliveira;006.983.692-20;20205871;tatiane.5351@gmail.com;(64) 98570-9852;25/01/1987;75808-447;Psicologia;Ativo;2018;7,03;Jataí;39865462202
+Carla Ferreira Alves;720.550.330-26;20187990;carla.347@discente.ufj.edu.br;(64) 99123-9503;28/11/1991;75803-812;Psicologia;Trancado;2024;6,72;Caiapônia;19008899114
+Daniel Martins Silva;;20192103;daniel.6309@outlook.com;(64) 99542-3494;18/07/1985;75802-701;Pedagogia;Ativo;2025;8,45;Caiapônia;89790608548
+Carla Fernandes Carvalho;463.000.998-14;20216350;carla.3600@gmail.com;(64) 98889-2945;05/05/1979;75803-975;Pedagogia;Ativo;2019;7,14;Jataí;51985458294
+Eduarda Silva Alves;015.353.466-47;20183928;eduarda.7325@hotmail.com;(64) 98768-5102;17/09/1987;75809-911;Psicologia;Formado;2024;6,65;Serranópolis;01082402818
+Eduarda Rodrigues Rocha;79402620842;20225436;eduarda.8215@discente.ufj.edu.br;(64) 99017-5293;24/11/2005;75805-926;Direito;Ativo;2023;7,82;Rio Verde;64235700412
+Vinícius Souza Fernandes;851.816.125-80;20225344;vinicius.9258@discente.ufj.edu.br;(64) 98587-7513;18/02/1980;75800-062;Pedagogia;Ativo;2021;4,33;Goiânia;60012838271
+Ana Oliveira Neuhaus;232.961.512-49;20183848;ana.4343@outlook.com;(64) 99464-7131;08/07/1975;75807-753;Letras;Ativo;2023;5,35;Serranópolis;44604227634
+Mariana Silva Souza;530.573.472-07;20214009;mariana.3858@hotmail.com;(64) 99143-7911;23/09/1978;75807-419;Biomedicina;Ativo;2023;8,54;Serranópolis;27267086665
+Júlia Martins Rodrigues;419.768.784-20;20261729;julia.4817@ufj.edu.br;(64) 98956-2319;17/09/2004;75802-592;Ciência da Computação;Ativo;2023;4,09;Goiânia;18489742235
+Isabela Alves Gomes;66821215634;20213132;isabela.9915@hotmail.com;(64) 98335-6847;09/07/1986;75809-804;Direito;Ativo;2024;7,96;Mineiros;41119738818
+Eduarda Almeida Pereira;;20267646;eduarda.7039@gmail.com;(64) 98628-4692;18/02/1990;75809-807;Psicologia;Ativo;2026;8,84;Serranópolis;18849680664
+Beatriz Silva Ribeiro;102.125.434-74;20190782;beatriz.3065@gmail.com;(64) 99767-1480;24/04/1980;75806-052;Psicologia;Ativo;2026;6,54;Rio Verde;72186003203
+Daniel Barbosa Almeida;999.011.400-56;20207506;daniel.4889@ufj.edu.br;(64) 99665-2913;18/10/1985;75801-768;Pedagogia;Trancado;2025;8,57;Caiapônia;60162590841
+Tatiane Rocha Gomes;785.501.137-43;20224659;tatiane.3671@hotmail.com;(64) 99085-3713;04/09/2006;75801-023;Pedagogia;Formado;2026;7,17;Goiânia;80727903716
+Daniel Carvalho Silva;819.722.399-88;20263065;daniel.6304@hotmail.com;(64) 98985-9034;30/05/1980;75808-202;Pedagogia;Ativo;2021;4,24;Goiânia;81024808557
+Rafaela Santos Silva;44323622198;20231210;rafaela.9595@discente.ufj.edu.br;(64) 99616-7298;09/01/2002;75806-564;Engenharia Florestal;Formado;2022;6,39;Goiânia;06751691395
+Júlia Neuhaus Rodrigues;01642610798;20181264;julia.3574@gmail.com;(64) 98745-1760;07/02/2004;75808-785;Psicologia;Formado;2020;5,69;Rio Verde;19839248481
+Henrique Silva Silva; 169.105.302-33 ;20193229;henrique.6044@discente.ufj.edu.br;(64) 98772-8803;14/04/2007;75805-781;Biomedicina;Desligado;2022;6,43;Rio Verde;39534811050
+Daniel Lima Lopes;278.961.573-06;20252326;daniel.5530@hotmail.com;(64) 99524-2821;19/02/1981;75808-788;Medicina;Formado;2025;5,98;Jataí;23959781554
+Eduarda Martins Rocha;97236024406;20237033;eduarda.6068@hotmail.com;(64) 98865-8578;07/01/1996;75802-037;Engenharia Florestal;Ativo;2019;4,16;Rio Verde;08715647837
+Matheus Neuhaus Santos;75438027404;20189554;matheus.4953@outlook.com;(64) 99733-6313;27/08/2006;75807-687;Direito;Ativo;2020;7,38;Mineiros;46862728840
+Olívia Carvalho Carvalho;07632713573;20207295;olivia.8996@ufj.edu.br;(64) 98974-7841;09/01/2006;75802-366;Geografia;Ativo;2026;6,59;Caiapônia;79060488693
+Felipe Santos Moreira;534.050.892-71;20242162;felipe.3287@outlook.com;(64) 98856-2373;07/09/1989;75809-874;Pedagogia;Ativo;2022;8,66;Mineiros;35670789775
+Lucas Lima Ferreira;190.384.227-17;20207532;lucas.6603@gmail.com;(64) 98932-4379;01/02/1983;75800-723;Direito;Ativo;2020;6,89;Jataí;17576917162
+Bruno Gomes Ferreira;851.448.698-58;20210499;bruno.540@hotmail.com;(64) 98359-2696;21/01/1994;75809-008;Agronomia;Ativo;2020;5,12;Rio Verde;69801426471
+Bruno Carvalho Fernandes;;20189365;bruno.7392@ufj.edu.br;(64) 99809-1316;09/09/1984;75801-409;Agronomia;Ativo;2018;9,33;Serranópolis;00493326724
+Isabela Martins Vieira;17294763844;20180698;isabela.8856@gmail.com;(64) 99961-1532;02/11/1992;75805-266;Ciência da Computação;Ativo;2023;7,69;Caiapônia;85193932727
+Felipe Fernandes Oliveira;91635049601;20187798;felipe.2065@ufj.edu.br;(64) 99471-7877;20/04/1995;75806-661;Engenharia Florestal;Formado;2025;9,18;Caiapônia;45397499507
+Gustavo Silva Soares;640.675.602-90;20185845;gustavo.8949@discente.ufj.edu.br;(64) 99362-2692;06/05/2000;75802-609;Ciência da Computação;Ativo;2019;9,42;Mineiros;39044890932
+Felipe Ribeiro Alves;20235102520;20265455;felipe.5439@hotmail.com;(64) 99747-1972;03/02/1980;75809-905;Agronomia;Desligado;2022;5,97;Serranópolis;03698884393
+Beatriz Pereira Alves;436.296.208-50;20183493;beatriz.5692@outlook.com;(64) 99529-9820;09/12/2003;75803-125;Direito;Formado;2022;8,52;Jataí;29075965999
+Eduarda Santos Souza;76317749515;20216419;eduarda.2632@discente.ufj.edu.br;(64) 99856-1243;22/03/1992;75802-609;Psicologia;Ativo;2021;9,41;Mineiros;91922671317
+Lucas Pereira Neuhaus;647.528.646-06;20193485;lucas.2334@discente.ufj.edu.br;(64) 99823-7975;27/05/1980;75807-828;Agronomia;Ativo;2020;7,96;Caiapônia;45240321153
+Karen Ribeiro Silva; 432.191.430-24 ;20247819;karen.7245@ufj.edu.br;(64) 99878-8552;10/08/2003;75802-267;Pedagogia;Ativo;2020;6,25;Serranópolis;42218834581
+Tatiane Ferreira Neuhaus;048.770.676-55;20255311;tatiane.3258@gmail.com;(64) 99803-4841;19/08/1982;75809-603;Biomedicina;Ativo;2019;6,15;Caiapônia;02578464085
+Larissa Soares Ribeiro;838.256.726-62;20202531;larissa.304@outlook.com;(64) 98545-7519;19/08/1996;75802-674;Geografia;Trancado;2023;5,83;Rio Verde;55196282225
+Ana Souza Fernandes;62472863926;20213023;ana.2963@discente.ufj.edu.br;(64) 98185-3777;16/04/1982;75803-944;Psicologia;Ativo;2020;7,56;Jataí;96627026604
+Karen Santos Vieira;321.740.039-96;20189813;karen.827@discente.ufj.edu.br;(64) 99177-4598;07/01/1986;75805-781;Agronomia;Ativo;2020;4,81;Mineiros;71193600608
+Eduarda Almeida Lopes;564.616.076-68;20197013;eduarda.6414@hotmail.com;(64) 98447-9613;29/12/2006;75805-010;Ciência da Computação;Ativo;2021;6,78;Rio Verde;46176231336
+Daniel Silva Rocha;944.164.231-28;20230998;daniel.5727@hotmail.com;(64) 99843-5713;20/03/1980;75803-470;Direito;Ativo;2024;7,14;Goiânia;60634942904
+Nicolas Oliveira Lopes; 518.870.179-09 ;20260674;nicolas.9260@gmail.com;(64) 98353-5911;13/04/2006;75802-042;Direito;Ativo;2021;6,67;Mineiros;41723456538
+Mariana Vieira Lima;025.485.362-54;20234790;mariana.9175@outlook.com;(64) 98084-5601;14/11/2005;75807-177;Agronomia;Ativo;2022;4,38;Jataí;09538557421
+Mariana Neuhaus Lima;99009378136;20214321;mariana.7011@discente.ufj.edu.br;(64) 98624-9007;18/01/2004;75806-754;Medicina;Ativo;2025;7,03;Caiapônia;44370661875
+Nicolas Lima Carvalho;263.681.541-44;20248087;nicolas.6117@outlook.com;(64) 99528-1549;06/09/1977;75802-463;Pedagogia;Formado;2020;7,46;Jataí;08450786043
+Lucas Carvalho Carvalho;03374698301;20207692;lucas.453@ufj.edu.br;(64) 98989-8209;13/11/2004;75803-022;Letras;Ativo;2019;7,29;Rio Verde;22667941908
+Olívia Soares Rocha;538.590.673-54;20255057;olivia.6804@gmail.com;(64) 98623-3771;28/03/2006;75808-710;Geografia;Formado;2026;8,54;Goiânia;05504922170
+Isabela Rocha Fernandes;186.706.632-79;20188020;isabela.1152@ufj.edu.br;(64) 99562-3668;02/12/2000;75800-485;Agronomia;Desligado;2020;8,60;Caiapônia;91982718265
+Beatriz Alves Pereira;708.649.426-72;20256980;beatriz.4793@gmail.com;(64) 98061-4379;17/03/2007;75809-548;Agronomia;Desligado;2019;8,05;Rio Verde;54901459967
+Ana Martins Barbosa;95873054932;20249533;ana.2670@hotmail.com;(64) 98475-9398;20/06/1987;75803-831;Ciência da Computação;Ativo;2019;6,80;Caiapônia;16780664315
+Larissa Soares Vieira;016.492.815-44;20180193;larissa.3282@ufj.edu.br;(64) 99586-1759;18/02/1980;75807-055;Geografia;Desligado;2024;7,78;Jataí;70308808172
+Mariana Rodrigues Soares;68244850043;20239984;mariana.2423@outlook.com;(64) 99039-6552;05/05/2000;75802-656;Pedagogia;Ativo;2019;4,45;Caiapônia;06919612766
+Eduarda Silva Fernandes;20391702602;20205509;eduarda.4344@hotmail.com;(64) 98551-4577;17/08/1989;75809-390;Direito;Ativo;2023;9,99;Serranópolis;70120424253
+Nicolas Barbosa Silva;237.530.284-28;20254694;nicolas.7404@ufj.edu.br;(64) 99685-1963;18/03/1986;75809-385;Pedagogia;Ativo;2022;5,45;Mineiros;24055364818
+Olívia Ribeiro Lima;364.882.159-81;20239214;olivia.8175@gmail.com;(64) 99060-7052;27/05/1987;75806-420;Direito;Desligado;2020;5,38;Jataí;66799864912
+Lucas Vieira Gomes;722.042.986-03;20204185;lucas.2726@ufj.edu.br;(64) 99154-3110;01/07/1975;75806-426;Letras;Ativo;2025;9,69;Caiapônia;96235699929
+Gustavo Barbosa Neuhaus;358.768.877-06;20239105;gustavo.3078@hotmail.com;(64) 99876-8107;22/07/1975;75804-124;Agronomia;Ativo;2020;4,29;Mineiros;93153983912
+Eduarda Martins Silva;;20188716;eduarda.4754@hotmail.com;(64) 98101-8641;22/11/1992;75802-860;Geografia;Trancado;2019;9,74;Mineiros;30491341038
+Thiago Vieira Lopes; 872.099.865-10 ;20267996;thiago.6297@hotmail.com;(64) 98327-3218;25/04/1988;75800-337;Geografia;Desligado;2020;4,33;Rio Verde;35309766919
+Isabela Fernandes Barbosa;980.568.201-32;20242109;isabela.5981@gmail.com;(64) 99286-1045;14/02/1995;75809-418;Letras;Ativo;2026;6,58;Mineiros;72404347412
+Karen Pereira Oliveira;795.610.077-11;20244994;karen.3228@gmail.com;(64) 98150-9131;07/09/1990;75800-231;Letras;Ativo;2020;9,80;Rio Verde;59991938733
+Olívia Santos Alves;24447489058;20215511;olivia.8093@ufj.edu.br;(64) 98052-8273;23/12/1998;75806-886;Direito;Trancado;2023;9,92;Jataí;76519170851
+Pedro Moreira Pereira;289.514.563-66;20213527;pedro.616@outlook.com;(64) 99666-2202;17/01/2000;75805-521;Ciência da Computação;Ativo;2026;8,45;Serranópolis;15744965391
+Mariana Santos Rocha;700.409.304-24;20221803;mariana.5117@discente.ufj.edu.br;(64) 99105-5526;29/10/1975;75803-618;Biomedicina;Ativo;2019;8,83;Jataí;39662038588
+Mariana Dias Lima;078.802.652-60;20259702;mariana.5546@discente.ufj.edu.br;(64) 99988-7260;03/09/1987;75806-726;Geografia;Ativo;2021;8,33;Mineiros;62303974408
+Rafaela Santos Carvalho;898.709.201-10;20258575;rafaela.1528@outlook.com;(64) 99718-5622;22/12/1984;75801-094;Agronomia;Ativo;2020;8,86;Goiânia;11584858052
+Thiago Martins Pereira;11960472275;20182371;thiago.5147@gmail.com;(64) 99230-8706;02/06/2005;75800-487;Pedagogia;Desligado;2023;8,27;Mineiros;70823171461
+Vinícius Vieira Costa;946.766.262-07;20212531;vinicius.5362@outlook.com;(64) 98769-1045;19/04/1991;75803-999;Ciência da Computação;Ativo;2024;4,44;Caiapônia;40257870368
+Mariana Santos Costa;063.066.360-21;20228623;mariana.731@gmail.com;(64) 99496-9698;04/10/2003;75801-662;Letras;Ativo;2018;7,74;Caiapônia;10390912030
+Eduarda Ribeiro Rodrigues;;20214379;eduarda.5563@gmail.com;(64) 99410-4277;21/08/1995;75805-582;Pedagogia;Ativo;2023;5,39;Jataí;92600986027
+Lucas Lopes Gomes;449.205.489-82;20216898;lucas.4684@hotmail.com;(64) 98461-9418;23/01/1979;75801-570;Ciência da Computação;Ativo;2019;8,31;Caiapônia;65583445662
+Felipe Barbosa Dias;179.705.660-30;20210767;felipe.6701@discente.ufj.edu.br;(64) 99660-7881;05/04/1981;75804-554;Letras;Ativo;2018;5,78;Serranópolis;26602351585
+Ana Oliveira Ribeiro;017.316.715-20;20235475;ana.894@hotmail.com;(64) 99078-8209;29/08/2000;75800-382;Direito;Ativo;2022;4,45;Rio Verde;95479406453
+Daniel Dias Costa;790.571.918-90;20263522;daniel.9440@outlook.com;(64) 98814-8122;21/06/1988;75806-594;Agronomia;Ativo;2024;9,31;Caiapônia;33597487680
+Lucas Dias Almeida;23771843081;20264199;lucas.1652@outlook.com;(64) 98380-3686;23/02/1976;75809-368;Letras;Ativo;2021;5,14;Rio Verde;97323964402
+Samuel Rodrigues Costa;26769924226;20237579;samuel.7766@gmail.com;(64) 99273-3612;15/01/1985;75808-888;Engenharia Florestal;Ativo;2018;4,82;Serranópolis;20914016933
+Beatriz Ferreira Soares;23471998209;20259705;beatriz.158@ufj.edu.br;(64) 98678-6260;09/10/1978;75805-862;Psicologia;Ativo;2020;9,38;Jataí;75699913831
+Ana Silva Moreira;433.226.227-11;20238903;ana.7668@ufj.edu.br;(64) 98447-4338;20/05/1978;75806-907;Biomedicina;Ativo;2018;9,73;Goiânia;47070385036
+Thiago Santos Costa;298.424.107-06;20218995;thiago.888@gmail.com;(64) 99838-9127;14/02/1987;75800-691;Letras;Ativo;2023;7,04;Goiânia;76259062003
+Júlia Martins Alves;564.614.974-63;20221295;julia.9758@ufj.edu.br;(64) 99322-4422;08/09/1979;75808-947;Agronomia;Desligado;2025;8,49;Caiapônia;49149860995
+Karen Silva Gomes;326.643.223-11;20257395;karen.4224@ufj.edu.br;(64) 98207-3142;11/07/1979;75802-735;Biomedicina;Ativo;2026;8,83;Jataí;15948534001
+Felipe Dias Almeida;223.984.742-59;20263489;felipe.2657@hotmail.com;(64) 98814-8554;10/08/1997;75807-065;Biomedicina;Trancado;2026;4,85;Rio Verde;37887058416
+Rafaela Santos Martins;349.564.799-64;20250317;rafaela.4450@ufj.edu.br;(64) 98050-6317;11/02/1998;75806-703;Pedagogia;Ativo;2024;5,16;Serranópolis;83097236108
+Bruno Vieira Rodrigues;662.016.555-90;20238932;bruno.8309@ufj.edu.br;(64) 99947-5551;29/10/1989;75807-681;Biomedicina;Desligado;2023;5,97;Mineiros;75124764000
+Mariana Soares Almeida;682.405.166-70;20226255;mariana.4193@hotmail.com;(64) 98218-3521;09/11/1982;75804-882;Psicologia;Ativo;2026;7,53;Goiânia;40233868608
+Beatriz Pereira Costa;017.036.309-04;20219098;beatriz.4397@gmail.com;(64) 99876-4476;30/12/1997;75806-062;Direito;Ativo;2023;8,39;Caiapônia;98309413490
+Tatiane Carvalho Rocha;97979724534;20200035;tatiane.9107@hotmail.com;(64) 98224-4436;07/04/1991;75806-624;Psicologia;Ativo;2022;5,91;Jataí;73567480957
+Larissa Rocha Pereira;059.802.602-93;20260870;larissa.4121@hotmail.com;(64) 98301-1725;18/06/1985;75801-362;Biomedicina;Ativo;2020;5,99;Mineiros;90734203197
+Matheus Almeida Lopes;67595141818;20235752;matheus.4389@outlook.com;(64) 99477-3604;14/01/1984;75800-512;Biomedicina;Trancado;2020;9,03;Mineiros;86841962332
+Nicolas Silva Neuhaus;869.427.674-76;20247679;nicolas.3447@discente.ufj.edu.br;(64) 99739-8265;20/08/1983;75800-393;Letras;Ativo;2021;7,94;Serranópolis;15181788242
+Mariana Ribeiro Costa;698.906.232-00;20240315;mariana.2376@gmail.com;(64) 99338-8762;04/05/1980;75807-639;Biomedicina;Desligado;2018;9,88;Rio Verde;37900654870
+Matheus Fernandes Lima;795.417.675-40;20221140;matheus.3328@outlook.com;(64) 99074-2268;07/06/1999;75808-639;Ciência da Computação;Formado;2021;6,78;Jataí;59157908945
+Rafaela Barbosa Moreira;268.384.887-01;20233873;rafaela.3374@outlook.com;(64) 98046-3548;04/10/1975;75807-408;Medicina;Ativo;2024;8,09;Rio Verde;19051881298
+Rafaela Rocha Martins;182.070.669-97;20184803;rafaela.1950@discente.ufj.edu.br;(64) 98931-3161;04/11/1984;75807-798;Direito;Ativo;2020;6,33;Caiapônia;33486497035
+Bruno Carvalho Lopes; 896.833.557-57 ;20181739;bruno.7986@ufj.edu.br;(64) 98483-2663;30/08/1982;75803-102;Engenharia Florestal;Ativo;2018;8,09;Mineiros;70521879938
+Isabela Moreira Lima;45883114172;20220444;isabela.7929@discente.ufj.edu.br;(64) 99334-2677;01/11/1981;75803-663;Engenharia Florestal;Formado;2021;6,40;Goiânia;15689109779
+Olívia Fernandes Santos;234.456.844-13;20234003;olivia.7760@outlook.com;(64) 99659-5807;10/02/1976;75803-839;Letras;Trancado;2024;9,72;Jataí;16329573783
+Daniel Ribeiro Vieira;572.927.318-56;20231577;daniel.9177@gmail.com;(64) 99455-1618;17/02/1981;75809-849;Medicina;Ativo;2023;9,53;Serranópolis;42332416518
+Lucas Rocha Neuhaus;39660734476;20230371;lucas.7725@hotmail.com;(64) 98796-3894;14/08/2007;75801-353;Geografia;Ativo;2022;7,90;Serranópolis;74916170502
+Felipe Oliveira Soares;698.141.344-22;20267509;felipe.7866@ufj.edu.br;(64) 99431-1959;20/08/2006;75809-261;Biomedicina;Ativo;2025;8,87;Mineiros;02928643302
+Nicolas Rocha Ribeiro;099.621.836-00;20229428;nicolas.7422@ufj.edu.br;(64) 98252-7185;21/08/1993;75806-445;Medicina;Ativo;2023;8,48;Rio Verde;42022234998
+Bruno Oliveira Alves;683.675.901-55;20242174;bruno.7421@outlook.com;(64) 98147-6364;19/09/1981;75804-282;Letras;Ativo;2022;4,16;Rio Verde;33517465642
+Thiago Martins Santos;63726319972;20226753;thiago.6258@outlook.com;(64) 99297-6486;20/12/1990;75809-776;Direito;Ativo;2025;8,11;Goiânia;41490038502
+Gustavo Costa Costa;34448672204;20249919;gustavo.8790@gmail.com;(64) 99172-1013;27/06/1988;75807-773;Agronomia;Desligado;2019;5,52;Mineiros;46157493251
+Daniel Lima Moreira;788.795.312-04;20181058;daniel.4753@discente.ufj.edu.br;(64) 99194-6279;21/10/1987;75803-451;Pedagogia;Ativo;2024;4,57;Rio Verde;08580018731
+João Alves Vieira;11436786215;20262746;joao.1712@discente.ufj.edu.br;(64) 98995-9986;25/06/1978;75808-467;Medicina;Ativo;2024;7,79;Mineiros;64257068026
+Tatiane Dias Alves;15423060001;20204207;tatiane.3208@discente.ufj.edu.br;(64) 98378-9228;14/05/1994;75805-662;Engenharia Florestal;Formado;2018;8,05;Rio Verde;24114206670
+Daniel Costa Oliveira;99201663323;20248066;daniel.2314@gmail.com;(64) 98277-3238;19/06/1987;75800-032;Engenharia Florestal;Ativo;2020;5,11;Rio Verde;05620190113
+Isabela Fernandes Gomes;91332528660;20195301;isabela.3527@gmail.com;(64) 98498-5164;19/01/1990;75806-695;Psicologia;Ativo;2021;5,83;Caiapônia;64497602498
+Nicolas Carvalho Alves;09536773465;20266752;nicolas.9395@outlook.com;(64) 99304-6906;15/12/1982;75809-483;Agronomia;Ativo;2019;6,01;Rio Verde;66559147625
+Thiago Pereira Rocha;966.414.753-28;20212664;thiago.6634@outlook.com;(64) 99429-7076;22/02/1982;75804-899;Pedagogia;Trancado;2022;9,54;Goiânia;65353896298
+Karen Neuhaus Pereira;36792415774;20190721;karen.2576@ufj.edu.br;(64) 99768-7854;25/10/1983;75808-953;Agronomia;Ativo;2021;9,64;Mineiros;68586390616
+Gustavo Fernandes Rodrigues;79399816176;20226463;gustavo.3689@outlook.com;(64) 98170-2663;28/08/1992;75808-671;Agronomia;Ativo;2019;4,18;Jataí;73726072014
+Samuel Barbosa Carvalho;808.264.931-30;20197277;samuel.2016@hotmail.com;(64) 98815-4218;24/07/2001;75804-801;Pedagogia;Ativo;2023;7,85;Rio Verde;92645633917
+Eduarda Neuhaus Vieira;940.369.481-56;20267525;eduarda.1809@gmail.com;(64) 99314-7776;07/07/2006;75806-735;Psicologia;Ativo;2019;7,72;Goiânia;06833539101
+Mariana Souza Ferreira;901.639.949-60;20184441;mariana.1342@gmail.com;(64) 98463-4794;18/03/1987;75804-220;Pedagogia;Formado;2024;9,00;Serranópolis;34814098410
+Carla Carvalho Lopes;014.811.604-35;20255804;carla.9681@discente.ufj.edu.br;(64) 99580-1408;18/02/1977;75804-671;Direito;Formado;2018;4,90;Caiapônia;66168019903
+João Rodrigues Souza;348.548.420-24;20207463;joao.5240@gmail.com;(64) 98152-7970;02/10/1977;75807-579;Medicina;Ativo;2019;5,23;Caiapônia;60157117132
+Thiago Moreira Souza;402.470.288-27;20265878;thiago.1456@hotmail.com;(64) 98188-2953;11/12/1980;75808-470;Psicologia;Ativo;2025;9,60;Jataí;93678576463
+Vinícius Oliveira Pereira;107.491.619-06;20217521;vinicius.2784@gmail.com;(64) 99313-3486;03/05/1980;75805-290;Ciência da Computação;Ativo;2021;4,49;Mineiros;35069626168
+Isabela Ribeiro Costa;52741025495;20243774;isabela.1075@ufj.edu.br;(64) 99195-9893;15/10/2001;75809-282;Biomedicina;Ativo;2023;6,56;Caiapônia;48993005195
+Nicolas Almeida Ribeiro;635.584.227-67;20263643;nicolas.1425@ufj.edu.br;(64) 98319-7385;17/02/1993;75802-778;Engenharia Florestal;Ativo;2018;5,55;Jataí;70014413068
+Larissa Carvalho Ferreira;87100668964;20187732;larissa.4465@discente.ufj.edu.br;(64) 98995-3221;21/01/1999;75802-007;Pedagogia;Ativo;2021;7,01;Jataí;15223282228
+Eduarda Gomes Silva;752.835.999-81;20218949;eduarda.533@discente.ufj.edu.br;(64) 98558-2511;01/10/1976;75808-274;Pedagogia;Ativo;2019;5,37;Jataí;13505357228
+Tatiane Rodrigues Silva;641.578.097-26;20248706;tatiane.3946@discente.ufj.edu.br;(64) 98261-9854;09/10/1975;75801-024;Psicologia;Ativo;2022;9,46;Serranópolis;53419528144
+Pedro Fernandes Carvalho;428.021.889-76;20209264;pedro.379@ufj.edu.br;(64) 98454-6641;29/04/1997;75808-657;Ciência da Computação;Ativo;2021;6,79;Caiapônia;12139743699
+Ana Costa Costa;575.994.084-87;20204454;ana.9445@discente.ufj.edu.br;(64) 99708-7866;14/01/2002;75806-580;Ciência da Computação;Ativo;2023;9,36;Caiapônia;98606106567
+Henrique Pereira Almeida;570.165.276-97;20192220;henrique.3658@ufj.edu.br;(64) 99359-2132;28/05/1988;75809-920;Biomedicina;Ativo;2023;5,32;Jataí;84376992964
+Isabela Gomes Almeida;725.084.232-38;20212837;isabela.2862@gmail.com;(64) 98617-9393;20/03/1975;75800-280;Medicina;Ativo;2020;5,85;Serranópolis;55369158557
+João Vieira Silva;796.024.257-76;20188052;joao.3928@gmail.com;(64) 98453-3365;02/11/2002;75805-691;Geografia;Ativo;2020;9,59;Jataí;58286304029
+Nicolas Martins Ferreira;991.721.742-85;20258674;nicolas.2284@gmail.com;(64) 98054-5948;26/11/1978;75806-475;Biomedicina;Formado;2020;9,43;Mineiros;39266937063
+Eduarda Ribeiro Santos;139.280.485-03;20180994;eduarda.3040@gmail.com;(64) 98092-7848;10/04/1979;75809-049;Medicina;Ativo;2021;5,27;Caiapônia;37971900002
+Júlia Vieira Rocha;162.256.471-55;20247387;julia.6046@hotmail.com;(64) 99986-6064;10/02/1975;75807-593;Geografia;Formado;2020;5,36;Mineiros;53231677814
+Karen Martins Gomes;437.019.453-90;20268824;karen.1720@discente.ufj.edu.br;(64) 99372-8395;19/05/1997;75806-992;Letras;Trancado;2023;4,35;Rio Verde;76120928157
+Samuel Santos Carvalho;902.231.167-85;20262059;samuel.8973@ufj.edu.br;(64) 98049-7330;23/03/2003;75807-647;Letras;Ativo;2021;4,81;Rio Verde;71859212684
+Larissa Soares Ribeiro;711.429.430-11;20185248;larissa.483@gmail.com;(64) 98928-6515;07/01/1986;75809-770;Biomedicina;Ativo;2020;9,24;Serranópolis;13246598669
+Gabriela Rodrigues Lopes;841.783.765-51;20254727;gabriela.1182@hotmail.com;(64) 99834-4445;30/06/1998;75802-042;Medicina;Ativo;2022;8,00;Jataí;65266426735
+Carla Rodrigues Lopes;45533756566;20230581;carla.7698@ufj.edu.br;(64) 98532-9666;18/10/1994;75808-300;Geografia;Ativo;2020;5,67;Caiapônia;45104625069
+Eduarda Vieira Carvalho; 851.206.276-25 ;20244512;eduarda.2948@outlook.com;(64) 99934-4791;02/05/1989;75800-628;Pedagogia;Ativo;2021;5,54;Mineiros;21291465022
+Thiago Alves Gomes;780.457.972-15;20228965;thiago.1914@outlook.com;(64) 98596-1850;03/08/1995;75800-208;Agronomia;Ativo;2026;4,80;Mineiros;78233720945
+Carla Moreira Martins;706.363.286-86;20206274;carla.81@discente.ufj.edu.br;(64) 98137-3266;18/10/1981;75800-841;Ciência da Computação;Formado;2026;5,75;Mineiros;26483336796
+Ana Soares Ferreira;896.713.605-64;20263901;ana.4158@outlook.com;(64) 99878-5686;04/07/1994;75809-136;Ciência da Computação;Ativo;2023;9,50;Mineiros;90132495193
+Lucas Santos Rocha;011.546.175-21;20249546;lucas.993@outlook.com;(64) 99797-1799;21/09/1984;75808-751;Biomedicina;Ativo;2018;5,72;Serranópolis;10404315668
+Karen Oliveira Dias;53814837401;20240041;karen.5248@hotmail.com;(64) 99035-1818;04/11/1983;75800-639;Ciência da Computação;Ativo;2024;7,10;Mineiros;64717784019
+Bruno Rodrigues Almeida;169.883.716-05;20192243;bruno.1758@hotmail.com;(64) 99056-7377;12/01/1994;75808-432;Medicina;Ativo;2025;8,96;Goiânia;75983326170
+Gustavo Costa Silva;835.345.819-54;20225583;gustavo.6923@hotmail.com;(64) 98900-3456;20/06/1999;75805-252;Engenharia Florestal;Desligado;2021;7,47;Caiapônia;82426621775
+Samuel Santos Oliveira;846.687.930-78;20206528;samuel.115@gmail.com;(64) 99615-9444;18/04/1990;75803-161;Pedagogia;Ativo;2024;6,58;Caiapônia;34515025285
+João Carvalho Souza;087.308.972-38;20181045;joao.7492@gmail.com;(64) 99137-3734;13/09/1996;75807-480;Pedagogia;Formado;2019;4,73;Caiapônia;42527863090
+Ana Almeida Oliveira;02423447396;20268841;ana.859@hotmail.com;(64) 99513-8920;11/01/2006;75807-480;Medicina;Trancado;2024;9,61;Serranópolis;99716596566
+Beatriz Almeida Carvalho;99683344054;20182289;beatriz.6017@gmail.com;(64) 98330-5612;17/03/1981;75806-698;Engenharia Florestal;Ativo;2025;7,74;Serranópolis;22191439070
+Lucas Moreira Gomes;360.157.911-10;20223090;lucas.618@discente.ufj.edu.br;(64) 98089-2134;21/10/1992;75802-429;Ciência da Computação;Ativo;2018;4,81;Mineiros;89347597833
+Karen Gomes Soares;357.192.149-68;20232811;karen.7743@outlook.com;(64) 98186-5131;30/03/1992;75803-993;Biomedicina;Formado;2024;9,12;Serranópolis;32031726652
+Beatriz Soares Rodrigues; 854.927.240-02 ;20185163;beatriz.573@gmail.com;(64) 98042-9947;18/07/1992;75800-088;Psicologia;Ativo;2024;8,74;Mineiros;19085432716
+Larissa Alves Neuhaus;33563693005;20191719;larissa.963@discente.ufj.edu.br;(64) 99479-1617;08/06/2001;75800-538;Geografia;Ativo;2019;7,32;Caiapônia;10480283541
+Karen Fernandes Barbosa;909.304.376-59;20235665;karen.1460@gmail.com;(64) 99577-7840;01/09/1992;75802-546;Ciência da Computação;Ativo;2019;4,84;Rio Verde;68159474705
+Júlia Pereira Oliveira;105.833.096-90;20245168;julia.3332@outlook.com;(64) 98917-9254;07/01/1988;75802-096;Biomedicina;Ativo;2019;8,48;Rio Verde;69376501676
+Pedro Moreira Souza;762.883.636-42;20251401;pedro.8627@hotmail.com;(64) 98050-2438;09/09/2007;75806-900;Direito;Ativo;2024;5,03;Rio Verde;26667880937
+Larissa Martins Oliveira;522.898.907-23;20218198;larissa.9525@outlook.com;(64) 98495-6209;15/05/2000;75808-108;Direito;Ativo;2025;6,88;Rio Verde;65976408385
+Gustavo Fernandes Silva; 141.716.578-22 ;20256377;gustavo.3097@outlook.com;(64) 98143-3278;23/06/2001;75805-888;Letras;Ativo;2019;7,21;Goiânia;11486005009
+Felipe Lima Lima;287.875.703-35;20264221;felipe.282@gmail.com;(64) 99207-4214;23/10/1975;75801-104;Direito;Ativo;2018;4,38;Caiapônia;60742906952
+Felipe Ferreira Pereira;693.180.620-36;20181787;felipe.8177@gmail.com;(64) 98040-3229;27/09/1986;75802-926;Letras;Ativo;2024;4,83;Serranópolis;97537405714
+João Martins Dias;567.406.873-90;20227433;joao.4989@hotmail.com;(64) 99924-7105;25/10/1984;75804-338;Medicina;Ativo;2024;9,38;Caiapônia;65834834835
+Larissa Fernandes Carvalho;673.664.853-06;20200218;larissa.490@ufj.edu.br;(64) 98968-6978;12/07/1998;75807-004;Biomedicina;Formado;2022;5,46;Serranópolis;69834436958
+Bruno Ribeiro Silva;450.509.284-43;20232545;bruno.7603@gmail.com;(64) 99500-1134;17/04/1977;75807-201;Psicologia;Ativo;2021;7,40;Serranópolis;77372954503
+Samuel Silva Oliveira;585.150.204-59;20225022;samuel.389@gmail.com;(64) 99964-2543;24/12/1988;75803-351;Agronomia;Formado;2020;9,45;Caiapônia;43379531112
+Henrique Dias Ribeiro;426.527.428-50;20236902;henrique.6240@gmail.com;(64) 99650-6635;24/12/1979;75800-536;Engenharia Florestal;Ativo;2026;5,15;Serranópolis;55451460919
+Henrique Costa Souza;45553706270;20242115;henrique.3065@outlook.com;(64) 99730-2763;25/08/1993;75807-204;Agronomia;Ativo;2024;4,57;Rio Verde;15756264126
+Ana Soares Lima;876.209.906-07;20254844;ana.3844@discente.ufj.edu.br;(64) 99235-8069;15/10/1985;75800-809;Agronomia;Formado;2023;9,70;Goiânia;70450599822
+Matheus Moreira Neuhaus;312.343.888-04;20185043;matheus.5065@outlook.com;(64) 98704-2481;30/06/2004;75804-665;Direito;Ativo;2023;7,65;Rio Verde;64502823134
+Eduarda Lopes Ribeiro;767.299.115-90;20218378;eduarda.9684@discente.ufj.edu.br;(64) 99532-5673;15/03/2003;75804-198;Medicina;Ativo;2021;7,88;Rio Verde;69531029771
+Matheus Rocha Souza; 629.179.265-62 ;20188418;matheus.7414@gmail.com;(64) 99755-3649;04/11/1997;75801-862;Letras;Ativo;2019;8,46;Serranópolis;87392219836
+Tatiane Oliveira Costa;767.105.298-19;20269449;tatiane.7402@ufj.edu.br;(64) 98002-8242;12/11/2003;75804-354;Geografia;Trancado;2019;6,24;Rio Verde;04450020268
+Henrique Fernandes Lopes;034.502.958-53;20232398;henrique.7425@ufj.edu.br;(64) 98096-4895;04/02/2004;75800-278;Ciência da Computação;Ativo;2021;5,64;Serranópolis;75418236881
+Bruno Oliveira Pereira;272.105.133-45;20216807;bruno.6158@discente.ufj.edu.br;(64) 98205-9937;05/12/1988;75802-152;Ciência da Computação;Ativo;2026;7,95;Rio Verde;53208316816
+Henrique Carvalho Silva;91736907832;20257661;henrique.5027@ufj.edu.br;(64) 98877-8899;06/04/1983;75800-043;Ciência da Computação;Ativo;2019;5,54;Serranópolis;10707163485
+Thiago Silva Rocha;951.237.085-96;20190607;thiago.1814@outlook.com;(64) 99543-2318;29/11/2002;75804-817;Psicologia;Ativo;2023;6,52;Goiânia;29655619276
+Pedro Oliveira Pereira;188.626.395-70;20232532;pedro.1755@gmail.com;(64) 99519-7581;14/02/1992;75807-556;Agronomia;Desligado;2023;6,18;Rio Verde;71388740223
+Matheus Rocha Moreira;461.446.627-31;20235608;matheus.3365@gmail.com;(64) 98001-5863;02/07/2005;75801-073;Pedagogia;Ativo;2019;8,11;Rio Verde;15248319686
+Gabriela Carvalho Lima;465.689.698-50;20243312;gabriela.367@gmail.com;(64) 98772-4790;18/02/1975;75800-284;Biomedicina;Ativo;2021;6,41;Rio Verde;15922912706
+Karen Barbosa Pereira;04062911876;20239200;karen.2800@gmail.com;(64) 99051-3570;06/08/1987;75807-127;Biomedicina;Ativo;2019;7,22;Goiânia;96075789849
+Pedro Gomes Vieira;990.522.171-90;20194467;pedro.4583@outlook.com;(64) 99748-7704;22/01/1990;75806-364;Biomedicina;Trancado;2026;7,72;Serranópolis;10617356316
+Gabriela Souza Ferreira;557.261.694-09;20259796;gabriela.6735@gmail.com;(64) 98999-9308;09/03/1978;75801-587;Agronomia;Ativo;2018;6,35;Rio Verde;01307167532
+Daniel Martins Pereira;361.317.985-75;20215095;daniel.9486@discente.ufj.edu.br;(64) 99544-1743;04/12/1988;75809-854;Ciência da Computação;Ativo;2020;7,61;Serranópolis;45858356399
+Samuel Souza Rodrigues;439.225.517-42;20215694;samuel.1152@outlook.com;(64) 99434-4018;22/06/1989;75808-901;Medicina;Ativo;2022;8,99;Goiânia;21236018639
+Vinícius Lima Ribeiro;38453156360;20186910;vinicius.9891@gmail.com;(64) 98017-8705;25/10/2001;75806-533;Engenharia Florestal;Trancado;2018;7,90;Goiânia;45987240899
+Felipe Moreira Souza;351.668.113-64;20208284;felipe.7718@gmail.com;(64) 99913-8025;25/04/1995;75800-489;Direito;Ativo;2021;8,24;Jataí;24222419830
+Nicolas Dias Pereira;36540181493;20218035;nicolas.4408@gmail.com;(64) 98607-5435;19/12/1981;75800-161;Psicologia;Ativo;2023;4,04;Caiapônia;47651186156
+Isabela Silva Barbosa;414.753.989-05;20188513;isabela.3164@ufj.edu.br;(64) 98079-6241;14/12/1988;75802-307;Engenharia Florestal;Desligado;2018;7,05;Rio Verde;61103565942
+Gustavo Vieira Vieira;023.766.696-00;20258636;gustavo.2848@gmail.com;(64) 99167-6684;26/06/1985;75803-550;Letras;Ativo;2022;4,56;Jataí;83909342424
+Ana Martins Carvalho;834.633.488-53;20259234;ana.3779@gmail.com;(64) 98527-4419;14/03/1996;75805-104;Biomedicina;Ativo;2022;8,39;Caiapônia;65424382692
+Samuel Costa Costa;;20215256;samuel.3355@hotmail.com;(64) 99681-1355;28/11/2000;75805-167;Biomedicina;Ativo;2026;8,84;Mineiros;94703969645
+Gabriela Costa Barbosa;76504718881;20206399;gabriela.84@discente.ufj.edu.br;(64) 99560-6574;16/04/1987;75802-563;Biomedicina;Desligado;2021;9,61;Mineiros;96686679899
+Isabela Almeida Silva;170.690.149-61;20237712;isabela.1354@discente.ufj.edu.br;(64) 98053-4520;27/06/1998;75804-815;Pedagogia;Ativo;2024;6,88;Mineiros;66505188601
+Mariana Lopes Dias;92343596905;20247780;mariana.5378@discente.ufj.edu.br;(64) 99808-5558;17/07/1989;75800-661;Engenharia Florestal;Formado;2024;9,14;Caiapônia;37540242861
+Pedro Moreira Fernandes;571.402.503-24;20250636;pedro.5313@ufj.edu.br;(64) 98876-3825;19/11/1991;75804-526;Medicina;Ativo;2021;7,10;Mineiros;93680635853
+Ana Neuhaus Oliveira;;20190415;ana.2325@ufj.edu.br;(64) 99124-7182;18/12/2001;75805-086;Geografia;Ativo;2018;8,55;Serranópolis;85277586703
+Mariana Costa Carvalho;36344439440;20232817;mariana.8344@outlook.com;(64) 98773-5007;08/06/1985;75801-550;Medicina;Ativo;2020;5,18;Mineiros;76170731744
+Lucas Almeida Almeida;262.636.785-00;20185392;lucas.8356@outlook.com;(64) 99846-9001;30/03/1997;75804-802;Pedagogia;Desligado;2023;7,68;Serranópolis;43485295377
+Thiago Lima Silva;376.768.740-25;20214752;thiago.2472@discente.ufj.edu.br;(64) 99962-8864;23/11/1993;75807-363;Medicina;Ativo;2025;6,10;Mineiros;11573309900
+Larissa Moreira Santos;406.565.823-32;20218077;larissa.4325@hotmail.com;(64) 98500-9607;17/12/1989;75806-374;Agronomia;Ativo;2020;9,48;Serranópolis;26600047091
+Carla Santos Neuhaus;49561199840;20254409;carla.9702@ufj.edu.br;(64) 99707-6150;09/08/1978;75801-560;Medicina;Ativo;2023;7,01;Serranópolis;74661447761
+Rafaela Rocha Rocha;704.796.668-49;20199301;rafaela.269@hotmail.com;(64) 99458-3181;19/07/1991;75806-351;Geografia;Ativo;2018;7,16;Caiapônia;14233029276
+João Silva Costa;73986221476;20187182;joao.5819@discente.ufj.edu.br;(64) 98442-2445;11/11/1998;75806-385;Ciência da Computação;Ativo;2022;6,71;Rio Verde;38914785247
+João Gomes Rodrigues;;20222901;joao.9933@hotmail.com;(64) 98577-2689;01/10/1975;75802-938;Agronomia;Formado;2025;7,87;Mineiros;18664774131
+Gabriela Ribeiro Oliveira;302.585.346-80;20221717;gabriela.8767@discente.ufj.edu.br;(64) 98715-4441;25/11/2002;75808-794;Biomedicina;Ativo;2020;8,16;Goiânia;89559909841
+Felipe Fernandes Martins;816.759.238-33;20206939;felipe.1600@outlook.com;(64) 98451-6096;20/11/1998;75809-093;Biomedicina;Formado;2018;8,39;Rio Verde;81463429242
+Daniel Moreira Barbosa;973.091.218-13;20221208;daniel.2545@ufj.edu.br;(64) 99852-4165;29/03/1988;75801-089;Psicologia;Trancado;2019;5,18;Jataí;55530153030
+Thiago Gomes Gomes;;20237796;thiago.8739@discente.ufj.edu.br;(64) 99375-2635;16/02/1977;75809-909;Letras;Ativo;2026;5,82;Mineiros;57663454182
+Vinícius Vieira Souza;99452064196;20261018;vinicius.1697@discente.ufj.edu.br;(64) 98858-2714;02/03/2006;75806-656;Letras;Ativo;2019;4,10;Serranópolis;82242168268
+Eduarda Rodrigues Dias;75626996230;20183994;eduarda.8678@gmail.com;(64) 99293-5439;10/04/1997;75809-818;Medicina;Trancado;2018;6,07;Rio Verde;25722870322
+Ana Santos Rocha;485.972.438-05;20240696;ana.2010@gmail.com;(64) 99249-6728;18/12/1978;75804-342;Direito;Formado;2018;5,99;Caiapônia;02860604802
+Thiago Ferreira Lima;;20227004;thiago.4932@ufj.edu.br;(64) 98539-8391;26/11/1992;75809-989;Engenharia Florestal;Ativo;2018;5,54;Jataí;89856643016
+Karen Rocha Ribeiro;238.878.887-07;20229927;karen.5704@ufj.edu.br;(64) 99427-4893;28/04/1978;75803-398;Ciência da Computação;Ativo;2020;9,31;Rio Verde;90113860479
+Isabela Dias Almeida;199.038.035-24;20195892;isabela.4210@outlook.com;(64) 99201-6286;27/09/2007;75803-573;Direito;Desligado;2022;5,85;Caiapônia;14790534728
+Henrique Vieira Ribeiro;673.095.326-86;20244674;henrique.138@outlook.com;(64) 98523-9364;12/03/1998;75806-834;Biomedicina;Trancado;2024;9,01;Mineiros;62925822828
+Ana Souza Soares;35306885683;20250146;ana.4892@ufj.edu.br;(64) 98993-7709;02/09/2003;75807-514;Ciência da Computação;Ativo;2024;5,67;Caiapônia;37449597521
+Henrique Ribeiro Rocha;75559289736;20215984;henrique.8815@ufj.edu.br;(64) 99977-5529;26/11/1978;75801-722;Psicologia;Desligado;2024;8,10;Rio Verde;67511997645
+Henrique Lima Barbosa;515.641.967-47;20249387;henrique.9821@ufj.edu.br;(64) 98486-1130;27/03/1977;75809-978;Agronomia;Ativo;2026;8,91;Jataí;16301597224
+Eduarda Rodrigues Soares;83492766811;20186398;eduarda.9311@outlook.com;(64) 99569-5162;21/07/1994;75800-977;Medicina;Formado;2026;9,82;Mineiros;03348015373
+Lucas Soares Martins;715.544.605-06;20212118;lucas.9607@gmail.com;(64) 99827-7438;01/11/1976;75809-911;Letras;Ativo;2022;9,59;Goiânia;27205364991
+Daniel Barbosa Moreira;85672850200;20191205;daniel.5865@hotmail.com;(64) 99479-4563;28/12/1999;75803-881;Ciência da Computação;Ativo;2025;6,04;Mineiros;82126264395
+Mariana Lopes Rocha;460.789.075-81;20190772;mariana.9227@outlook.com;(64) 99921-2639;27/03/2002;75808-066;Pedagogia;Ativo;2023;4,41;Caiapônia;44149253164
+Vinícius Fernandes Ferreira;385.974.776-28;20225941;vinicius.6223@hotmail.com;(64) 99192-1601;05/08/1996;75800-370;Engenharia Florestal;Ativo;2022;7,89;Serranópolis;34368771569
+Felipe Rodrigues Neuhaus;;20256318;felipe.4362@outlook.com;(64) 99758-1880;02/11/1996;75806-969;Agronomia;Ativo;2019;6,07;Mineiros;97710011547
+Olívia Pereira Gomes;431.487.225-07;20227878;olivia.7682@outlook.com;(64) 98689-7574;02/06/1986;75801-228;Engenharia Florestal;Ativo;2025;5,85;Goiânia;85573952328
+Lucas Ribeiro Ribeiro;957.947.581-47;20265671;lucas.6707@ufj.edu.br;(64) 98090-3545;25/10/1998;75804-643;Medicina;Trancado;2024;5,01;Rio Verde;47040714697
+Larissa Moreira Souza;79734185551;20254960;larissa.5581@discente.ufj.edu.br;(64) 99061-4551;25/05/1997;75804-381;Letras;Ativo;2025;4,15;Caiapônia;61017590017
+Gustavo Santos Martins;490.786.928-20;20220973;gustavo.5151@discente.ufj.edu.br;(64) 98814-3557;05/12/1979;75805-592;Agronomia;Ativo;2024;6,67;Serranópolis;35367355896
+Bruno Lopes Santos;288.341.335-52;20193955;bruno.3186@outlook.com;(64) 98014-2219;17/03/1987;75803-048;Geografia;Ativo;2022;4,99;Serranópolis;49366357967
+Beatriz Oliveira Moreira;03007356504;20253494;beatriz.2522@ufj.edu.br;(64) 99688-1412;15/01/1998;75802-997;Engenharia Florestal;Ativo;2024;5,42;Serranópolis;79412886691
+Carla Rodrigues Dias;32142526152;20194182;carla.9604@ufj.edu.br;(64) 99617-9954;17/06/2000;75802-863;Engenharia Florestal;Formado;2022;6,37;Mineiros;74465325544
+Carla Souza Soares;85136738030;20224319;carla.2375@discente.ufj.edu.br;(64) 98422-9845;01/07/1979;75809-221;Pedagogia;Formado;2024;7,08;Jataí;84714622014
+Matheus Soares Pereira;54011272868;20207139;matheus.6386@discente.ufj.edu.br;(64) 98400-1026;17/10/1997;75807-899;Letras;Formado;2025;9,45;Jataí;90676183762
+Gustavo Barbosa Ribeiro;;20235190;gustavo.7919@discente.ufj.edu.br;(64) 99303-7816;28/04/1983;75801-510;Direito;Ativo;2026;7,14;Caiapônia;68041869303
+Matheus Ferreira Martins;564.967.419-13;20260330;matheus.1375@ufj.edu.br;(64) 98075-6290;16/03/2007;75803-623;Ciência da Computação;Ativo;2022;8,78;Caiapônia;09703425197
+Matheus Santos Souza;589.136.829-31;20231283;matheus.7621@discente.ufj.edu.br;(64) 98946-5542;09/11/1982;75801-983;Engenharia Florestal;Formado;2019;7,59;Serranópolis;62526022169
+Gustavo Silva Fernandes;754.802.933-03;20228241;gustavo.8943@gmail.com;(64) 99548-9249;15/05/1988;75803-698;Geografia;Ativo;2018;6,45;Goiânia;35174546935
+Daniel Silva Ferreira;401.283.319-76;20223308;daniel.6033@outlook.com;(64) 99948-8900;26/05/2000;75809-012;Agronomia;Ativo;2025;4,60;Goiânia;17030568709
+João Oliveira Rodrigues;60516483803;20257410;joao.5265@gmail.com;(64) 98489-8343;11/04/1992;75808-265;Medicina;Trancado;2025;8,58;Goiânia;77600643459
+Thiago Moreira Almeida;317.303.324-80;20256040;thiago.6894@ufj.edu.br;(64) 98682-9189;04/11/1986;75805-119;Ciência da Computação;Ativo;2022;9,38;Jataí;94731815605
+João Ferreira Lopes;99594761113;20194090;joao.849@ufj.edu.br;(64) 99952-8744;04/08/1992;75804-902;Pedagogia;Ativo;2023;6,51;Goiânia;28972269348
+Karen Lima Dias;;20206636;karen.9512@discente.ufj.edu.br;(64) 99246-9314;26/07/1986;75806-541;Engenharia Florestal;Trancado;2018;9,06;Goiânia;99261382687
+Bruno Barbosa Almeida;779.570.399-28;20233250;bruno.2374@ufj.edu.br;(64) 98456-9142;05/01/1996;75809-188;Pedagogia;Ativo;2019;4,33;Goiânia;35128962206
+Samuel Rocha Ferreira;23330239964;20210118;samuel.4142@hotmail.com;(64) 98776-1369;29/12/1992;75800-854;Letras;Ativo;2022;8,25;Serranópolis;06952357865
+Beatriz Rodrigues Barbosa; 285.370.064-08 ;20213267;beatriz.8710@outlook.com;(64) 98688-5706;07/11/1998;75807-798;Engenharia Florestal;Ativo;2019;9,77;Serranópolis;80425542805
+Henrique Almeida Carvalho;425.507.868-82;20249472;henrique.7327@outlook.com;(64) 98812-1449;12/06/2005;75802-043;Agronomia;Trancado;2020;5,01;Rio Verde;17019586639
+Beatriz Vieira Dias;79872873186;20212977;beatriz.2590@hotmail.com;(64) 99162-6935;02/05/1993;75802-590;Medicina;Ativo;2024;5,86;Jataí;05102874512
+Ana Rodrigues Dias;01754541674;20216100;ana.8690@ufj.edu.br;(64) 99268-3252;16/07/2004;75801-056;Psicologia;Ativo;2020;9,25;Mineiros;01526974420
+Henrique Neuhaus Martins;85483309537;20246543;henrique.8094@gmail.com;(64) 99847-4897;24/11/2005;75808-221;Letras;Ativo;2018;6,56;Jataí;45792326714
+Gustavo Dias Fernandes;197.015.019-00;20236660;gustavo.8142@outlook.com;(64) 99734-8919;08/01/2005;75802-028;Geografia;Ativo;2019;7,43;Jataí;18285233297
+Ana Lima Vieira;379.582.915-15;20250192;ana.6104@hotmail.com;(64) 99660-3046;20/06/1978;75806-862;Agronomia;Formado;2025;4,50;Caiapônia;20757414248
+Thiago Almeida Pereira;262.591.883-74;20189186;thiago.2923@hotmail.com;(64) 99337-8697;22/08/2007;75807-241;Letras;Trancado;2025;6,88;Mineiros;43435497872
+Vinícius Martins Ribeiro;564.380.299-63;20186144;vinicius.3719@hotmail.com;(64) 99900-9748;13/01/2004;75800-656;Psicologia;Ativo;2025;7,49;Goiânia;00094091657
+Henrique Lopes Carvalho;26622549206;20184332;henrique.3627@ufj.edu.br;(64) 99601-4783;19/05/1977;75809-778;Medicina;Trancado;2022;9,54;Serranópolis;01527311722
+Mariana Gomes Oliveira;56900184227;20260003;mariana.3659@gmail.com;(64) 98675-9642;30/03/1987;75807-820;Psicologia;Ativo;2026;7,82;Serranópolis;59667715390
+Thiago Ferreira Ferreira;247.365.003-95;20198776;thiago.9924@outlook.com;(64) 98032-1621;17/07/2006;75800-442;Psicologia;Formado;2024;4,41;Serranópolis;44278735540
+Júlia Gomes Ferreira;169.792.067-53;20227668;julia.4395@outlook.com;(64) 98460-4218;18/09/1988;75803-700;Geografia;Ativo;2018;5,66;Rio Verde;92528783573
+Henrique Soares Souza;307.345.330-04;20203696;henrique.3778@ufj.edu.br;(64) 98635-2662;07/01/1983;75802-300;Pedagogia;Desligado;2018;7,80;Caiapônia;53720335051
+Mariana Santos Rodrigues;25107155502;20250034;mariana.8179@discente.ufj.edu.br;(64) 99646-5370;11/06/2003;75800-279;Direito;Ativo;2022;9,68;Goiânia;41199255125
+Henrique Soares Santos;819.135.053-08;20220640;henrique.4170@discente.ufj.edu.br;(64) 99262-8707;09/12/1979;75805-708;Pedagogia;Formado;2023;6,15;Jataí;66328246306
+Daniel Neuhaus Carvalho;18563520059;20240057;daniel.7150@discente.ufj.edu.br;(64) 98640-1680;21/12/1987;75802-056;Engenharia Florestal;Ativo;2024;7,01;Mineiros;69771433608
+Bruno Neuhaus Vieira;01461039207;20243647;bruno.8422@outlook.com;(64) 99025-2608;17/02/1999;75809-212;Ciência da Computação;Ativo;2024;7,94;Goiânia;38816878518
+Matheus Ribeiro Carvalho;050.965.688-90;20201012;matheus.6239@ufj.edu.br;(64) 98360-9585;15/07/1976;75800-490;Direito;Trancado;2020;8,94;Serranópolis;81472373564
+Ana Almeida Soares;08306978960;20256544;ana.9343@hotmail.com;(64) 98211-5182;20/07/1990;75804-622;Biomedicina;Ativo;2025;9,35;Mineiros;67490668867
+Lucas Oliveira Fernandes;711.645.605-81;20267665;lucas.9965@hotmail.com;(64) 99681-7589;18/04/1984;75804-254;Medicina;Ativo;2025;5,26;Rio Verde;00258565337
+Júlia Lopes Lopes;031.678.719-11;20201087;julia.6820@discente.ufj.edu.br;(64) 98760-5639;24/07/1999;75807-689;Direito;Ativo;2019;4,86;Serranópolis;02545500549
+Bruno Soares Neuhaus;998.397.673-05;20248213;bruno.8365@ufj.edu.br;(64) 98276-6076;08/12/1991;75801-401;Agronomia;Ativo;2022;5,49;Rio Verde;00091435294
+Vinícius Pereira Silva;417.996.546-13;20230788;vinicius.2510@outlook.com;(64) 99268-9135;04/02/2006;75803-367;Medicina;Ativo;2024;4,94;Mineiros;27560022302
+Henrique Gomes Santos;771.251.589-19;20185698;henrique.4309@discente.ufj.edu.br;(64) 99890-9463;21/03/2003;75802-790;Biomedicina;Formado;2018;6,02;Goiânia;66081239278
+Samuel Gomes Lima;909.863.615-26;20198420;samuel.7770@ufj.edu.br;(64) 99252-6291;30/09/1999;75804-310;Psicologia;Ativo;2020;4,96;Mineiros;82488631373
+Olívia Oliveira Gomes;311.802.669-35;20195962;olivia.4328@discente.ufj.edu.br;(64) 99237-5072;12/01/2005;75809-418;Ciência da Computação;Ativo;2018;5,58;Jataí;89119925692
+João Neuhaus Lopes;834.103.414-04;20192220;joao.3254@discente.ufj.edu.br;(64) 99056-2698;22/12/1979;75808-648;Medicina;Ativo;2023;9,53;Serranópolis;32517904470
+Rafaela Ribeiro Carvalho;;20216030;rafaela.792@ufj.edu.br;(64) 98928-2639;10/04/1988;75808-469;Biomedicina;Ativo;2018;5,19;Mineiros;56457227579
+Isabela Santos Almeida;033.744.999-61;20248847;isabela.7379@discente.ufj.edu.br;(64) 99237-4762;28/01/1986;75809-109;Agronomia;Ativo;2022;4,53;Serranópolis;64106032675
+Henrique Oliveira Moreira;057.631.010-73;20249968;henrique.9882@ufj.edu.br;(64) 99318-6444;31/03/1988;75806-805;Medicina;Ativo;2021;6,38;Goiânia;40047486794
+Samuel Martins Rocha;894.848.170-33;20265148;samuel.4047@ufj.edu.br;(64) 99655-2745;20/02/1976;75800-943;Pedagogia;Formado;2018;8,52;Goiânia;73759493307
+Rafaela Souza Souza;171.960.049-06;20183096;rafaela.2798@discente.ufj.edu.br;(64) 98548-5695;05/03/1988;75801-967;Engenharia Florestal;Ativo;2024;6,69;Rio Verde;33849655239
+Daniel Lopes Dias;;20207671;daniel.3846@hotmail.com;(64) 98499-1020;26/06/1977;75804-632;Geografia;Ativo;2024;7,76;Mineiros;36197731739
+João Carvalho Moreira;487.238.586-13;20223197;joao.4001@outlook.com;(64) 98314-8850;21/07/2004;75806-566;Pedagogia;Ativo;2022;8,21;Rio Verde;49317967060
+Lucas Ribeiro Fernandes;735.792.116-68;20197858;lucas.5564@discente.ufj.edu.br;(64) 98805-4079;23/08/1991;75804-402;Psicologia;Ativo;2026;8,16;Goiânia;01455703934
+Matheus Rodrigues Lopes;186.692.552-00;20259211;matheus.907@hotmail.com;(64) 98048-3844;20/06/1992;75800-007;Ciência da Computação;Ativo;2019;8,00;Serranópolis;01561619738
+Isabela Lima Neuhaus;812.130.088-67;20198341;isabela.3175@outlook.com;(64) 99748-5963;15/11/2004;75806-852;Geografia;Ativo;2026;9,12;Goiânia;23310448177
+Larissa Pereira Rocha;556.192.218-14;20251689;larissa.2241@gmail.com;(64) 98042-7728;27/07/1984;75801-538;Letras;Formado;2019;6,88;Jataí;30236416936
+Rafaela Alves Costa;991.676.403-46;20199312;rafaela.3701@outlook.com;(64) 99364-2109;26/12/2006;75809-751;Agronomia;Ativo;2023;4,84;Caiapônia;26712693794
+Vinícius Barbosa Vieira; 225.296.444-89 ;20269626;vinicius.8533@hotmail.com;(64) 99556-5068;02/04/2003;75806-785;Biomedicina;Ativo;2019;9,23;Jataí;14330640980
+Karen Fernandes Lopes;555.906.278-26;20242771;karen.864@gmail.com;(64) 99888-6838;20/11/2000;75801-704;Direito;Ativo;2022;9,73;Rio Verde;72162660323
+Karen Soares Gomes;02955999792;20241395;karen.3735@ufj.edu.br;(64) 99986-4204;27/12/2001;75805-500;Geografia;Ativo;2023;4,40;Serranópolis;24741117367
+Ana Alves Moreira;256.761.125-81;20252825;ana.4788@gmail.com;(64) 98420-4407;16/05/1976;75800-556;Ciência da Computação;Ativo;2021;4,19;Caiapônia;29248287321
+Bruno Lopes Dias;831.273.654-97;20251403;bruno.5726@gmail.com;(64) 98376-1043;03/03/1996;75802-006;Medicina;Ativo;2018;7,30;Rio Verde;87416279636
+Karen Oliveira Ferreira;555.100.510-00;20247275;karen.1891@outlook.com;(64) 98621-9810;25/06/1986;75802-131;Letras;Formado;2021;8,14;Jataí;36072235028
+Henrique Silva Moreira;424.375.391-15;20236982;henrique.9400@gmail.com;(64) 99739-1493;11/03/2002;75801-892;Letras;Trancado;2021;4,74;Goiânia;96874033045
+Isabela Lima Oliveira;616.649.700-88;20269885;isabela.8965@hotmail.com;(64) 98594-6427;11/10/1999;75800-102;Engenharia Florestal;Trancado;2019;6,94;Mineiros;29628092411
+Lucas Silva Costa;969.961.315-70;20201289;lucas.5439@hotmail.com;(64) 98327-5006;27/03/2006;75802-136;Biomedicina;Desligado;2023;7,02;Caiapônia;37743540476
+Felipe Costa Neuhaus;395.011.152-24;20222549;felipe.5242@outlook.com;(64) 99404-8133;22/02/1983;75807-456;Biomedicina;Ativo;2020;6,41;Rio Verde;17489030458
+Thiago Soares Silva;971.861.422-22;20259842;thiago.3617@hotmail.com;(64) 99960-6381;17/01/2006;75804-676;Engenharia Florestal;Ativo;2020;4,27;Serranópolis;59675779911
+Matheus Alves Almeida;830.457.627-94;20212782;matheus.5337@discente.ufj.edu.br;(64) 98179-7374;10/01/1975;75808-583;Engenharia Florestal;Desligado;2025;9,47;Jataí;15221336896
+Bruno Silva Soares;76128989934;20209790;bruno.125@ufj.edu.br;(64) 98575-7396;30/09/1979;75801-765;Agronomia;Trancado;2025;7,46;Caiapônia;27156033878
+Rafaela Dias Ribeiro;285.898.681-92;20251578;rafaela.4240@gmail.com;(64) 99984-8658;04/10/1992;75803-052;Geografia;Ativo;2018;6,82;Goiânia;94999445744
+Isabela Souza Santos;926.265.434-03;20239234;isabela.5820@outlook.com;(64) 98223-7406;22/05/1976;75804-255;Engenharia Florestal;Ativo;2026;5,26;Caiapônia;85907996585
+Olívia Soares Pereira;756.816.784-40;20208584;olivia.5033@discente.ufj.edu.br;(64) 99001-4449;19/07/1977;75807-667;Medicina;Formado;2025;6,79;Goiânia;13500788369
+Felipe Rodrigues Alves;85403369953;20259169;felipe.5581@gmail.com;(64) 99953-6456;06/08/2005;75800-745;Direito;Ativo;2020;9,58;Serranópolis;65327355149
+Olívia Rodrigues Lima;032.234.771-87;20218275;olivia.6954@outlook.com;(64) 98675-1546;01/04/2001;75803-727;Engenharia Florestal;Ativo;2023;8,17;Jataí;20061741364
+Isabela Ribeiro Vieira;76121893990;20192221;isabela.2426@ufj.edu.br;(64) 99386-1233;09/10/1993;75805-030;Pedagogia;Trancado;2019;9,44;Rio Verde;28305644685
+Henrique Dias Silva;555.595.026-85;20207819;henrique.5463@ufj.edu.br;(64) 98013-9187;11/05/1997;75807-786;Biomedicina;Ativo;2022;9,54;Rio Verde;32763990460
+Ana Soares Ferreira;369.626.902-66;20269869;ana.3020@gmail.com;(64) 98127-8276;20/10/1991;75805-692;Ciência da Computação;Ativo;2025;8,64;Jataí;67015120039
+Gabriela Lima Gomes;769.721.621-30;20252251;gabriela.3182@gmail.com;(64) 99546-4788;20/05/2001;75801-758;Geografia;Ativo;2024;8,70;Caiapônia;21053071226
+Bruno Santos Fernandes;28377427087;20221360;bruno.4697@outlook.com;(64) 99146-6310;09/01/1997;75808-548;Pedagogia;Formado;2026;9,60;Jataí;63228012698
+Bruno Gomes Lima;658.952.476-95;20181722;bruno.9313@ufj.edu.br;(64) 99676-1318;05/01/2004;75806-907;Psicologia;Ativo;2022;9,50;Mineiros;25737874778
+Samuel Lima Silva;946.577.706-40;20191326;samuel.2341@outlook.com;(64) 99052-9194;19/03/2002;75807-976;Direito;Ativo;2020;6,39;Jataí;92826164170
+Ana Costa Alves;186.056.688-06;20181386;ana.3307@discente.ufj.edu.br;(64) 99413-7576;16/12/1991;75804-483;Geografia;Formado;2019;4,87;Caiapônia;83124285354
+Carla Martins Silva;91984808710;20180362;carla.1951@ufj.edu.br;(64) 98002-9428;22/06/2007;75806-497;Medicina;Ativo;2018;6,88;Serranópolis;10740433689
+Lucas Neuhaus Almeida;724.610.511-51;20184585;lucas.9359@discente.ufj.edu.br;(64) 98104-8683;15/04/1977;75801-508;Biomedicina;Trancado;2018;8,36;Jataí;50254972392
+Bruno Oliveira Silva;297.599.747-70;20268400;bruno.5478@gmail.com;(64) 99777-7918;31/05/1989;75809-887;Pedagogia;Trancado;2022;8,99;Rio Verde;52694204164
+Daniel Ribeiro Neuhaus;40513379363;20238214;daniel.6952@ufj.edu.br;(64) 99518-8328;06/01/1992;75808-117;Letras;Trancado;2018;9,02;Mineiros;57174905849
+Gustavo Martins Soares;449.908.035-58;20245970;gustavo.6576@gmail.com;(64) 98580-1739;24/03/2005;75805-454;Psicologia;Ativo;2018;7,39;Caiapônia;86324535279
+Daniel Souza Souza;08518466881;20259913;daniel.9085@hotmail.com;(64) 99221-4643;11/06/1982;75801-248;Engenharia Florestal;Formado;2024;4,71;Serranópolis;30734800226
+Isabela Rodrigues Ribeiro;720.554.829-20;20247769;isabela.7944@outlook.com;(64) 99770-2670;21/03/2007;75809-144;Medicina;Formado;2022;6,82;Serranópolis;49847460429
+Henrique Almeida Souza;847.214.617-04;20204007;henrique.8186@hotmail.com;(64) 99096-1776;06/03/1987;75805-819;Direito;Ativo;2020;6,54;Goiânia;98897988775
+João Lima Costa;741.340.192-49;20256184;joao.3500@ufj.edu.br;(64) 99823-1053;03/01/2006;75805-985;Geografia;Ativo;2025;6,00;Jataí;93463890124
+Rafaela Gomes Gomes;365.611.568-03;20232699;rafaela.2239@gmail.com;(64) 99436-4932;14/10/1977;75807-028;Letras;Ativo;2022;7,11;Mineiros;31602274330
+Gabriela Almeida Dias;71862447500;20234836;gabriela.3091@discente.ufj.edu.br;(64) 99637-2722;31/10/1980;75801-214;Biomedicina;Ativo;2025;7,27;Rio Verde;87806615459
+Rafaela Costa Soares;356.541.802-82;20262375;rafaela.9037@outlook.com;(64) 98360-6547;04/04/1981;75801-960;Direito;Formado;2026;8,23;Goiânia;69059469984
+Felipe Fernandes Soares;847.052.031-86;20267798;felipe.3618@gmail.com;(64) 99668-9853;02/12/1999;75807-093;Direito;Ativo;2020;9,51;Rio Verde;66864277862
+Nicolas Fernandes Moreira;527.287.603-22;20199600;nicolas.113@outlook.com;(64) 99869-8915;18/02/1995;75808-231;Psicologia;Ativo;2019;9,74;Jataí;62833455735
+Nicolas Ferreira Alves;277.004.535-00;20249565;nicolas.5850@outlook.com;(64) 98962-4577;24/09/1977;75802-794;Pedagogia;Ativo;2020;5,02;Mineiros;70424025554
+Nicolas Soares Barbosa;397.704.116-98;20242478;nicolas.9150@outlook.com;(64) 99748-2132;19/02/1991;75809-431;Psicologia;Ativo;2025;5,40;Goiânia;56904484673
+Gabriela Ferreira Moreira;12489558706;20237370;gabriela.485@discente.ufj.edu.br;(64) 99350-7934;02/04/1982;75803-693;Geografia;Ativo;2023;7,50;Caiapônia;42640760895
+Gabriela Santos Oliveira;03398013872;20245378;gabriela.1502@ufj.edu.br;(64) 98294-9917;15/01/1985;75803-364;Letras;Ativo;2018;5,92;Caiapônia;10801533743
+Karen Martins Almeida;;20263347;karen.7380@ufj.edu.br;(64) 98339-9380;02/09/1995;75801-326;Letras;Ativo;2024;7,96;Mineiros;79457595995
+Lucas Silva Costa; 362.917.148-68 ;20227782;lucas.4699@discente.ufj.edu.br;(64) 99145-4674;01/01/2003;75805-964;Direito;Ativo;2020;8,43;Serranópolis;52078821651
+Carla Barbosa Rocha;145.744.520-48;20206805;carla.671@gmail.com;(64) 98969-7319;11/12/2002;75804-474;Agronomia;Ativo;2026;4,85;Jataí;35321244029
+Gabriela Carvalho Pereira;09412180586;20266512;gabriela.2709@hotmail.com;(64) 98979-6193;24/02/2001;75809-062;Ciência da Computação;Ativo;2025;7,65;Mineiros;12325460189

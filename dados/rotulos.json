@@ -1,0 +1,31 @@
+{
+  "alunos.csv": {
+    "Nome do Aluno": "identificador_direto",
+    "CPF": "identificador_direto",
+    "Matrícula": "identificador_direto",
+    "E-mail": "identificador_direto",
+    "Telefone": "identificador_direto",
+    "Data de Nascimento": "quase_identificador",
+    "CEP": "quase_identificador",
+    "Curso": "nenhum",
+    "Situação": "nenhum",
+    "Ano de Ingresso": "quase_identificador",
+    "Coeficiente": "nenhum",
+    "Cidade": "nenhum",
+    "Protocolo": "nenhum"
+  },
+  "servidores.csv": {
+    "Servidor": "identificador_direto",
+    "CPF do Servidor": "identificador_direto",
+    "SIAPE": "identificador_direto",
+    "Email institucional": "identificador_direto",
+    "Cargo": "quase_identificador",
+    "Lotação": "quase_identificador",
+    "Sexo": "quase_identificador",
+    "Data de Admissão": "quase_identificador",
+    "Salário": "nenhum",
+    "Possui Deficiência": "dado_sensivel",
+    "Carga Horária": "nenhum",
+    "Nº Processo": "nenhum"
+  }
+}
