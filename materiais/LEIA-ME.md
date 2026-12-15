@@ -48,3 +48,7 @@ Arquivos originais gerados em outubro e novembro de 2026, usados no Capítulo 5.
 Para refazer a verificação do H2 sobre esse registro:
 `python experimentos/verificar_logs.py --log materiais/experimentos/payloads.jsonl`
 (resultado esperado: 149 requisições, 11.175 valores procurados, 0 requisições com valor original)
+
+## Pasta de distribuição (pasta `pasta_de_distribuicao/`)
+
+Arquivos entregues aos participantes da avaliação final (Seção 4.11): os dois arquivos de comando do Windows, o LEIA-ME e o guia de uso. Na pasta original, o código da plataforma (`app.py`, `nucleo/` e `requirements.txt`, idênticos aos deste repositório) ficava numa subpasta `programa/`, ao lado das planilhas de exemplo (as mesmas de `dados/`).

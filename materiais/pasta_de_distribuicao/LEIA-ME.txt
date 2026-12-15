@@ -1,0 +1,21 @@
+PLATAFORMA DE ANALISE VISUAL COM PROTECAO DE DADOS PESSOAIS
+Prototipo do TCC - tudo roda no seu computador.
+
+O guia completo, com imagens, esta no arquivo "Guia de uso.pdf".
+
+ANTES: instale dois programas gratuitos (NAO precisa de Java)
+  - Python:  https://www.python.org/downloads/
+             Na primeira tela do instalador, MARQUE "Add python.exe to PATH".
+  - Ollama:  https://ollama.com/download   (escolha Windows)
+
+DEPOIS
+  1. Extraia a pasta do .zip (botao direito > Extrair tudo).
+  2. Com internet, de dois cliques em "1 - INSTALAR" (so na primeira vez).
+     Se o Windows avisar "O Windows protegeu o computador":
+     Mais informacoes > Executar assim mesmo.
+  3. Para usar, de dois cliques em "2 - ABRIR PLATAFORMA".
+     Nao feche a janela preta enquanto estiver usando.
+  4. No fim, responda o "Questionario de avaliacao" (barra da esquerda)
+     e envie a pasta "respostas_questionario" para quem te passou a plataforma.
+
+Requisitos: Windows 10/11, 8 GB de RAM, 4 GB livres no disco.
