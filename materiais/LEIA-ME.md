@@ -26,8 +26,25 @@ Todos os dados deste repositório são **fictícios**.
 
 | Arquivo | Conteúdo |
 |---|---|
-| `respostas_sus_avaliacao_final.csv` | Respostas dos 8 participantes aos 10 itens do SUS e a pontuação de cada um (média 75,9; IC 95% de 67,7 a 84,1) |
+| `respostas_sus_avaliacao_final.csv` | Arquivo gravado pela plataforma com as respostas dos 8 participantes aos 10 itens do SUS e a pontuação de cada um (média 75,9; IC 95% de 67,7 a 84,1) |
 | `comprovantes_sus/` | Comprovante em PDF gerado pela plataforma para cada resposta, identificado só por código |
 | `ficha_de_observacao_avaliacao_final.xlsx` | Instalação e resultado de cada tarefa (56 de 56 concluídas sem ajuda). O tempo de cada etapa e de cada tarefa não foi registrado |
 
 Para recalcular as estatísticas: `python experimentos/calcular_sus.py materiais/avaliacao_usabilidade/respostas_sus_avaliacao_final.csv`
+
+## Resultados dos experimentos (pasta `experimentos/`)
+
+Arquivos originais gerados em outubro e novembro de 2026, usados no Capítulo 5.
+
+| Arquivo | Conteúdo |
+|---|---|
+| `payloads.jsonl` | As 149 requisições enviadas ao modelo de linguagem durante os testes (critério H2) |
+| `resultados/deteccao_*` | Classificação de cada coluna e resumo do H1 (precisão, revocação e F1) |
+| `resultados/codigo_qwen2.5-coder_3b_1tent*` | H3 com as instruções v1 e uma tentativa |
+| `resultados/codigo_qwen2.5-coder_3b_3tent*` | H3 com as instruções v1 e até três tentativas |
+| `resultados/codigo_qwen2.5-coder_3b_v2_3tent.*` e `..._resumo.json` | H3 com as instruções v2 |
+| `resultados/codigo_qwen2.5-coder_3b_v2_3tent_tarefas_ineditas*` | H3 nas 8 tarefas inéditas |
+
+Para refazer a verificação do H2 sobre esse registro:
+`python experimentos/verificar_logs.py --log materiais/experimentos/payloads.jsonl`
+(resultado esperado: 149 requisições, 11.175 valores procurados, 0 requisições com valor original)
