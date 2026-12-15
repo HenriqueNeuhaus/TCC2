@@ -1,0 +1,11 @@
+{
+  "colunas": 25,
+  "VP": 10,
+  "FP": 0,
+  "FN": 0,
+  "precisao": 1.0,
+  "revocacao": 1.0,
+  "f1": 1.0,
+  "acuracia_categoria": 1.0,
+  "meta_H1_revocacao_95": true
+}

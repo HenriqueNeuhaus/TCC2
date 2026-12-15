@@ -1,0 +1,26 @@
+﻿arquivo,coluna,esperado,detectado,tipo,origem,acerto_categoria,pessoal_esperado,pessoal_detectado
+alunos.csv,Nome do Aluno,identificador_direto,identificador_direto,Nome,cabeçalho,True,True,True
+alunos.csv,CPF,identificador_direto,identificador_direto,CPF,valores,True,True,True
+alunos.csv,Matrícula,identificador_direto,identificador_direto,Matrícula,cabeçalho,True,True,True
+alunos.csv,E-mail,identificador_direto,identificador_direto,E-mail,valores,True,True,True
+alunos.csv,Telefone,identificador_direto,identificador_direto,Telefone,valores,True,True,True
+alunos.csv,Data de Nascimento,quase_identificador,quase_identificador,Data de nascimento,cabeçalho,True,False,False
+alunos.csv,CEP,quase_identificador,quase_identificador,CEP,valores,True,False,False
+alunos.csv,Curso,nenhum,nenhum,-,-,True,False,False
+alunos.csv,Situação,nenhum,nenhum,-,-,True,False,False
+alunos.csv,Ano de Ingresso,quase_identificador,quase_identificador,Data de ingresso,cabeçalho,True,False,False
+alunos.csv,Coeficiente,nenhum,nenhum,-,-,True,False,False
+alunos.csv,Cidade,nenhum,nenhum,-,-,True,False,False
+alunos.csv,Protocolo,nenhum,nenhum,-,-,True,False,False
+servidores.csv,Servidor,identificador_direto,identificador_direto,Nome,cabeçalho,True,True,True
+servidores.csv,CPF do Servidor,identificador_direto,identificador_direto,CPF,valores,True,True,True
+servidores.csv,SIAPE,identificador_direto,identificador_direto,Matrícula,cabeçalho,True,True,True
+servidores.csv,Email institucional,identificador_direto,identificador_direto,E-mail,valores,True,True,True
+servidores.csv,Cargo,quase_identificador,quase_identificador,Cargo/lotação,cabeçalho,True,False,False
+servidores.csv,Lotação,quase_identificador,quase_identificador,Cargo/lotação,cabeçalho,True,False,False
+servidores.csv,Sexo,quase_identificador,quase_identificador,Sexo/gênero,cabeçalho,True,False,False
+servidores.csv,Data de Admissão,quase_identificador,quase_identificador,Data de ingresso,cabeçalho,True,False,False
+servidores.csv,Salário,nenhum,nenhum,-,-,True,False,False
+servidores.csv,Possui Deficiência,dado_sensivel,dado_sensivel,Dado sensível,cabeçalho,True,True,True
+servidores.csv,Carga Horária,nenhum,nenhum,-,-,True,False,False
+servidores.csv,Nº Processo,nenhum,nenhum,-,-,True,False,False

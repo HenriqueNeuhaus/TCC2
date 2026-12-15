@@ -1,0 +1,14 @@
+{
+  "modelo": "qwen2.5-coder:3b",
+  "execucoes": 36,
+  "taxa_execucao_sem_erro": 0.9167,
+  "taxa_dados_corretos": 0.8333,
+  "taxa_tipo_adequado": 0.9167,
+  "media_tentativas": 1.17,
+  "codigos_bloqueados": 9,
+  "tempo_medio_s": 9.8,
+  "meta_H3_correcao_70": true,
+  "prompt": "v2",
+  "max_tentativas": 3,
+  "repeticoes": 3
+}

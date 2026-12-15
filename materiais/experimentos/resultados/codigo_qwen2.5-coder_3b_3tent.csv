@@ -1,0 +1,256 @@
+﻿repeticao,tarefa,executou,dados_corretos,tipo_adequado,tipos_gerados,tentativas,bloqueios,segundos,codigo_final
+1,A1,True,False,True,bar,1,0,21.46,"import plotly.express as px
+
+fig = px.bar(df, x='Curso', y='Matrícula', title='Quantidade de Alunos por Curso')"
+1,A2,True,True,True,pie,1,0,5.06,"import plotly.express as px
+
+fig = px.pie(df, names='Situação', title='Distribuição dos Alunos por Situação')"
+1,A3,True,True,True,bar,1,0,6.74,"import plotly.express as px
+
+# Agrupar por curso e calcular o coeficiente médio
+coeficientes_medios = df.groupby('Curso')['Coeficiente'].mean().reset_index()
+
+# Criar o gráfico de barras
+fig = px.bar(coeficientes_medios, x='Curso', y='Coeficiente', title='Coeficiente Médio por Curso')"
+1,A4,True,True,True,scatter,1,0,7.0,"import plotly.express as px
+
+# Filtrar apenas os anos de ingresso únicos
+unique_years = df['Ano de Ingresso'].unique()
+
+# Contar o número de ingressantes por ano
+ingressantes_por_ano = df.groupby('Ano de Ingresso')['Protocolo'].count().reset_index()
+
+# Criar o gráfico de linha
+fig = px.line(ingressantes_por_ano, x='Ano de Ingresso', y='Protocolo', title='Número de Ingressantes por Ano de Ingresso')"
+1,A5,True,False,True,bar,1,0,8.01,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por faixa etária e contar o número de alunos em cada grupo
+faixa_etaria_counts = df['Data de Nascimento'].str.extract(r'(\d{2})-(\d{2})-(\d{4})').apply(lambda x: f""{x[0]}-{x[1]}-{x[2]}"").value_counts()
+
+# Criar o gráfico de barras
+fig = px.bar(faixa_etaria_counts, x=faixa_etaria_counts.index, y=faixa_etaria_counts.values, title='Quantidade de Alunos por Faixa Etária', labels={'x': 'Faixa Etária', 'y': 'Quantidade de Alunos'})"
+1,A6,True,True,True,bar,1,0,7.58,"import pandas as pd
+import plotly.express as px
+
+# Filtrar apenas os alunos com situação Ativo
+df_ativos = df[df['Situação'] == 'Ativo']
+
+# Contar a quantidade de alunos por cidade
+cidade_counts = df_ativos['Cidade'].value_counts()
+
+# Criar o gráfico de barras
+fig = px.bar(cidade_counts, x=cidade_counts.index, y=cidade_counts.values, title='Quantidade de Alunos por Cidade (Situação Ativo)')
+fig.update_layout(xaxis_title='Cidade', yaxis_title='Quantidade de Alunos')"
+1,S1,True,False,True,bar,1,0,13.25,"import plotly.express as px
+
+fig = px.bar(df, x='Lotação', y='Servidor', title='Quantidade de servidores por lotação')"
+1,S2,True,False,True,bar,1,0,5.32,"import plotly.express as px
+
+fig = px.bar(df, x='Cargo', y='Salário', title='Salário Médio por Cargo', color='Cargo')"
+1,S3,True,True,True,bar,1,0,5.38,"import plotly.express as px
+
+fig = px.bar(df, x='Lotação', y='Carga Horária', title='Soma da Carga Horária Semanal por Lotação')"
+1,S4,True,True,True,pie,1,0,4.99,"import plotly.express as px
+
+fig = px.pie(df, names='Sexo', title='Proporção de servidores por sexo')"
+1,S5,True,True,True,scatter,1,0,7.46,"import plotly.express as px
+
+# Filtrar os dados para incluir apenas os anos disponíveis
+df_filtered = df[df['Data de Admissão'].dt.year.isin(df['Data de Admissão'].dt.year.unique())]
+
+# Agrupar por ano e contar o número de servidores
+data = df_filtered.groupby(df_filtered['Data de Admissão'].dt.year)['Servidor'].count().reset_index()
+
+# Criar o gráfico de linha
+fig = px.line(data, x='Data de Admissão', y='Servidor', title='Número de servidores por ano')
+fig.update_layout(xaxis_title='Ano', yaxis_title='Número de servidores')"
+1,S6,False,False,False,,3,0,39.04,"import plotly.graph_objects as go
+
+# Filtrar os dados para contar o número de funcionários por sexo
+sexo_counts = df['Sexo'].value_counts()
+
+# Criar o gráfico de barras para o número de funcionários por sexo
+fig_sexo = go.Bar(x=sexo_counts.index, y=sexo_counts.values, title='Número de Funcionários por Sexo', xaxis_title='Sexo', yaxis_title='Número de Funcionários')
+
+# Filtrar os dados para calcular o salário médio por sexo
+salario_medio_sexo = df.groupby('Sexo')['Salário'].mean().reset_index()
+
+# Adicionar o salário médio por sexo ao gráfico
+fig_salario = go.Bar(x=salario_medio_sexo['Sexo'], y=salario_medio_sexo['Salário'], title='Salário Médio por Sexo', xaxis_title='Sexo', yaxis_title='Salário Médio')
+
+# Concatenar as duas figuras
+fig = go.Figure(data=[fig_sexo, fig_salario])
+
+# Ajustar o layout para melhorar a visualização
+fig.update_layout(barmode='group', title_font_size=16, xaxis_title_font_size=14, yaxis_title_font_size=14)"
+2,A1,True,False,True,bar,1,0,5.37,"import plotly.express as px
+
+fig = px.bar(df, x='Curso', y='Matrícula', title='Quantidade de Alunos por Curso')"
+2,A2,True,True,True,pie,1,0,5.48,"import plotly.express as px
+
+fig = px.pie(df, names='Situação', title='Distribuição dos Alunos por Situação')"
+2,A3,True,True,True,bar,1,0,6.64,"import plotly.express as px
+
+# Agrupar por curso e calcular o coeficiente médio
+coeficientes_medios = df.groupby('Curso')['Coeficiente'].mean().reset_index()
+
+# Criar o gráfico de barras
+fig = px.bar(coeficientes_medios, x='Curso', y='Coeficiente', title='Coeficiente Médio por Curso')"
+2,A4,True,True,True,scatter,1,0,7.32,"import plotly.express as px
+
+# Filtrar apenas os anos de ingresso únicos
+unique_years = df['Ano de Ingresso'].unique()
+
+# Contar o número de ingressantes por ano
+ingressantes_por_ano = df.groupby('Ano de Ingresso')['Protocolo'].count().reset_index()
+
+# Criar o gráfico de linha
+fig = px.line(ingressantes_por_ano, x='Ano de Ingresso', y='Protocolo', title='Número de Ingressantes por Ano de Ingresso')"
+2,A5,True,False,True,bar,1,0,8.56,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por faixa etária e contar o número de alunos em cada grupo
+faixa_etaria_counts = df['Data de Nascimento'].str.extract(r'(\d{2})-(\d{2})-(\d{4})').apply(lambda x: f""{x[0]}-{x[1]}-{x[2]}"").value_counts()
+
+# Criar o gráfico de barras
+fig = px.bar(faixa_etaria_counts, x=faixa_etaria_counts.index, y=faixa_etaria_counts.values, title='Quantidade de Alunos por Faixa Etária', labels={'x': 'Faixa Etária', 'y': 'Quantidade de Alunos'})"
+2,A6,True,True,True,bar,1,0,7.81,"import pandas as pd
+import plotly.express as px
+
+# Filtrar apenas os alunos com situação Ativo
+df_ativos = df[df['Situação'] == 'Ativo']
+
+# Contar a quantidade de alunos por cidade
+cidade_counts = df_ativos['Cidade'].value_counts()
+
+# Criar o gráfico de barras
+fig = px.bar(cidade_counts, x=cidade_counts.index, y=cidade_counts.values, title='Quantidade de Alunos por Cidade (Situação Ativo)')
+fig.update_layout(xaxis_title='Cidade', yaxis_title='Quantidade de Alunos')"
+2,S1,True,False,True,bar,1,0,5.62,"import plotly.express as px
+
+fig = px.bar(df, x='Lotação', y='Servidor', title='Quantidade de servidores por lotação', color='Lotação')"
+2,S2,True,False,True,bar,1,0,5.23,"import plotly.express as px
+
+fig = px.bar(df, x='Cargo', y='Salário', title='Salário Médio por Cargo', color='Cargo')"
+2,S3,True,True,True,bar,1,0,5.36,"import plotly.express as px
+
+fig = px.bar(df, x='Lotação', y='Carga Horária', title='Soma da Carga Horária Semanal por Lotação')"
+2,S4,True,True,True,pie,1,0,4.98,"import plotly.express as px
+
+fig = px.pie(df, names='Sexo', title='Proporção de servidores por sexo')"
+2,S5,True,True,True,scatter,1,0,7.61,"import plotly.express as px
+
+# Filtrar os dados para incluir apenas os anos disponíveis
+df_filtered = df[df['Data de Admissão'].dt.year.isin(df['Data de Admissão'].dt.year.unique())]
+
+# Agrupar por ano e contar o número de servidores
+data = df_filtered.groupby(df_filtered['Data de Admissão'].dt.year)['Servidor'].count().reset_index()
+
+# Criar o gráfico de linha
+fig = px.line(data, x='Data de Admissão', y='Servidor', title='Número de servidores por ano')
+fig.update_layout(xaxis_title='Ano', yaxis_title='Número de servidores')"
+2,S6,False,False,False,,3,0,37.77,"import plotly.graph_objects as go
+
+# Filtrar os dados para contar o número de funcionários por sexo
+sexo_counts = df['Sexo'].value_counts()
+
+# Criar o gráfico de barras para o número de funcionários por sexo
+fig_sexo = go.Bar(x=sexo_counts.index, y=sexo_counts.values, title='Número de Funcionários por Sexo', xaxis_title='Sexo', yaxis_title='Número de Funcionários')
+
+# Filtrar os dados para calcular o salário médio por sexo
+salario_medio_sexo = df.groupby('Sexo')['Salário'].mean().reset_index()
+
+# Adicionar o salário médio por sexo ao gráfico
+fig_salario = go.Bar(x=salario_medio_sexo['Sexo'], y=salario_medio_sexo['Salário'], title='Salário Médio por Sexo', xaxis_title='Sexo', yaxis_title='Salário Médio')
+
+# Concatenar as duas figuras
+fig = go.Figure(data=[fig_sexo, fig_salario])
+
+# Ajustar o layout para melhorar a visualização
+fig.update_layout(barmode='group', title_font_size=16, xaxis_title_font_size=14, yaxis_title_font_size=14)"
+3,A1,True,False,True,bar,1,0,5.38,"import plotly.express as px
+
+fig = px.bar(df, x='Curso', y='Matrícula', title='Quantidade de Alunos por Curso')"
+3,A2,True,True,True,pie,1,0,5.14,"import plotly.express as px
+
+fig = px.pie(df, names='Situação', title='Distribuição dos Alunos por Situação')"
+3,A3,True,True,True,bar,1,0,6.29,"import plotly.express as px
+
+# Agrupar por curso e calcular o coeficiente médio
+coeficientes_medios = df.groupby('Curso')['Coeficiente'].mean().reset_index()
+
+# Criar o gráfico de barras
+fig = px.bar(coeficientes_medios, x='Curso', y='Coeficiente', title='Coeficiente Médio por Curso')"
+3,A4,True,True,True,scatter,1,0,7.23,"import plotly.express as px
+
+# Filtrar apenas os anos de ingresso únicos
+unique_years = df['Ano de Ingresso'].unique()
+
+# Contar o número de ingressantes por ano
+ingressantes_por_ano = df.groupby('Ano de Ingresso')['Protocolo'].count().reset_index()
+
+# Criar o gráfico de linha
+fig = px.line(ingressantes_por_ano, x='Ano de Ingresso', y='Protocolo', title='Número de Ingressantes por Ano de Ingresso')"
+3,A5,True,False,True,bar,1,0,8.08,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por faixa etária e contar o número de alunos em cada grupo
+faixa_etaria_counts = df['Data de Nascimento'].str.extract(r'(\d{2})-(\d{2})-(\d{4})').apply(lambda x: f""{x[0]}-{x[1]}-{x[2]}"").value_counts()
+
+# Criar o gráfico de barras
+fig = px.bar(faixa_etaria_counts, x=faixa_etaria_counts.index, y=faixa_etaria_counts.values, title='Quantidade de Alunos por Faixa Etária', labels={'x': 'Faixa Etária', 'y': 'Quantidade de Alunos'})"
+3,A6,True,True,True,bar,1,0,7.5,"import pandas as pd
+import plotly.express as px
+
+# Filtrar apenas os alunos com situação Ativo
+df_ativos = df[df['Situação'] == 'Ativo']
+
+# Contar a quantidade de alunos por cidade
+cidade_counts = df_ativos['Cidade'].value_counts()
+
+# Criar o gráfico de barras
+fig = px.bar(cidade_counts, x=cidade_counts.index, y=cidade_counts.values, title='Quantidade de Alunos por Cidade (Situação Ativo)')
+fig.update_layout(xaxis_title='Cidade', yaxis_title='Quantidade de Alunos')"
+3,S1,True,False,True,bar,1,0,5.45,"import plotly.express as px
+
+fig = px.bar(df, x='Lotação', y='Servidor', title='Quantidade de servidores por lotação', color='Lotação')"
+3,S2,True,False,True,bar,1,0,5.24,"import plotly.express as px
+
+fig = px.bar(df, x='Cargo', y='Salário', title='Salário Médio por Cargo', color='Cargo')"
+3,S3,True,True,True,bar,1,0,5.47,"import plotly.express as px
+
+fig = px.bar(df, x='Lotação', y='Carga Horária', title='Soma da Carga Horária Semanal por Lotação')"
+3,S4,True,True,True,pie,1,0,5.06,"import plotly.express as px
+
+fig = px.pie(df, names='Sexo', title='Proporção de servidores por sexo')"
+3,S5,True,True,True,scatter,1,0,7.83,"import plotly.express as px
+
+# Filtrar os dados para incluir apenas os anos disponíveis
+df_filtered = df[df['Data de Admissão'].dt.year.isin(df['Data de Admissão'].dt.year.unique())]
+
+# Agrupar por ano e contar o número de servidores
+data = df_filtered.groupby(df_filtered['Data de Admissão'].dt.year)['Servidor'].count().reset_index()
+
+# Criar o gráfico de linha
+fig = px.line(data, x='Data de Admissão', y='Servidor', title='Número de servidores por ano')
+fig.update_layout(xaxis_title='Ano', yaxis_title='Número de servidores')"
+3,S6,False,False,False,,3,0,38.28,"import plotly.graph_objects as go
+
+# Filtrar os dados para contar o número de funcionários por sexo
+sexo_counts = df['Sexo'].value_counts()
+
+# Criar o gráfico de barras para o número de funcionários por sexo
+fig_sexo = go.Bar(x=sexo_counts.index, y=sexo_counts.values, title='Número de Funcionários por Sexo', xaxis_title='Sexo', yaxis_title='Número de Funcionários')
+
+# Filtrar os dados para calcular o salário médio por sexo
+salario_medio_sexo = df.groupby('Sexo')['Salário'].mean().reset_index()
+
+# Adicionar o salário médio por sexo ao gráfico
+fig_salario = go.Bar(x=salario_medio_sexo['Sexo'], y=salario_medio_sexo['Salário'], title='Salário Médio por Sexo', xaxis_title='Sexo', yaxis_title='Salário Médio')
+
+# Concatenar as duas figuras
+fig = go.Figure(data=[fig_sexo, fig_salario])
+
+# Ajustar o layout para melhorar a visualização
+fig.update_layout(barmode='group', title_font_size=16, xaxis_title_font_size=14, yaxis_title_font_size=14)"

@@ -1,0 +1,397 @@
+﻿repeticao,tarefa,executou,dados_corretos,tipo_adequado,tipos_gerados,tentativas,bloqueios,segundos,codigo_final
+1,A1,True,True,True,bar,1,0,28.26,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por curso e conta a quantidade de alunos
+t = df.groupby('Curso')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Curso', y='Quantidade', title='Quantidade de Alunos por Curso', labels={'Curso': 'Curso', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualiza o layout do gráfico
+fig.update_layout(xaxis_title='Curso', yaxis_title='Quantidade de Alunos')"
+1,A2,True,True,True,pie,1,0,9.17,"import plotly.express as px
+
+# Agrupa por situação e conta a quantidade de alunos em cada situação
+t = df.groupby('Situação')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de pizza
+fig = px.pie(t, values='Quantidade', names='Situação', title='Distribuição dos Alunos por Situação')
+
+# Atualiza o layout do gráfico
+fig.update_layout(title_font_size=18, title_font_color='black', font_family='Arial', legend_title_font_size=16, legend_title_font_color='black', legend_font_size=14, legend_font_color='black')"
+1,A3,True,True,True,bar,1,0,8.39,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por curso e calcular a média do coeficiente
+t = df.groupby('Curso')['Coeficiente'].mean().reset_index(name='Coeficiente Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Curso', y='Coeficiente Médio', title='Coeficiente Médio por Curso', labels={'Coeficiente Médio': 'Coeficiente Médio'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Curso', yaxis_title='Coeficiente Médio')"
+1,A4,True,True,True,scatter,1,0,8.5,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por ano de ingresso e conta o número de ingressantes
+t = df.groupby('Ano de Ingresso')['Matrícula'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de linha
+fig = px.line(t, x='Ano de Ingresso', y='Quantidade', title='Número de Ingressantes por Ano de Ingresso')
+
+# Atualiza o layout do gráfico
+fig.update_layout(
+    xaxis_title='Ano de Ingresso',
+    yaxis_title='Número de Ingressantes'
+)"
+1,A5,True,True,True,bar,1,0,9.02,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por faixa etária e contar a quantidade de alunos
+t = df.groupby('Data de Nascimento')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Data de Nascimento', y='Quantidade', title='Quantidade de Alunos por Faixa Etária', labels={'Data de Nascimento': 'Faixa Etária', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Faixa Etária', yaxis_title='Quantidade de Alunos')"
+1,A6,True,True,True,bar,1,0,9.09,"import pandas as pd
+import plotly.express as px
+
+# Filtrar apenas os alunos com situação Ativo
+df_ativos = df[df['Situação'] == 'Ativo']
+
+# Contar a quantidade de alunos por cidade
+t = df_ativos.groupby('Cidade').size().reset_index(name='Quantidade')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Cidade', y='Quantidade', title='Quantidade de Alunos por Cidade (Situação Ativo)', labels={'Cidade': 'Cidade', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Cidade', yaxis_title='Quantidade de Alunos')"
+1,S1,True,True,True,bar,1,0,17.44,"import plotly.express as px
+
+# Agrupa por Lotação e conta a quantidade de servidores
+t = df.groupby('Lotação').size().reset_index(name='Quantidade')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Lotação', y='Quantidade', title='Quantidade de servidores por lotação')
+
+# Atualiza o layout do gráfico
+fig.update_layout(
+    xaxis_title='Lotação',
+    yaxis_title='Quantidade de servidores'
+)"
+1,S2,True,True,True,bar,1,0,7.43,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por Cargo e calcular a média do Salário
+t = df.groupby('Cargo')['Salário'].mean().reset_index(name='Salário Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Cargo', y='Salário Médio', title='Salário Médio por Cargo', labels={'Salário Médio': 'Salário Médio (R$)'})"
+1,S3,True,True,True,bar,1,0,8.64,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por Lotação e soma a Carga Horária
+t = df.groupby('Lotação')['Carga Horária'].sum().reset_index(name='Soma Carga Horária')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Lotação', y='Soma Carga Horária', title='Soma da Carga Horária Semanal por Lotação', labels={'Lotação': 'Lotação', 'Soma Carga Horária': 'Soma da Carga Horária (horas)'})"
+1,S4,False,False,False,,3,3,18.89,"import plotly.graph_objects as go
+
+# Agrupa por sexo e conta a quantidade de servidores
+t = df.groupby('Sexo').size().reset_index(name='Quantidade')
+
+# Cria o gráfico de pizza
+fig = go.Figure(data=[go.Pie(labels=t['Sexo'], values=t['Quantidade'])])
+
+# Atualiza o layout do gráfico
+fig.update_layout(title='Proporção de servidores por sexo',
+                 xaxis_title='Sexo',
+                 yaxis_title='Quantidade')
+
+# Exibe o gráfico
+fig.show()"
+1,S5,True,False,True,scatter,1,0,8.16,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por ano e contar o número de servidores
+t = df.groupby('Data de Admissão')['Servidor'].count().reset_index(name='Quantidade')
+
+# Criar o gráfico de linha
+fig = px.line(t, x='Data de Admissão', y='Quantidade', title='Quantidade de Servidores Admitidos por Ano', labels={'Data de Admissão': 'Ano', 'Quantidade': 'Número de Servidores'})
+
+# Atualizar layout para melhorar a legibilidade
+fig.update_layout(xaxis_title='Ano', yaxis_title='Número de Servidores', xaxis_tickformat='%Y')"
+1,S6,True,True,True,bar,1,0,6.69,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por sexo e calcular a média do salário
+t = df.groupby('Sexo')['Salário'].mean().reset_index(name='Salário Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Sexo', y='Salário Médio', title='Salário Médio por Sexo', labels={'Salário Médio': 'Salário Médio (R$)'})"
+2,A1,True,True,True,bar,1,0,8.16,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por curso e conta a quantidade de alunos
+t = df.groupby('Curso')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Curso', y='Quantidade', title='Quantidade de Alunos por Curso', labels={'Curso': 'Curso', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualiza o layout do gráfico
+fig.update_layout(xaxis_title='Curso', yaxis_title='Quantidade de Alunos')"
+2,A2,True,True,True,pie,1,0,7.92,"import plotly.express as px
+
+# Agrupa por situação e conta a quantidade de alunos em cada situação
+t = df.groupby('Situação')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de pizza
+fig = px.pie(t, values='Quantidade', names='Situação', title='Distribuição dos Alunos por Situação')
+
+# Atualiza o layout do gráfico
+fig.update_layout(title_font_size=18, title_font_color='black', font_family='Arial', legend_title_font_size=16, legend_title_font_color='black', legend_font_size=14, legend_font_color='black')"
+2,A3,True,True,True,bar,1,0,8.02,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por curso e calcular a média do coeficiente
+t = df.groupby('Curso')['Coeficiente'].mean().reset_index(name='Coeficiente Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Curso', y='Coeficiente Médio', title='Coeficiente Médio por Curso', labels={'Coeficiente Médio': 'Coeficiente Médio'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Curso', yaxis_title='Coeficiente Médio')"
+2,A4,True,True,True,scatter,1,0,7.8,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por ano de ingresso e conta o número de ingressantes
+t = df.groupby('Ano de Ingresso')['Matrícula'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de linha
+fig = px.line(t, x='Ano de Ingresso', y='Quantidade', title='Número de Ingressantes por Ano de Ingresso')
+
+# Atualiza o layout do gráfico
+fig.update_layout(
+    xaxis_title='Ano de Ingresso',
+    yaxis_title='Número de Ingressantes'
+)"
+2,A5,True,True,True,bar,1,0,8.26,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por faixa etária e contar a quantidade de alunos
+t = df.groupby('Data de Nascimento')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Data de Nascimento', y='Quantidade', title='Quantidade de Alunos por Faixa Etária', labels={'Data de Nascimento': 'Faixa Etária', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Faixa Etária', yaxis_title='Quantidade de Alunos')"
+2,A6,True,True,True,bar,1,0,8.83,"import pandas as pd
+import plotly.express as px
+
+# Filtrar apenas os alunos com situação Ativo
+df_ativos = df[df['Situação'] == 'Ativo']
+
+# Contar a quantidade de alunos por cidade
+t = df_ativos.groupby('Cidade').size().reset_index(name='Quantidade')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Cidade', y='Quantidade', title='Quantidade de Alunos por Cidade (Situação Ativo)', labels={'Cidade': 'Cidade', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Cidade', yaxis_title='Quantidade de Alunos')"
+2,S1,True,True,True,bar,1,0,7.55,"import plotly.express as px
+
+# Agrupa por Lotação e conta a quantidade de servidores
+t = df.groupby('Lotação')['Servidor'].size().reset_index(name='Quantidade')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Lotação', y='Quantidade', title='Quantidade de servidores por lotação', labels={'Lotação': 'Lotação', 'Quantidade': 'Quantidade de servidores'})
+
+# Atualiza o layout do gráfico
+fig.update_layout(xaxis_title='Lotação', yaxis_title='Quantidade de servidores')"
+2,S2,True,True,True,bar,1,0,6.81,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por Cargo e calcular a média do Salário
+t = df.groupby('Cargo')['Salário'].mean().reset_index(name='Salário Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Cargo', y='Salário Médio', title='Salário Médio por Cargo', labels={'Salário Médio': 'Salário Médio (R$)'})"
+2,S3,True,True,True,bar,1,0,7.65,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por Lotação e soma a Carga Horária
+t = df.groupby('Lotação')['Carga Horária'].sum().reset_index(name='Soma Carga Horária')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Lotação', y='Soma Carga Horária', title='Soma da Carga Horária Semanal por Lotação', labels={'Lotação': 'Lotação', 'Soma Carga Horária': 'Soma da Carga Horária (horas)'})"
+2,S4,False,False,False,,3,3,18.15,"import plotly.graph_objects as go
+
+# Agrupa por sexo e conta a quantidade de servidores
+t = df.groupby('Sexo').size().reset_index(name='Quantidade')
+
+# Cria o gráfico de pizza
+fig = go.Figure(data=[go.Pie(labels=t['Sexo'], values=t['Quantidade'])])
+
+# Atualiza o layout do gráfico
+fig.update_layout(title='Proporção de servidores por sexo',
+                 xaxis_title='Sexo',
+                 yaxis_title='Quantidade')
+
+# Exibe o gráfico
+fig.show()"
+2,S5,True,False,True,scatter,1,0,8.61,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por ano e contar o número de servidores
+t = df.groupby('Data de Admissão')['Servidor'].count().reset_index(name='Quantidade')
+
+# Criar o gráfico de linha
+fig = px.line(t, x='Data de Admissão', y='Quantidade', title='Quantidade de Servidores Admitidos por Ano', labels={'Data de Admissão': 'Ano', 'Quantidade': 'Número de Servidores'})
+
+# Atualizar layout para melhorar a legibilidade
+fig.update_layout(xaxis_title='Ano', yaxis_title='Número de Servidores', xaxis_tickformat='%Y')"
+2,S6,True,True,True,bar,1,0,7.7,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por sexo e calcular a média do salário
+t = df.groupby('Sexo')['Salário'].mean().reset_index(name='Salário Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Sexo', y='Salário Médio', title='Salário Médio por Sexo', labels={'Salário Médio': 'Salário Médio (R$)'})"
+3,A1,True,True,True,bar,1,0,8.49,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por curso e conta a quantidade de alunos
+t = df.groupby('Curso')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Curso', y='Quantidade', title='Quantidade de Alunos por Curso', labels={'Curso': 'Curso', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualiza o layout do gráfico
+fig.update_layout(xaxis_title='Curso', yaxis_title='Quantidade de Alunos')"
+3,A2,True,True,True,pie,1,0,8.15,"import plotly.express as px
+
+# Agrupa por situação e conta a quantidade de alunos em cada situação
+t = df.groupby('Situação')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de pizza
+fig = px.pie(t, values='Quantidade', names='Situação', title='Distribuição dos Alunos por Situação')
+
+# Atualiza o layout do gráfico
+fig.update_layout(title_font_size=18, title_font_color='black', font_family='Arial', legend_title_font_size=16, legend_title_font_color='black', legend_font_size=14, legend_font_color='black')"
+3,A3,True,True,True,bar,1,0,7.96,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por curso e calcular a média do coeficiente
+t = df.groupby('Curso')['Coeficiente'].mean().reset_index(name='Coeficiente Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Curso', y='Coeficiente Médio', title='Coeficiente Médio por Curso', labels={'Coeficiente Médio': 'Coeficiente Médio'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Curso', yaxis_title='Coeficiente Médio')"
+3,A4,True,True,True,scatter,1,0,8.2,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por ano de ingresso e conta o número de ingressantes
+t = df.groupby('Ano de Ingresso')['Matrícula'].count().reset_index(name='Quantidade')
+
+# Cria o gráfico de linha
+fig = px.line(t, x='Ano de Ingresso', y='Quantidade', title='Número de Ingressantes por Ano de Ingresso')
+
+# Atualiza o layout do gráfico
+fig.update_layout(
+    xaxis_title='Ano de Ingresso',
+    yaxis_title='Número de Ingressantes'
+)"
+3,A5,True,True,True,bar,1,0,8.45,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por faixa etária e contar a quantidade de alunos
+t = df.groupby('Data de Nascimento')['Nome do Aluno'].count().reset_index(name='Quantidade')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Data de Nascimento', y='Quantidade', title='Quantidade de Alunos por Faixa Etária', labels={'Data de Nascimento': 'Faixa Etária', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Faixa Etária', yaxis_title='Quantidade de Alunos')"
+3,A6,True,True,True,bar,1,0,8.77,"import pandas as pd
+import plotly.express as px
+
+# Filtrar apenas os alunos com situação Ativo
+df_ativos = df[df['Situação'] == 'Ativo']
+
+# Contar a quantidade de alunos por cidade
+t = df_ativos.groupby('Cidade').size().reset_index(name='Quantidade')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Cidade', y='Quantidade', title='Quantidade de Alunos por Cidade (Situação Ativo)', labels={'Cidade': 'Cidade', 'Quantidade': 'Quantidade de Alunos'})
+
+# Atualizar o layout do gráfico
+fig.update_layout(xaxis_title='Cidade', yaxis_title='Quantidade de Alunos')"
+3,S1,True,True,True,bar,1,0,8.03,"import plotly.express as px
+
+# Agrupa por Lotação e conta a quantidade de servidores
+t = df.groupby('Lotação')['Servidor'].size().reset_index(name='Quantidade')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Lotação', y='Quantidade', title='Quantidade de servidores por lotação', labels={'Lotação': 'Lotação', 'Quantidade': 'Quantidade de servidores'})
+
+# Atualiza o layout do gráfico
+fig.update_layout(xaxis_title='Lotação', yaxis_title='Quantidade de servidores')"
+3,S2,True,True,True,bar,1,0,6.98,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por Cargo e calcular a média do Salário
+t = df.groupby('Cargo')['Salário'].mean().reset_index(name='Salário Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Cargo', y='Salário Médio', title='Salário Médio por Cargo', labels={'Salário Médio': 'Salário Médio (R$)'})"
+3,S3,True,True,True,bar,1,0,7.58,"import pandas as pd
+import plotly.express as px
+
+# Agrupa por Lotação e soma a Carga Horária
+t = df.groupby('Lotação')['Carga Horária'].sum().reset_index(name='Soma Carga Horária')
+
+# Cria o gráfico de barras
+fig = px.bar(t, x='Lotação', y='Soma Carga Horária', title='Soma da Carga Horária Semanal por Lotação', labels={'Lotação': 'Lotação', 'Soma Carga Horária': 'Soma da Carga Horária (horas)'})"
+3,S4,False,False,False,,3,3,18.0,"import plotly.graph_objects as go
+
+# Agrupa por sexo e conta a quantidade de servidores
+t = df.groupby('Sexo').size().reset_index(name='Quantidade')
+
+# Cria o gráfico de pizza
+fig = go.Figure(data=[go.Pie(labels=t['Sexo'], values=t['Quantidade'])])
+
+# Atualiza o layout do gráfico
+fig.update_layout(title='Proporção de servidores por sexo',
+                 xaxis_title='Sexo',
+                 yaxis_title='Quantidade')
+
+# Exibe o gráfico
+fig.show()"
+3,S5,True,False,True,scatter,1,0,8.61,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por ano e contar o número de servidores
+t = df.groupby('Data de Admissão')['Servidor'].count().reset_index(name='Quantidade')
+
+# Criar o gráfico de linha
+fig = px.line(t, x='Data de Admissão', y='Quantidade', title='Quantidade de Servidores Admitidos por Ano', labels={'Data de Admissão': 'Ano', 'Quantidade': 'Número de Servidores'})
+
+# Atualizar layout para melhorar a legibilidade
+fig.update_layout(xaxis_title='Ano', yaxis_title='Número de Servidores', xaxis_tickformat='%Y')"
+3,S6,True,True,True,bar,1,0,8.29,"import pandas as pd
+import plotly.express as px
+
+# Agrupar por sexo e calcular a média do salário
+t = df.groupby('Sexo')['Salário'].mean().reset_index(name='Salário Médio')
+
+# Criar o gráfico de barras
+fig = px.bar(t, x='Sexo', y='Salário Médio', title='Salário Médio por Sexo', labels={'Salário Médio': 'Salário Médio (R$)'})"

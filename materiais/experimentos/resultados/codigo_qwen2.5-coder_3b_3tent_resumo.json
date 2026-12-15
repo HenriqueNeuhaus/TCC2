@@ -1,0 +1,11 @@
+{
+  "modelo": "qwen2.5-coder:3b",
+  "execucoes": 36,
+  "taxa_execucao_sem_erro": 0.9167,
+  "taxa_dados_corretos": 0.5833,
+  "taxa_tipo_adequado": 0.9167,
+  "media_tentativas": 1.17,
+  "codigos_bloqueados": 0,
+  "tempo_medio_s": 9.61,
+  "meta_H3_correcao_70": false
+}
